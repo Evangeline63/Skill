@@ -1,49 +1,49 @@
 {
-  "updated": "2026-11-28T10:59:37Z",
+  "updated": "2026-11-28T19:12:49Z",
   "signals": [
     {
       "source": "HackerNews",
-      "title": "Loom seamlessly combines weaving, knitting and braiding",
-      "insight": "HN 热议：133 分 · 14 评论",
+      "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+      "insight": "HN 热议：183 分 · 25 评论",
       "sentiment": "neutral",
-      "comments": 14,
-      "url": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
+      "comments": 25,
+      "url": "https://cs.stanford.edu/~knuth/moratorium.html",
       "id": 1
     },
     {
       "source": "HackerNews",
-      "title": "GPT 6.2 Astra Solves a Historical Mystery",
-      "insight": "HN 热议：453 分 · 285 评论",
+      "title": "Claude Code sabotage: preliminary benchmarking",
+      "insight": "HN 热议：676 分 · 227 评论",
       "sentiment": "positive",
-      "comments": 285,
-      "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+      "comments": 227,
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
       "id": 2
     },
     {
       "source": "HackerNews",
-      "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
-      "insight": "HN 热议：7 分 · 1 评论",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "insight": "HN 热议：174 分 · 59 评论",
       "sentiment": "neutral",
-      "comments": 1,
-      "url": "https://fleetlayer.ai/",
+      "comments": 59,
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
       "id": 3
     },
     {
       "source": "HackerNews",
-      "title": "Michael Nielsen took down his book on neural nets",
-      "insight": "HN 热议：547 分 · 341 评论",
-      "sentiment": "positive",
-      "comments": 341,
-      "url": "https://neuralnetworksanddeeplearning.com/",
+      "title": "The Last Thing They Said",
+      "insight": "HN 热议：29 分 · 4 评论",
+      "sentiment": "neutral",
+      "comments": 4,
+      "url": "https://socialhome.network/content/31594834",
       "id": 4
     },
     {
       "source": "HackerNews",
-      "title": "Show HN: DragDropMath – Learn math by feel",
-      "insight": "HN 热议：143 分 · 39 评论",
-      "sentiment": "neutral",
-      "comments": 39,
-      "url": "https://dragdropmath.com/",
+      "title": "Loom seamlessly combines weaving, knitting and braiding",
+      "insight": "HN 热议：249 分 · 34 评论",
+      "sentiment": "positive",
+      "comments": 34,
+      "url": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
       "id": 5
     }
   ]

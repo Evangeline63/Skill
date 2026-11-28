@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2026-11-28T10:59:37Z",
+    "updated": "2026-11-28T19:12:49Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2026-11-28T10:59:37Z",
+    "updated": "2026-11-28T19:12:49Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -266,15 +266,15 @@ window.__DATA__ = {
     ]
 },
   "github_trending": {
-    "updated": "2026-11-28T10:59:37Z",
+    "updated": "2026-11-28T19:12:49Z",
     "repos": [
         {
             "rank": 1,
             "name": "Significant-Gravitas/AutoGPT",
             "description": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so tha",
             "language": "Python",
-            "stars": 188218,
-            "stars_today": 188218,
+            "stars": 188206,
+            "stars_today": 188206,
             "url": "https://github.com/Significant-Gravitas/AutoGPT"
         },
         {
@@ -282,8 +282,8 @@ window.__DATA__ = {
             "name": "f/prompts.chat",
             "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
             "language": "MDX",
-            "stars": 178744,
-            "stars_today": 178744,
+            "stars": 178768,
+            "stars_today": 178768,
             "url": "https://github.com/f/prompts.chat"
         },
         {
@@ -291,8 +291,8 @@ window.__DATA__ = {
             "name": "thedotmack/claude-mem",
             "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
             "language": "TypeScript",
-            "stars": 120299,
-            "stars_today": 120299,
+            "stars": 120379,
+            "stars_today": 120379,
             "url": "https://github.com/thedotmack/claude-mem"
         },
         {
@@ -300,8 +300,8 @@ window.__DATA__ = {
             "name": "rasbt/LLMs-from-scratch",
             "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
             "language": "Jupyter Notebook",
-            "stars": 109175,
-            "stars_today": 109175,
+            "stars": 109184,
+            "stars_today": 109184,
             "url": "https://github.com/rasbt/LLMs-from-scratch"
         },
         {
@@ -309,8 +309,8 @@ window.__DATA__ = {
             "name": "OpenHands/OpenHands",
             "description": "🙌 OpenHands: AI-Driven Development",
             "language": "TypeScript",
-            "stars": 94486,
-            "stars_today": 94486,
+            "stars": 94495,
+            "stars_today": 94495,
             "url": "https://github.com/OpenHands/OpenHands"
         },
         {
@@ -318,14 +318,14 @@ window.__DATA__ = {
             "name": "usestrix/strix",
             "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
             "language": "Python",
-            "stars": 78081,
-            "stars_today": 78081,
+            "stars": 78130,
+            "stars_today": 78130,
             "url": "https://github.com/usestrix/strix"
         }
     ]
 },
   "products": {
-    "updated": "2026-11-28T10:59:37Z",
+    "updated": "2026-11-28T19:12:49Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2026-11-28T10:59:37Z",
+    "updated": "2026-11-28T19:12:49Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2026-11-28T10:59:37Z",
+    "updated": "2026-11-28T19:12:49Z",
     "signals": [
         {
             "source": "HackerNews",
-            "title": "Loom seamlessly combines weaving, knitting and braiding",
-            "insight": "HN 热议：133 分 · 14 评论",
+            "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+            "insight": "HN 热议：183 分 · 25 评论",
             "sentiment": "neutral",
-            "comments": 14,
-            "url": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
+            "comments": 25,
+            "url": "https://cs.stanford.edu/~knuth/moratorium.html",
             "id": 1
         },
         {
             "source": "HackerNews",
-            "title": "GPT 6.2 Astra Solves a Historical Mystery",
-            "insight": "HN 热议：453 分 · 285 评论",
+            "title": "Claude Code sabotage: preliminary benchmarking",
+            "insight": "HN 热议：676 分 · 227 评论",
             "sentiment": "positive",
-            "comments": 285,
-            "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+            "comments": 227,
+            "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
             "id": 2
         },
         {
             "source": "HackerNews",
-            "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
-            "insight": "HN 热议：7 分 · 1 评论",
+            "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+            "insight": "HN 热议：174 分 · 59 评论",
             "sentiment": "neutral",
-            "comments": 1,
-            "url": "https://fleetlayer.ai/",
+            "comments": 59,
+            "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
             "id": 3
         },
         {
             "source": "HackerNews",
-            "title": "Michael Nielsen took down his book on neural nets",
-            "insight": "HN 热议：547 分 · 341 评论",
-            "sentiment": "positive",
-            "comments": 341,
-            "url": "https://neuralnetworksanddeeplearning.com/",
+            "title": "The Last Thing They Said",
+            "insight": "HN 热议：29 分 · 4 评论",
+            "sentiment": "neutral",
+            "comments": 4,
+            "url": "https://socialhome.network/content/31594834",
             "id": 4
         },
         {
             "source": "HackerNews",
-            "title": "Show HN: DragDropMath – Learn math by feel",
-            "insight": "HN 热议：143 分 · 39 评论",
-            "sentiment": "neutral",
-            "comments": 39,
-            "url": "https://dragdropmath.com/",
+            "title": "Loom seamlessly combines weaving, knitting and braiding",
+            "insight": "HN 热议：249 分 · 34 评论",
+            "sentiment": "positive",
+            "comments": 34,
+            "url": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2026-11-28T10:59:37Z",
+    "updated": "2026-11-28T19:12:49Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",
