@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2026-11-28T19:12:49Z",
+    "updated": "2026-11-29T01:43:12Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2026-11-28T19:12:49Z",
+    "updated": "2026-11-29T01:43:12Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -266,15 +266,15 @@ window.__DATA__ = {
     ]
 },
   "github_trending": {
-    "updated": "2026-11-28T19:12:49Z",
+    "updated": "2026-11-29T01:43:12Z",
     "repos": [
         {
             "rank": 1,
             "name": "Significant-Gravitas/AutoGPT",
             "description": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so tha",
             "language": "Python",
-            "stars": 188206,
-            "stars_today": 188206,
+            "stars": 188217,
+            "stars_today": 188217,
             "url": "https://github.com/Significant-Gravitas/AutoGPT"
         },
         {
@@ -282,8 +282,8 @@ window.__DATA__ = {
             "name": "f/prompts.chat",
             "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
             "language": "MDX",
-            "stars": 178768,
-            "stars_today": 178768,
+            "stars": 178792,
+            "stars_today": 178792,
             "url": "https://github.com/f/prompts.chat"
         },
         {
@@ -291,8 +291,8 @@ window.__DATA__ = {
             "name": "thedotmack/claude-mem",
             "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
             "language": "TypeScript",
-            "stars": 120379,
-            "stars_today": 120379,
+            "stars": 120446,
+            "stars_today": 120446,
             "url": "https://github.com/thedotmack/claude-mem"
         },
         {
@@ -300,8 +300,8 @@ window.__DATA__ = {
             "name": "rasbt/LLMs-from-scratch",
             "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
             "language": "Jupyter Notebook",
-            "stars": 109184,
-            "stars_today": 109184,
+            "stars": 109212,
+            "stars_today": 109212,
             "url": "https://github.com/rasbt/LLMs-from-scratch"
         },
         {
@@ -309,8 +309,8 @@ window.__DATA__ = {
             "name": "OpenHands/OpenHands",
             "description": "🙌 OpenHands: AI-Driven Development",
             "language": "TypeScript",
-            "stars": 94495,
-            "stars_today": 94495,
+            "stars": 94519,
+            "stars_today": 94519,
             "url": "https://github.com/OpenHands/OpenHands"
         },
         {
@@ -318,14 +318,14 @@ window.__DATA__ = {
             "name": "usestrix/strix",
             "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
             "language": "Python",
-            "stars": 78130,
-            "stars_today": 78130,
+            "stars": 78179,
+            "stars_today": 78179,
             "url": "https://github.com/usestrix/strix"
         }
     ]
 },
   "products": {
-    "updated": "2026-11-28T19:12:49Z",
+    "updated": "2026-11-29T01:43:12Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2026-11-28T19:12:49Z",
+    "updated": "2026-11-29T01:43:12Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2026-11-28T19:12:49Z",
+    "updated": "2026-11-29T01:43:12Z",
     "signals": [
         {
             "source": "HackerNews",
-            "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
-            "insight": "HN 热议：183 分 · 25 评论",
-            "sentiment": "neutral",
-            "comments": 25,
-            "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+            "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+            "insight": "HN 热议：916 分 · 350 评论",
+            "sentiment": "positive",
+            "comments": 350,
+            "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
             "id": 1
         },
         {
             "source": "HackerNews",
-            "title": "Claude Code sabotage: preliminary benchmarking",
-            "insight": "HN 热议：676 分 · 227 评论",
+            "title": "Gmail \"Send as\" ends January 2027",
+            "insight": "HN 热议：272 分 · 183 评论",
             "sentiment": "positive",
-            "comments": 227,
-            "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+            "comments": 183,
+            "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
             "id": 2
         },
         {
             "source": "HackerNews",
-            "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-            "insight": "HN 热议：174 分 · 59 评论",
+            "title": "Conductive Dyes Could Turn Hair into EEG Electrodes",
+            "insight": "HN 热议：17 分 · 1 评论",
             "sentiment": "neutral",
-            "comments": 59,
-            "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+            "comments": 1,
+            "url": "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography",
             "id": 3
         },
         {
             "source": "HackerNews",
-            "title": "The Last Thing They Said",
-            "insight": "HN 热议：29 分 · 4 评论",
+            "title": "Nightmare mode: simulating disk failures",
+            "insight": "HN 热议：24 分 · 1 评论",
             "sentiment": "neutral",
-            "comments": 4,
-            "url": "https://socialhome.network/content/31594834",
+            "comments": 1,
+            "url": "https://antithesis.com/blog/2026/nightmare-mode/",
             "id": 4
         },
         {
             "source": "HackerNews",
-            "title": "Loom seamlessly combines weaving, knitting and braiding",
-            "insight": "HN 热议：249 分 · 34 评论",
-            "sentiment": "positive",
-            "comments": 34,
-            "url": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
+            "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+            "insight": "HN 热议：32 分 · 18 评论",
+            "sentiment": "neutral",
+            "comments": 18,
+            "url": "https://trost.co/venndetta/",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2026-11-28T19:12:49Z",
+    "updated": "2026-11-29T01:43:12Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",
