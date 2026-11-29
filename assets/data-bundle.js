@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2026-11-29T11:08:17Z",
+    "updated": "2026-11-29T19:37:42Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2026-11-29T11:08:17Z",
+    "updated": "2026-11-29T19:37:42Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -266,15 +266,15 @@ window.__DATA__ = {
     ]
 },
   "github_trending": {
-    "updated": "2026-11-29T11:08:17Z",
+    "updated": "2026-11-29T19:37:42Z",
     "repos": [
         {
             "rank": 1,
             "name": "Significant-Gravitas/AutoGPT",
             "description": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so tha",
             "language": "Python",
-            "stars": 188215,
-            "stars_today": 188215,
+            "stars": 188227,
+            "stars_today": 188227,
             "url": "https://github.com/Significant-Gravitas/AutoGPT"
         },
         {
@@ -282,8 +282,8 @@ window.__DATA__ = {
             "name": "f/prompts.chat",
             "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
             "language": "MDX",
-            "stars": 178831,
-            "stars_today": 178831,
+            "stars": 178860,
+            "stars_today": 178860,
             "url": "https://github.com/f/prompts.chat"
         },
         {
@@ -291,8 +291,8 @@ window.__DATA__ = {
             "name": "thedotmack/claude-mem",
             "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
             "language": "TypeScript",
-            "stars": 120530,
-            "stars_today": 120530,
+            "stars": 120621,
+            "stars_today": 120621,
             "url": "https://github.com/thedotmack/claude-mem"
         },
         {
@@ -300,8 +300,8 @@ window.__DATA__ = {
             "name": "rasbt/LLMs-from-scratch",
             "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
             "language": "Jupyter Notebook",
-            "stars": 109255,
-            "stars_today": 109255,
+            "stars": 109281,
+            "stars_today": 109281,
             "url": "https://github.com/rasbt/LLMs-from-scratch"
         },
         {
@@ -309,8 +309,8 @@ window.__DATA__ = {
             "name": "OpenHands/OpenHands",
             "description": "🙌 OpenHands: AI-Driven Development",
             "language": "TypeScript",
-            "stars": 94533,
-            "stars_today": 94533,
+            "stars": 94557,
+            "stars_today": 94557,
             "url": "https://github.com/OpenHands/OpenHands"
         },
         {
@@ -318,14 +318,14 @@ window.__DATA__ = {
             "name": "usestrix/strix",
             "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
             "language": "Python",
-            "stars": 78207,
-            "stars_today": 78207,
+            "stars": 78250,
+            "stars_today": 78250,
             "url": "https://github.com/usestrix/strix"
         }
     ]
 },
   "products": {
-    "updated": "2026-11-29T11:08:17Z",
+    "updated": "2026-11-29T19:37:42Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2026-11-29T11:08:17Z",
+    "updated": "2026-11-29T19:37:42Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2026-11-29T11:08:17Z",
+    "updated": "2026-11-29T19:37:42Z",
     "signals": [
         {
             "source": "HackerNews",
-            "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
-            "insight": "HN 热议：76 分 · 35 评论",
+            "title": "Why I can't sell you a €1 email inbox",
+            "insight": "HN 热议：116 分 · 33 评论",
             "sentiment": "neutral",
-            "comments": 35,
-            "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+            "comments": 33,
+            "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
             "id": 1
         },
         {
             "source": "HackerNews",
-            "title": "Get a Cable Modem Go to Jail (1999)",
-            "insight": "HN 热议：13 分 · 3 评论",
+            "title": "If you want failover to work well, use it often",
+            "insight": "HN 热议：121 分 · 30 评论",
             "sentiment": "neutral",
-            "comments": 3,
-            "url": "http://telecom.csail.mit.edu/judy-sammel.html",
+            "comments": 30,
+            "url": "https://bencane.com/posts/2026-11-25-failover-often/",
             "id": 2
         },
         {
             "source": "HackerNews",
-            "title": "Optimizing Rustc's next trait solver",
-            "insight": "HN 热议：138 分 · 11 评论",
-            "sentiment": "neutral",
-            "comments": 11,
-            "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+            "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+            "insight": "HN 热议：511 分 · 259 评论",
+            "sentiment": "positive",
+            "comments": 259,
+            "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
             "id": 3
         },
         {
             "source": "HackerNews",
-            "title": "Gmail \"Send as\" ends January 2027",
-            "insight": "HN 热议：447 分 · 243 评论",
-            "sentiment": "positive",
-            "comments": 243,
-            "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+            "title": "Study explains why radiation-triggered failures occur in electronics",
+            "insight": "HN 热议：28 分 · 4 评论",
+            "sentiment": "neutral",
+            "comments": 4,
+            "url": "https://news.ncsu.edu/2026/11/why-single-event-burnout-happens/",
             "id": 4
         },
         {
             "source": "HackerNews",
-            "title": "Conductive Dyes Could Turn Hair into EEG Electrodes",
-            "insight": "HN 热议：57 分 · 14 评论",
+            "title": "Get a Cable Modem Go to Jail (1999)",
+            "insight": "HN 热议：155 分 · 74 评论",
             "sentiment": "neutral",
-            "comments": 14,
-            "url": "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography",
+            "comments": 74,
+            "url": "http://telecom.csail.mit.edu/judy-sammel.html",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2026-11-29T11:08:17Z",
+    "updated": "2026-11-29T19:37:42Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",

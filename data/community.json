@@ -1,49 +1,49 @@
 {
-  "updated": "2026-11-29T11:08:17Z",
+  "updated": "2026-11-29T19:37:42Z",
   "signals": [
     {
       "source": "HackerNews",
-      "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
-      "insight": "HN 热议：76 分 · 35 评论",
+      "title": "Why I can't sell you a €1 email inbox",
+      "insight": "HN 热议：116 分 · 33 评论",
       "sentiment": "neutral",
-      "comments": 35,
-      "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+      "comments": 33,
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
       "id": 1
     },
     {
       "source": "HackerNews",
-      "title": "Get a Cable Modem Go to Jail (1999)",
-      "insight": "HN 热议：13 分 · 3 评论",
+      "title": "If you want failover to work well, use it often",
+      "insight": "HN 热议：121 分 · 30 评论",
       "sentiment": "neutral",
-      "comments": 3,
-      "url": "http://telecom.csail.mit.edu/judy-sammel.html",
+      "comments": 30,
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
       "id": 2
     },
     {
       "source": "HackerNews",
-      "title": "Optimizing Rustc's next trait solver",
-      "insight": "HN 热议：138 分 · 11 评论",
-      "sentiment": "neutral",
-      "comments": 11,
-      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "insight": "HN 热议：511 分 · 259 评论",
+      "sentiment": "positive",
+      "comments": 259,
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
       "id": 3
     },
     {
       "source": "HackerNews",
-      "title": "Gmail \"Send as\" ends January 2027",
-      "insight": "HN 热议：447 分 · 243 评论",
-      "sentiment": "positive",
-      "comments": 243,
-      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "title": "Study explains why radiation-triggered failures occur in electronics",
+      "insight": "HN 热议：28 分 · 4 评论",
+      "sentiment": "neutral",
+      "comments": 4,
+      "url": "https://news.ncsu.edu/2026/11/why-single-event-burnout-happens/",
       "id": 4
     },
     {
       "source": "HackerNews",
-      "title": "Conductive Dyes Could Turn Hair into EEG Electrodes",
-      "insight": "HN 热议：57 分 · 14 评论",
+      "title": "Get a Cable Modem Go to Jail (1999)",
+      "insight": "HN 热议：155 分 · 74 评论",
       "sentiment": "neutral",
-      "comments": 14,
-      "url": "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography",
+      "comments": 74,
+      "url": "http://telecom.csail.mit.edu/judy-sammel.html",
       "id": 5
     }
   ]
