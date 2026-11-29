@@ -1,49 +1,49 @@
 {
-  "updated": "2026-11-29T01:43:12Z",
+  "updated": "2026-11-29T11:08:17Z",
   "signals": [
     {
       "source": "HackerNews",
-      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-      "insight": "HN 热议：916 分 · 350 评论",
-      "sentiment": "positive",
-      "comments": 350,
-      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
+      "insight": "HN 热议：76 分 · 35 评论",
+      "sentiment": "neutral",
+      "comments": 35,
+      "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
       "id": 1
     },
     {
       "source": "HackerNews",
-      "title": "Gmail \"Send as\" ends January 2027",
-      "insight": "HN 热议：272 分 · 183 评论",
-      "sentiment": "positive",
-      "comments": 183,
-      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "title": "Get a Cable Modem Go to Jail (1999)",
+      "insight": "HN 热议：13 分 · 3 评论",
+      "sentiment": "neutral",
+      "comments": 3,
+      "url": "http://telecom.csail.mit.edu/judy-sammel.html",
       "id": 2
     },
     {
       "source": "HackerNews",
-      "title": "Conductive Dyes Could Turn Hair into EEG Electrodes",
-      "insight": "HN 热议：17 分 · 1 评论",
+      "title": "Optimizing Rustc's next trait solver",
+      "insight": "HN 热议：138 分 · 11 评论",
       "sentiment": "neutral",
-      "comments": 1,
-      "url": "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography",
+      "comments": 11,
+      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
       "id": 3
     },
     {
       "source": "HackerNews",
-      "title": "Nightmare mode: simulating disk failures",
-      "insight": "HN 热议：24 分 · 1 评论",
-      "sentiment": "neutral",
-      "comments": 1,
-      "url": "https://antithesis.com/blog/2026/nightmare-mode/",
+      "title": "Gmail \"Send as\" ends January 2027",
+      "insight": "HN 热议：447 分 · 243 评论",
+      "sentiment": "positive",
+      "comments": 243,
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
       "id": 4
     },
     {
       "source": "HackerNews",
-      "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
-      "insight": "HN 热议：32 分 · 18 评论",
+      "title": "Conductive Dyes Could Turn Hair into EEG Electrodes",
+      "insight": "HN 热议：57 分 · 14 评论",
       "sentiment": "neutral",
-      "comments": 18,
-      "url": "https://trost.co/venndetta/",
+      "comments": 14,
+      "url": "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography",
       "id": 5
     }
   ]
