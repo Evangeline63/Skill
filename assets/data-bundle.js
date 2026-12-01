@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2026-11-30T12:30:42Z",
+    "updated": "2026-12-01T05:15:29Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2026-11-30T12:30:42Z",
+    "updated": "2026-12-01T05:15:29Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -266,15 +266,15 @@ window.__DATA__ = {
     ]
 },
   "github_trending": {
-    "updated": "2026-11-30T12:30:42Z",
+    "updated": "2026-12-01T05:15:29Z",
     "repos": [
         {
             "rank": 1,
             "name": "Significant-Gravitas/AutoGPT",
             "description": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so tha",
             "language": "Python",
-            "stars": 188232,
-            "stars_today": 188232,
+            "stars": 188238,
+            "stars_today": 188238,
             "url": "https://github.com/Significant-Gravitas/AutoGPT"
         },
         {
@@ -282,8 +282,8 @@ window.__DATA__ = {
             "name": "f/prompts.chat",
             "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
             "language": "MDX",
-            "stars": 178930,
-            "stars_today": 178930,
+            "stars": 178975,
+            "stars_today": 178975,
             "url": "https://github.com/f/prompts.chat"
         },
         {
@@ -291,8 +291,8 @@ window.__DATA__ = {
             "name": "thedotmack/claude-mem",
             "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
             "language": "TypeScript",
-            "stars": 120766,
-            "stars_today": 120766,
+            "stars": 120958,
+            "stars_today": 120958,
             "url": "https://github.com/thedotmack/claude-mem"
         },
         {
@@ -300,8 +300,8 @@ window.__DATA__ = {
             "name": "rasbt/LLMs-from-scratch",
             "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
             "language": "Jupyter Notebook",
-            "stars": 109335,
-            "stars_today": 109335,
+            "stars": 109364,
+            "stars_today": 109364,
             "url": "https://github.com/rasbt/LLMs-from-scratch"
         },
         {
@@ -309,8 +309,8 @@ window.__DATA__ = {
             "name": "OpenHands/OpenHands",
             "description": "🙌 OpenHands: AI-Driven Development",
             "language": "TypeScript",
-            "stars": 94603,
-            "stars_today": 94603,
+            "stars": 94649,
+            "stars_today": 94649,
             "url": "https://github.com/OpenHands/OpenHands"
         },
         {
@@ -318,14 +318,14 @@ window.__DATA__ = {
             "name": "usestrix/strix",
             "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
             "language": "Python",
-            "stars": 78351,
-            "stars_today": 78351,
+            "stars": 78463,
+            "stars_today": 78463,
             "url": "https://github.com/usestrix/strix"
         }
     ]
 },
   "products": {
-    "updated": "2026-11-30T12:30:42Z",
+    "updated": "2026-12-01T05:15:29Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2026-11-30T12:30:42Z",
+    "updated": "2026-12-01T05:15:29Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2026-11-30T12:30:42Z",
+    "updated": "2026-12-01T05:15:29Z",
     "signals": [
         {
             "source": "HackerNews",
-            "title": "Claude and I found a dwarf planet candidate",
-            "insight": "HN 热议：411 分 · 154 评论",
+            "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+            "insight": "HN 热议：437 分 · 264 评论",
             "sentiment": "positive",
-            "comments": 154,
-            "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+            "comments": 264,
+            "url": "https://cirg.org/statements/1/?dedupe",
             "id": 1
         },
         {
             "source": "HackerNews",
-            "title": "People report Claude sabotages any ML-related projects/tasks",
-            "insight": "HN 热议：23 分 · 3 评论",
-            "sentiment": "neutral",
-            "comments": 3,
-            "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+            "title": "Best Buy will officially sell physical media in stores again",
+            "insight": "HN 热议：299 分 · 193 评论",
+            "sentiment": "positive",
+            "comments": 193,
+            "url": "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/",
             "id": 2
         },
         {
             "source": "HackerNews",
-            "title": "If you want failover to work well, use it often",
-            "insight": "HN 热议：452 分 · 119 评论",
-            "sentiment": "positive",
-            "comments": 119,
-            "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+            "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+            "insight": "HN 热议：35 分 · 9 评论",
+            "sentiment": "neutral",
+            "comments": 9,
+            "url": "https://blog.cloudflare.com/open-clairic/",
             "id": 3
         },
         {
             "source": "HackerNews",
-            "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-            "insight": "HN 热议：497 分 · 423 评论",
+            "title": "CrowdGPT – A Collaboratively Trained AI",
+            "insight": "HN 热议：379 分 · 143 评论",
             "sentiment": "positive",
-            "comments": 423,
-            "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+            "comments": 143,
+            "url": "https://www.crowdgpt.net/",
             "id": 4
         },
         {
             "source": "HackerNews",
-            "title": "Why I can't sell you a €1 email inbox",
-            "insight": "HN 热议：892 分 · 409 评论",
-            "sentiment": "positive",
-            "comments": 409,
-            "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+            "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+            "insight": "HN 热议：100 分 · 37 评论",
+            "sentiment": "neutral",
+            "comments": 37,
+            "url": "https://bel.belfortlabs.com/",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2026-11-30T12:30:42Z",
+    "updated": "2026-12-01T05:15:29Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",

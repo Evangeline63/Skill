@@ -1,49 +1,49 @@
 {
-  "updated": "2026-11-30T12:30:42Z",
+  "updated": "2026-12-01T05:15:29Z",
   "signals": [
     {
       "source": "HackerNews",
-      "title": "Claude and I found a dwarf planet candidate",
-      "insight": "HN 热议：411 分 · 154 评论",
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+      "insight": "HN 热议：437 分 · 264 评论",
       "sentiment": "positive",
-      "comments": 154,
-      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "comments": 264,
+      "url": "https://cirg.org/statements/1/?dedupe",
       "id": 1
     },
     {
       "source": "HackerNews",
-      "title": "People report Claude sabotages any ML-related projects/tasks",
-      "insight": "HN 热议：23 分 · 3 评论",
-      "sentiment": "neutral",
-      "comments": 3,
-      "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+      "title": "Best Buy will officially sell physical media in stores again",
+      "insight": "HN 热议：299 分 · 193 评论",
+      "sentiment": "positive",
+      "comments": 193,
+      "url": "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/",
       "id": 2
     },
     {
       "source": "HackerNews",
-      "title": "If you want failover to work well, use it often",
-      "insight": "HN 热议：452 分 · 119 评论",
-      "sentiment": "positive",
-      "comments": 119,
-      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+      "insight": "HN 热议：35 分 · 9 评论",
+      "sentiment": "neutral",
+      "comments": 9,
+      "url": "https://blog.cloudflare.com/open-clairic/",
       "id": 3
     },
     {
       "source": "HackerNews",
-      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-      "insight": "HN 热议：497 分 · 423 评论",
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "insight": "HN 热议：379 分 · 143 评论",
       "sentiment": "positive",
-      "comments": 423,
-      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "comments": 143,
+      "url": "https://www.crowdgpt.net/",
       "id": 4
     },
     {
       "source": "HackerNews",
-      "title": "Why I can't sell you a €1 email inbox",
-      "insight": "HN 热议：892 分 · 409 评论",
-      "sentiment": "positive",
-      "comments": 409,
-      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+      "insight": "HN 热议：100 分 · 37 评论",
+      "sentiment": "neutral",
+      "comments": 37,
+      "url": "https://bel.belfortlabs.com/",
       "id": 5
     }
   ]
