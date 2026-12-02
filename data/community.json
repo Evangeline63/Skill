@@ -1,49 +1,49 @@
 {
-  "updated": "2026-12-01T05:15:29Z",
+  "updated": "2026-12-02T00:34:08Z",
   "signals": [
     {
       "source": "HackerNews",
-      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
-      "insight": "HN 热议：437 分 · 264 评论",
-      "sentiment": "positive",
-      "comments": 264,
-      "url": "https://cirg.org/statements/1/?dedupe",
+      "title": "So you just bought a $450M Leonardo da Vinci painting. Now what? (2017)",
+      "insight": "HN 热议：22 分 · 1 评论",
+      "sentiment": "neutral",
+      "comments": 1,
+      "url": "https://news.artnet.com/market/so-you-just-bought-a-450-million-da-vinci-now-what-1156268",
       "id": 1
     },
     {
       "source": "HackerNews",
-      "title": "Best Buy will officially sell physical media in stores again",
-      "insight": "HN 热议：299 分 · 193 评论",
-      "sentiment": "positive",
-      "comments": 193,
-      "url": "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/",
+      "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+      "insight": "HN 热议：61 分 · 9 评论",
+      "sentiment": "neutral",
+      "comments": 9,
+      "url": "https://caveman.so/news/introducing-caveling-2-mini",
       "id": 2
     },
     {
       "source": "HackerNews",
-      "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
-      "insight": "HN 热议：35 分 · 9 评论",
+      "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+      "insight": "HN 热议：42 分 · 12 评论",
       "sentiment": "neutral",
-      "comments": 9,
-      "url": "https://blog.cloudflare.com/open-clairic/",
+      "comments": 12,
+      "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
       "id": 3
     },
     {
       "source": "HackerNews",
-      "title": "CrowdGPT – A Collaboratively Trained AI",
-      "insight": "HN 热议：379 分 · 143 评论",
-      "sentiment": "positive",
-      "comments": 143,
-      "url": "https://www.crowdgpt.net/",
+      "title": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
+      "insight": "HN 热议：63 分 · 12 评论",
+      "sentiment": "neutral",
+      "comments": 12,
+      "url": "https://spectrum.ieee.org/sram-memory-z2ram",
       "id": 4
     },
     {
       "source": "HackerNews",
-      "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
-      "insight": "HN 热议：100 分 · 37 评论",
+      "title": "TCP/IP over the air with LinHT",
+      "insight": "HN 热议：104 分 · 17 评论",
       "sentiment": "neutral",
-      "comments": 37,
-      "url": "https://bel.belfortlabs.com/",
+      "comments": 17,
+      "url": "https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/",
       "id": 5
     }
   ]
