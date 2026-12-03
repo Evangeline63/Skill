@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2026-12-02T00:34:08Z",
+    "updated": "2026-12-03T01:11:11Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2026-12-02T00:34:08Z",
+    "updated": "2026-12-03T01:11:11Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -266,15 +266,15 @@ window.__DATA__ = {
     ]
 },
   "github_trending": {
-    "updated": "2026-12-02T00:34:08Z",
+    "updated": "2026-12-03T01:11:11Z",
     "repos": [
         {
             "rank": 1,
             "name": "Significant-Gravitas/AutoGPT",
             "description": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so tha",
             "language": "Python",
-            "stars": 188251,
-            "stars_today": 188251,
+            "stars": 188253,
+            "stars_today": 188253,
             "url": "https://github.com/Significant-Gravitas/AutoGPT"
         },
         {
@@ -282,8 +282,8 @@ window.__DATA__ = {
             "name": "f/prompts.chat",
             "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
             "language": "MDX",
-            "stars": 179038,
-            "stars_today": 179038,
+            "stars": 179129,
+            "stars_today": 179129,
             "url": "https://github.com/f/prompts.chat"
         },
         {
@@ -291,8 +291,8 @@ window.__DATA__ = {
             "name": "thedotmack/claude-mem",
             "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
             "language": "TypeScript",
-            "stars": 121191,
-            "stars_today": 121191,
+            "stars": 121404,
+            "stars_today": 121404,
             "url": "https://github.com/thedotmack/claude-mem"
         },
         {
@@ -300,8 +300,8 @@ window.__DATA__ = {
             "name": "rasbt/LLMs-from-scratch",
             "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
             "language": "Jupyter Notebook",
-            "stars": 109408,
-            "stars_today": 109408,
+            "stars": 109473,
+            "stars_today": 109473,
             "url": "https://github.com/rasbt/LLMs-from-scratch"
         },
         {
@@ -309,23 +309,23 @@ window.__DATA__ = {
             "name": "OpenHands/OpenHands",
             "description": "🙌 OpenHands: AI-Driven Development",
             "language": "TypeScript",
-            "stars": 94699,
-            "stars_today": 94699,
+            "stars": 94768,
+            "stars_today": 94768,
             "url": "https://github.com/OpenHands/OpenHands"
         },
         {
             "rank": 6,
             "name": "mvanhorn/last30days-skill",
-            "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a gro",
+            "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Pol",
             "language": "Python",
-            "stars": 78932,
-            "stars_today": 78932,
+            "stars": 79601,
+            "stars_today": 79601,
             "url": "https://github.com/mvanhorn/last30days-skill"
         }
     ]
 },
   "products": {
-    "updated": "2026-12-02T00:34:08Z",
+    "updated": "2026-12-03T01:11:11Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2026-12-02T00:34:08Z",
+    "updated": "2026-12-03T01:11:11Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2026-12-02T00:34:08Z",
+    "updated": "2026-12-03T01:11:11Z",
     "signals": [
         {
             "source": "HackerNews",
-            "title": "So you just bought a $450M Leonardo da Vinci painting. Now what? (2017)",
-            "insight": "HN 热议：22 分 · 1 评论",
-            "sentiment": "neutral",
-            "comments": 1,
-            "url": "https://news.artnet.com/market/so-you-just-bought-a-450-million-da-vinci-now-what-1156268",
+            "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+            "insight": "HN 热议：417 分 · 95 评论",
+            "sentiment": "positive",
+            "comments": 95,
+            "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
             "id": 1
         },
         {
             "source": "HackerNews",
-            "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
-            "insight": "HN 热议：61 分 · 9 评论",
-            "sentiment": "neutral",
-            "comments": 9,
-            "url": "https://caveman.so/news/introducing-caveling-2-mini",
+            "title": "Anthropic and OpenAI should release their secret internal models",
+            "insight": "HN 热议：502 分 · 327 评论",
+            "sentiment": "positive",
+            "comments": 327,
+            "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
             "id": 2
         },
         {
             "source": "HackerNews",
-            "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
-            "insight": "HN 热议：42 分 · 12 评论",
+            "title": "Truss: A programming language optimized for agent-written software",
+            "insight": "HN 热议：96 分 · 71 评论",
             "sentiment": "neutral",
-            "comments": 12,
-            "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+            "comments": 71,
+            "url": "https://github.com/finiteloop/truss",
             "id": 3
         },
         {
             "source": "HackerNews",
-            "title": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
-            "insight": "HN 热议：63 分 · 12 评论",
+            "title": "AI adoption is an org design problem",
+            "insight": "HN 热议：118 分 · 95 评论",
             "sentiment": "neutral",
-            "comments": 12,
-            "url": "https://spectrum.ieee.org/sram-memory-z2ram",
+            "comments": 95,
+            "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
             "id": 4
         },
         {
             "source": "HackerNews",
-            "title": "TCP/IP over the air with LinHT",
-            "insight": "HN 热议：104 分 · 17 评论",
+            "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
+            "insight": "HN 热议：134 分 · 148 评论",
             "sentiment": "neutral",
-            "comments": 17,
-            "url": "https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/",
+            "comments": 148,
+            "url": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2026-12-02T00:34:08Z",
+    "updated": "2026-12-03T01:11:11Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",
