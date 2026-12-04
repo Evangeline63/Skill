@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2026-12-04T14:07:17Z",
+    "updated": "2026-12-04T22:13:19Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2026-12-04T14:07:17Z",
+    "updated": "2026-12-04T22:13:19Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -266,15 +266,15 @@ window.__DATA__ = {
     ]
 },
   "github_trending": {
-    "updated": "2026-12-04T14:07:17Z",
+    "updated": "2026-12-04T22:13:19Z",
     "repos": [
         {
             "rank": 1,
             "name": "Significant-Gravitas/AutoGPT",
             "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho",
             "language": "Python",
-            "stars": 188274,
-            "stars_today": 188274,
+            "stars": 188282,
+            "stars_today": 188282,
             "url": "https://github.com/Significant-Gravitas/AutoGPT"
         },
         {
@@ -282,8 +282,8 @@ window.__DATA__ = {
             "name": "f/prompts.chat",
             "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
             "language": "MDX",
-            "stars": 179253,
-            "stars_today": 179253,
+            "stars": 179271,
+            "stars_today": 179271,
             "url": "https://github.com/f/prompts.chat"
         },
         {
@@ -291,8 +291,8 @@ window.__DATA__ = {
             "name": "thedotmack/claude-mem",
             "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
             "language": "TypeScript",
-            "stars": 121716,
-            "stars_today": 121716,
+            "stars": 121754,
+            "stars_today": 121754,
             "url": "https://github.com/thedotmack/claude-mem"
         },
         {
@@ -300,8 +300,8 @@ window.__DATA__ = {
             "name": "rasbt/LLMs-from-scratch",
             "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
             "language": "Jupyter Notebook",
-            "stars": 109544,
-            "stars_today": 109544,
+            "stars": 109561,
+            "stars_today": 109561,
             "url": "https://github.com/rasbt/LLMs-from-scratch"
         },
         {
@@ -309,8 +309,8 @@ window.__DATA__ = {
             "name": "hacksider/Deep-Live-Cam",
             "description": "real time face swap and one-click video deepfake with only a single image",
             "language": "Python",
-            "stars": 99284,
-            "stars_today": 99284,
+            "stars": 99286,
+            "stars_today": 99286,
             "url": "https://github.com/hacksider/Deep-Live-Cam"
         },
         {
@@ -318,14 +318,14 @@ window.__DATA__ = {
             "name": "OpenHands/OpenHands",
             "description": "🙌 OpenHands: AI-Driven Development",
             "language": "TypeScript",
-            "stars": 94874,
-            "stars_today": 94874,
+            "stars": 94893,
+            "stars_today": 94893,
             "url": "https://github.com/OpenHands/OpenHands"
         }
     ]
 },
   "products": {
-    "updated": "2026-12-04T14:07:17Z",
+    "updated": "2026-12-04T22:13:19Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2026-12-04T14:07:17Z",
+    "updated": "2026-12-04T22:13:19Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2026-12-04T14:07:17Z",
+    "updated": "2026-12-04T22:13:19Z",
     "signals": [
         {
             "source": "HackerNews",
-            "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-            "insight": "HN 热议：43 分 · 2 评论",
-            "sentiment": "neutral",
-            "comments": 2,
-            "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+            "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+            "insight": "HN 热议：628 分 · 440 评论",
+            "sentiment": "positive",
+            "comments": 440,
+            "url": "https://an.dywa.ng/ecc.html",
             "id": 1
         },
         {
             "source": "HackerNews",
-            "title": "Rex is now available to everyone",
-            "insight": "HN 热议：948 分 · 327 评论",
+            "title": "Claude still falls for old jailbreak exploits",
+            "insight": "HN 热议：217 分 · 108 评论",
             "sentiment": "positive",
-            "comments": 327,
-            "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+            "comments": 108,
+            "url": "https://spectrum.ieee.org/anthropic-ipo-security",
             "id": 2
         },
         {
             "source": "HackerNews",
             "title": "Intellectual Debt After Generative AI",
-            "insight": "HN 热议：261 分 · 222 评论",
+            "insight": "HN 热议：408 分 · 307 评论",
             "sentiment": "positive",
-            "comments": 222,
+            "comments": 307,
             "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
             "id": 3
         },
         {
             "source": "HackerNews",
-            "title": "I quit big tech to build with AI",
-            "insight": "HN 热议：698 分 · 353 评论",
-            "sentiment": "positive",
-            "comments": 353,
-            "url": "https://drawsolve.com/blog/building-with-ai",
+            "title": "C64 3D first person game written in assembly by an LLM",
+            "insight": "HN 热议：68 分 · 22 评论",
+            "sentiment": "neutral",
+            "comments": 22,
+            "url": "https://github.com/needlestack/lest-c64",
             "id": 4
         },
         {
             "source": "HackerNews",
-            "title": "Post-quantum key exchange in Tailscale v1.106",
-            "insight": "HN 热议：468 分 · 87 评论",
-            "sentiment": "positive",
-            "comments": 87,
-            "url": "https://tailscale.com/blog/pqc-key-exchange",
+            "title": "Who Is Accountable for the Acts of AI Systems?",
+            "insight": "HN 热议：30 分 · 35 评论",
+            "sentiment": "neutral",
+            "comments": 35,
+            "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2026-12-04T14:07:17Z",
+    "updated": "2026-12-04T22:13:19Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",
