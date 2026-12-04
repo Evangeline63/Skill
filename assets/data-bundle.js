@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2026-12-04T03:39:39Z",
+    "updated": "2026-12-04T14:07:17Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2026-12-04T03:39:39Z",
+    "updated": "2026-12-04T14:07:17Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -266,15 +266,15 @@ window.__DATA__ = {
     ]
 },
   "github_trending": {
-    "updated": "2026-12-04T03:39:39Z",
+    "updated": "2026-12-04T14:07:17Z",
     "repos": [
         {
             "rank": 1,
             "name": "Significant-Gravitas/AutoGPT",
             "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho",
             "language": "Python",
-            "stars": 188273,
-            "stars_today": 188273,
+            "stars": 188274,
+            "stars_today": 188274,
             "url": "https://github.com/Significant-Gravitas/AutoGPT"
         },
         {
@@ -282,8 +282,8 @@ window.__DATA__ = {
             "name": "f/prompts.chat",
             "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
             "language": "MDX",
-            "stars": 179217,
-            "stars_today": 179217,
+            "stars": 179253,
+            "stars_today": 179253,
             "url": "https://github.com/f/prompts.chat"
         },
         {
@@ -291,8 +291,8 @@ window.__DATA__ = {
             "name": "thedotmack/claude-mem",
             "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
             "language": "TypeScript",
-            "stars": 121639,
-            "stars_today": 121639,
+            "stars": 121716,
+            "stars_today": 121716,
             "url": "https://github.com/thedotmack/claude-mem"
         },
         {
@@ -300,32 +300,32 @@ window.__DATA__ = {
             "name": "rasbt/LLMs-from-scratch",
             "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
             "language": "Jupyter Notebook",
-            "stars": 109519,
-            "stars_today": 109519,
+            "stars": 109544,
+            "stars_today": 109544,
             "url": "https://github.com/rasbt/LLMs-from-scratch"
         },
         {
             "rank": 5,
-            "name": "OpenHands/OpenHands",
-            "description": "🙌 OpenHands: AI-Driven Development",
-            "language": "TypeScript",
-            "stars": 94840,
-            "stars_today": 94840,
-            "url": "https://github.com/OpenHands/OpenHands"
+            "name": "hacksider/Deep-Live-Cam",
+            "description": "real time face swap and one-click video deepfake with only a single image",
+            "language": "Python",
+            "stars": 99284,
+            "stars_today": 99284,
+            "url": "https://github.com/hacksider/Deep-Live-Cam"
         },
         {
             "rank": 6,
-            "name": "mvanhorn/last30days-skill",
-            "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Pol",
-            "language": "Python",
-            "stars": 80312,
-            "stars_today": 80312,
-            "url": "https://github.com/mvanhorn/last30days-skill"
+            "name": "OpenHands/OpenHands",
+            "description": "🙌 OpenHands: AI-Driven Development",
+            "language": "TypeScript",
+            "stars": 94874,
+            "stars_today": 94874,
+            "url": "https://github.com/OpenHands/OpenHands"
         }
     ]
 },
   "products": {
-    "updated": "2026-12-04T03:39:39Z",
+    "updated": "2026-12-04T14:07:17Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2026-12-04T03:39:39Z",
+    "updated": "2026-12-04T14:07:17Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2026-12-04T03:39:39Z",
+    "updated": "2026-12-04T14:07:17Z",
     "signals": [
         {
             "source": "HackerNews",
-            "title": "I quit big tech to build with AI",
-            "insight": "HN 热议：191 分 · 126 评论",
+            "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+            "insight": "HN 热议：43 分 · 2 评论",
             "sentiment": "neutral",
-            "comments": 126,
-            "url": "https://drawsolve.com/blog/building-with-ai",
+            "comments": 2,
+            "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
             "id": 1
         },
         {
             "source": "HackerNews",
             "title": "Rex is now available to everyone",
-            "insight": "HN 热议：708 分 · 246 评论",
+            "insight": "HN 热议：948 分 · 327 评论",
             "sentiment": "positive",
-            "comments": 246,
+            "comments": 327,
             "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
             "id": 2
         },
         {
             "source": "HackerNews",
-            "title": "Post-quantum key exchange in Tailscale v1.106",
-            "insight": "HN 热议：345 分 · 60 评论",
+            "title": "Intellectual Debt After Generative AI",
+            "insight": "HN 热议：261 分 · 222 评论",
             "sentiment": "positive",
-            "comments": 60,
-            "url": "https://tailscale.com/blog/pqc-key-exchange",
+            "comments": 222,
+            "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
             "id": 3
         },
         {
             "source": "HackerNews",
-            "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
-            "insight": "HN 热议：185 分 · 104 评论",
-            "sentiment": "neutral",
-            "comments": 104,
-            "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
+            "title": "I quit big tech to build with AI",
+            "insight": "HN 热议：698 分 · 353 评论",
+            "sentiment": "positive",
+            "comments": 353,
+            "url": "https://drawsolve.com/blog/building-with-ai",
             "id": 4
         },
         {
             "source": "HackerNews",
-            "title": "Personal Finance in Claude",
-            "insight": "HN 热议：83 分 · 104 评论",
-            "sentiment": "neutral",
-            "comments": 104,
-            "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+            "title": "Post-quantum key exchange in Tailscale v1.106",
+            "insight": "HN 热议：468 分 · 87 评论",
+            "sentiment": "positive",
+            "comments": 87,
+            "url": "https://tailscale.com/blog/pqc-key-exchange",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2026-12-04T03:39:39Z",
+    "updated": "2026-12-04T14:07:17Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",

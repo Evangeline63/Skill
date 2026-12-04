@@ -1,49 +1,49 @@
 {
-  "updated": "2026-12-04T03:39:39Z",
+  "updated": "2026-12-04T14:07:17Z",
   "signals": [
     {
       "source": "HackerNews",
-      "title": "I quit big tech to build with AI",
-      "insight": "HN 热议：191 分 · 126 评论",
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "insight": "HN 热议：43 分 · 2 评论",
       "sentiment": "neutral",
-      "comments": 126,
-      "url": "https://drawsolve.com/blog/building-with-ai",
+      "comments": 2,
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
       "id": 1
     },
     {
       "source": "HackerNews",
       "title": "Rex is now available to everyone",
-      "insight": "HN 热议：708 分 · 246 评论",
+      "insight": "HN 热议：948 分 · 327 评论",
       "sentiment": "positive",
-      "comments": 246,
+      "comments": 327,
       "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
       "id": 2
     },
     {
       "source": "HackerNews",
-      "title": "Post-quantum key exchange in Tailscale v1.106",
-      "insight": "HN 热议：345 分 · 60 评论",
+      "title": "Intellectual Debt After Generative AI",
+      "insight": "HN 热议：261 分 · 222 评论",
       "sentiment": "positive",
-      "comments": 60,
-      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "comments": 222,
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
       "id": 3
     },
     {
       "source": "HackerNews",
-      "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
-      "insight": "HN 热议：185 分 · 104 评论",
-      "sentiment": "neutral",
-      "comments": 104,
-      "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
+      "title": "I quit big tech to build with AI",
+      "insight": "HN 热议：698 分 · 353 评论",
+      "sentiment": "positive",
+      "comments": 353,
+      "url": "https://drawsolve.com/blog/building-with-ai",
       "id": 4
     },
     {
       "source": "HackerNews",
-      "title": "Personal Finance in Claude",
-      "insight": "HN 热议：83 分 · 104 评论",
-      "sentiment": "neutral",
-      "comments": 104,
-      "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "insight": "HN 热议：468 分 · 87 评论",
+      "sentiment": "positive",
+      "comments": 87,
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
       "id": 5
     }
   ]
