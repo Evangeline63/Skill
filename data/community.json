@@ -1,49 +1,49 @@
 {
-  "updated": "2026-12-04T22:13:19Z",
+  "updated": "2026-12-05T04:54:54Z",
   "signals": [
     {
       "source": "HackerNews",
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "insight": "HN 热议：628 分 · 440 评论",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "insight": "HN 热议：353 分 · 146 评论",
       "sentiment": "positive",
-      "comments": 440,
-      "url": "https://an.dywa.ng/ecc.html",
+      "comments": 146,
+      "url": "https://echo.ls/dots-cwc/",
       "id": 1
     },
     {
       "source": "HackerNews",
-      "title": "Claude still falls for old jailbreak exploits",
-      "insight": "HN 热议：217 分 · 108 评论",
-      "sentiment": "positive",
-      "comments": 108,
-      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "insight": "HN 热议：123 分 · 72 评论",
+      "sentiment": "neutral",
+      "comments": 72,
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
       "id": 2
     },
     {
       "source": "HackerNews",
-      "title": "Intellectual Debt After Generative AI",
-      "insight": "HN 热议：408 分 · 307 评论",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "insight": "HN 热议：825 分 · 579 评论",
       "sentiment": "positive",
-      "comments": 307,
-      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "comments": 579,
+      "url": "https://an.dywa.ng/ecc.html",
       "id": 3
     },
     {
       "source": "HackerNews",
-      "title": "C64 3D first person game written in assembly by an LLM",
-      "insight": "HN 热议：68 分 · 22 评论",
+      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "insight": "HN 热议：125 分 · 17 评论",
       "sentiment": "neutral",
-      "comments": 22,
-      "url": "https://github.com/needlestack/lest-c64",
+      "comments": 17,
+      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
       "id": 4
     },
     {
       "source": "HackerNews",
-      "title": "Who Is Accountable for the Acts of AI Systems?",
-      "insight": "HN 热议：30 分 · 35 评论",
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "insight": "HN 热议：17 分 · 12 评论",
       "sentiment": "neutral",
-      "comments": 35,
-      "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
+      "comments": 12,
+      "url": "https://andonlabs.com/evals/mmm-bench",
       "id": 5
     }
   ]

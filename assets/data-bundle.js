@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2026-12-04T22:13:19Z",
+    "updated": "2026-12-05T04:54:54Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2026-12-04T22:13:19Z",
+    "updated": "2026-12-05T04:54:54Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -266,15 +266,15 @@ window.__DATA__ = {
     ]
 },
   "github_trending": {
-    "updated": "2026-12-04T22:13:19Z",
+    "updated": "2026-12-05T04:54:54Z",
     "repos": [
         {
             "rank": 1,
             "name": "Significant-Gravitas/AutoGPT",
             "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho",
             "language": "Python",
-            "stars": 188282,
-            "stars_today": 188282,
+            "stars": 188279,
+            "stars_today": 188279,
             "url": "https://github.com/Significant-Gravitas/AutoGPT"
         },
         {
@@ -282,8 +282,8 @@ window.__DATA__ = {
             "name": "f/prompts.chat",
             "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
             "language": "MDX",
-            "stars": 179271,
-            "stars_today": 179271,
+            "stars": 179285,
+            "stars_today": 179285,
             "url": "https://github.com/f/prompts.chat"
         },
         {
@@ -291,8 +291,8 @@ window.__DATA__ = {
             "name": "thedotmack/claude-mem",
             "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
             "language": "TypeScript",
-            "stars": 121754,
-            "stars_today": 121754,
+            "stars": 121776,
+            "stars_today": 121776,
             "url": "https://github.com/thedotmack/claude-mem"
         },
         {
@@ -300,8 +300,8 @@ window.__DATA__ = {
             "name": "rasbt/LLMs-from-scratch",
             "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
             "language": "Jupyter Notebook",
-            "stars": 109561,
-            "stars_today": 109561,
+            "stars": 109565,
+            "stars_today": 109565,
             "url": "https://github.com/rasbt/LLMs-from-scratch"
         },
         {
@@ -309,8 +309,8 @@ window.__DATA__ = {
             "name": "hacksider/Deep-Live-Cam",
             "description": "real time face swap and one-click video deepfake with only a single image",
             "language": "Python",
-            "stars": 99286,
-            "stars_today": 99286,
+            "stars": 99294,
+            "stars_today": 99294,
             "url": "https://github.com/hacksider/Deep-Live-Cam"
         },
         {
@@ -318,14 +318,14 @@ window.__DATA__ = {
             "name": "OpenHands/OpenHands",
             "description": "🙌 OpenHands: AI-Driven Development",
             "language": "TypeScript",
-            "stars": 94893,
-            "stars_today": 94893,
+            "stars": 94904,
+            "stars_today": 94904,
             "url": "https://github.com/OpenHands/OpenHands"
         }
     ]
 },
   "products": {
-    "updated": "2026-12-04T22:13:19Z",
+    "updated": "2026-12-05T04:54:54Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2026-12-04T22:13:19Z",
+    "updated": "2026-12-05T04:54:54Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2026-12-04T22:13:19Z",
+    "updated": "2026-12-05T04:54:54Z",
     "signals": [
         {
             "source": "HackerNews",
-            "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-            "insight": "HN 热议：628 分 · 440 评论",
+            "title": "My OpenAI Dot made a discovery without me asking",
+            "insight": "HN 热议：353 分 · 146 评论",
             "sentiment": "positive",
-            "comments": 440,
-            "url": "https://an.dywa.ng/ecc.html",
+            "comments": 146,
+            "url": "https://echo.ls/dots-cwc/",
             "id": 1
         },
         {
             "source": "HackerNews",
-            "title": "Claude still falls for old jailbreak exploits",
-            "insight": "HN 热议：217 分 · 108 评论",
-            "sentiment": "positive",
-            "comments": 108,
-            "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+            "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+            "insight": "HN 热议：123 分 · 72 评论",
+            "sentiment": "neutral",
+            "comments": 72,
+            "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
             "id": 2
         },
         {
             "source": "HackerNews",
-            "title": "Intellectual Debt After Generative AI",
-            "insight": "HN 热议：408 分 · 307 评论",
+            "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+            "insight": "HN 热议：825 分 · 579 评论",
             "sentiment": "positive",
-            "comments": 307,
-            "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+            "comments": 579,
+            "url": "https://an.dywa.ng/ecc.html",
             "id": 3
         },
         {
             "source": "HackerNews",
-            "title": "C64 3D first person game written in assembly by an LLM",
-            "insight": "HN 热议：68 分 · 22 评论",
+            "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+            "insight": "HN 热议：125 分 · 17 评论",
             "sentiment": "neutral",
-            "comments": 22,
-            "url": "https://github.com/needlestack/lest-c64",
+            "comments": 17,
+            "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
             "id": 4
         },
         {
             "source": "HackerNews",
-            "title": "Who Is Accountable for the Acts of AI Systems?",
-            "insight": "HN 热议：30 分 · 35 评论",
+            "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+            "insight": "HN 热议：17 分 · 12 评论",
             "sentiment": "neutral",
-            "comments": 35,
-            "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
+            "comments": 12,
+            "url": "https://andonlabs.com/evals/mmm-bench",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2026-12-04T22:13:19Z",
+    "updated": "2026-12-05T04:54:54Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",
