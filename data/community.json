@@ -1,49 +1,49 @@
 {
-  "updated": "2026-12-05T04:54:54Z",
+  "updated": "2026-12-05T14:48:16Z",
   "signals": [
     {
       "source": "HackerNews",
       "title": "My OpenAI Dot made a discovery without me asking",
-      "insight": "HN 热议：353 分 · 146 评论",
+      "insight": "HN 热议：706 分 · 355 评论",
       "sentiment": "positive",
-      "comments": 146,
+      "comments": 355,
       "url": "https://echo.ls/dots-cwc/",
       "id": 1
     },
     {
       "source": "HackerNews",
-      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-      "insight": "HN 热议：123 分 · 72 评论",
-      "sentiment": "neutral",
-      "comments": 72,
-      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "insight": "HN 热议：950 分 · 637 评论",
+      "sentiment": "positive",
+      "comments": 637,
+      "url": "https://an.dywa.ng/ecc.html",
       "id": 2
     },
     {
       "source": "HackerNews",
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "insight": "HN 热议：825 分 · 579 评论",
-      "sentiment": "positive",
-      "comments": 579,
-      "url": "https://an.dywa.ng/ecc.html",
+      "title": "Drop the FFN – A Column Attention Transformer for TinyStories",
+      "insight": "HN 热议：8 分 · 0 评论",
+      "sentiment": "neutral",
+      "comments": 0,
+      "url": "https://github.com/jiaminres/drop-the-ffn",
       "id": 3
     },
     {
       "source": "HackerNews",
-      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-      "insight": "HN 热议：125 分 · 17 评论",
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "insight": "HN 热议：193 分 · 113 评论",
       "sentiment": "neutral",
-      "comments": 17,
-      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+      "comments": 113,
+      "url": "https://andonlabs.com/evals/mmm-bench",
       "id": 4
     },
     {
       "source": "HackerNews",
-      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
-      "insight": "HN 热议：17 分 · 12 评论",
+      "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
+      "insight": "HN 热议：149 分 · 74 评论",
       "sentiment": "neutral",
-      "comments": 12,
-      "url": "https://andonlabs.com/evals/mmm-bench",
+      "comments": 74,
+      "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
       "id": 5
     }
   ]
