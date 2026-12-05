@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2026-12-05T14:48:16Z",
+    "updated": "2026-12-05T22:02:57Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2026-12-05T14:48:16Z",
+    "updated": "2026-12-05T22:02:57Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -266,15 +266,15 @@ window.__DATA__ = {
     ]
 },
   "github_trending": {
-    "updated": "2026-12-05T14:48:16Z",
+    "updated": "2026-12-05T22:02:57Z",
     "repos": [
         {
             "rank": 1,
             "name": "Significant-Gravitas/AutoGPT",
             "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho",
             "language": "Python",
-            "stars": 188288,
-            "stars_today": 188288,
+            "stars": 188290,
+            "stars_today": 188290,
             "url": "https://github.com/Significant-Gravitas/AutoGPT"
         },
         {
@@ -282,8 +282,8 @@ window.__DATA__ = {
             "name": "f/prompts.chat",
             "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
             "language": "MDX",
-            "stars": 179314,
-            "stars_today": 179314,
+            "stars": 179320,
+            "stars_today": 179320,
             "url": "https://github.com/f/prompts.chat"
         },
         {
@@ -291,8 +291,8 @@ window.__DATA__ = {
             "name": "thedotmack/claude-mem",
             "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
             "language": "TypeScript",
-            "stars": 121832,
-            "stars_today": 121832,
+            "stars": 121869,
+            "stars_today": 121869,
             "url": "https://github.com/thedotmack/claude-mem"
         },
         {
@@ -300,8 +300,8 @@ window.__DATA__ = {
             "name": "rasbt/LLMs-from-scratch",
             "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
             "language": "Jupyter Notebook",
-            "stars": 109586,
-            "stars_today": 109586,
+            "stars": 109596,
+            "stars_today": 109596,
             "url": "https://github.com/rasbt/LLMs-from-scratch"
         },
         {
@@ -309,8 +309,8 @@ window.__DATA__ = {
             "name": "hacksider/Deep-Live-Cam",
             "description": "real time face swap and one-click video deepfake with only a single image",
             "language": "Python",
-            "stars": 99302,
-            "stars_today": 99302,
+            "stars": 99311,
+            "stars_today": 99311,
             "url": "https://github.com/hacksider/Deep-Live-Cam"
         },
         {
@@ -318,14 +318,14 @@ window.__DATA__ = {
             "name": "OpenHands/OpenHands",
             "description": "🙌 OpenHands: AI-Driven Development",
             "language": "TypeScript",
-            "stars": 94929,
-            "stars_today": 94929,
+            "stars": 94951,
+            "stars_today": 94951,
             "url": "https://github.com/OpenHands/OpenHands"
         }
     ]
 },
   "products": {
-    "updated": "2026-12-05T14:48:16Z",
+    "updated": "2026-12-05T22:02:57Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2026-12-05T14:48:16Z",
+    "updated": "2026-12-05T22:02:57Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2026-12-05T14:48:16Z",
+    "updated": "2026-12-05T22:02:57Z",
     "signals": [
         {
             "source": "HackerNews",
-            "title": "My OpenAI Dot made a discovery without me asking",
-            "insight": "HN 热议：706 分 · 355 评论",
+            "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+            "insight": "HN 热议：663 分 · 524 评论",
             "sentiment": "positive",
-            "comments": 355,
-            "url": "https://echo.ls/dots-cwc/",
+            "comments": 524,
+            "url": "https://www.anthropic.com/news/joint-statement-cryptography",
             "id": 1
         },
         {
             "source": "HackerNews",
-            "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-            "insight": "HN 热议：950 分 · 637 评论",
-            "sentiment": "positive",
-            "comments": 637,
-            "url": "https://an.dywa.ng/ecc.html",
+            "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+            "insight": "HN 热议：25 分 · 1 评论",
+            "sentiment": "neutral",
+            "comments": 1,
+            "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
             "id": 2
         },
         {
             "source": "HackerNews",
-            "title": "Drop the FFN – A Column Attention Transformer for TinyStories",
-            "insight": "HN 热议：8 分 · 0 评论",
-            "sentiment": "neutral",
-            "comments": 0,
-            "url": "https://github.com/jiaminres/drop-the-ffn",
+            "title": "Mistral Vibe: The coding agent for chonky codebases",
+            "insight": "HN 热议：248 分 · 94 评论",
+            "sentiment": "positive",
+            "comments": 94,
+            "url": "https://mistral.ai/products/vibe/",
             "id": 3
         },
         {
             "source": "HackerNews",
-            "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
-            "insight": "HN 热议：193 分 · 113 评论",
+            "title": "Anthropic is not living up to its ideals",
+            "insight": "HN 热议：135 分 · 76 评论",
             "sentiment": "neutral",
-            "comments": 113,
-            "url": "https://andonlabs.com/evals/mmm-bench",
+            "comments": 76,
+            "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
             "id": 4
         },
         {
             "source": "HackerNews",
-            "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
-            "insight": "HN 热议：149 分 · 74 评论",
+            "title": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+            "insight": "HN 热议：4 分 · 0 评论",
             "sentiment": "neutral",
-            "comments": 74,
-            "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
+            "comments": 0,
+            "url": "https://d20bench.com",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2026-12-05T14:48:16Z",
+    "updated": "2026-12-05T22:02:57Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",
