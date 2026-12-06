@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2026-12-06T14:46:35Z",
+    "updated": "2026-12-06T22:07:05Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2026-12-06T14:46:35Z",
+    "updated": "2026-12-06T22:07:05Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -266,15 +266,15 @@ window.__DATA__ = {
     ]
 },
   "github_trending": {
-    "updated": "2026-12-06T14:46:35Z",
+    "updated": "2026-12-06T22:07:05Z",
     "repos": [
         {
             "rank": 1,
             "name": "Significant-Gravitas/AutoGPT",
             "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho",
             "language": "Python",
-            "stars": 188301,
-            "stars_today": 188301,
+            "stars": 188313,
+            "stars_today": 188313,
             "url": "https://github.com/Significant-Gravitas/AutoGPT"
         },
         {
@@ -282,8 +282,8 @@ window.__DATA__ = {
             "name": "f/prompts.chat",
             "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
             "language": "MDX",
-            "stars": 179354,
-            "stars_today": 179354,
+            "stars": 179361,
+            "stars_today": 179361,
             "url": "https://github.com/f/prompts.chat"
         },
         {
@@ -291,8 +291,8 @@ window.__DATA__ = {
             "name": "thedotmack/claude-mem",
             "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
             "language": "TypeScript",
-            "stars": 121954,
-            "stars_today": 121954,
+            "stars": 122000,
+            "stars_today": 122000,
             "url": "https://github.com/thedotmack/claude-mem"
         },
         {
@@ -300,8 +300,8 @@ window.__DATA__ = {
             "name": "rasbt/LLMs-from-scratch",
             "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
             "language": "Jupyter Notebook",
-            "stars": 109623,
-            "stars_today": 109623,
+            "stars": 109636,
+            "stars_today": 109636,
             "url": "https://github.com/rasbt/LLMs-from-scratch"
         },
         {
@@ -309,8 +309,8 @@ window.__DATA__ = {
             "name": "hacksider/Deep-Live-Cam",
             "description": "real time face swap and one-click video deepfake with only a single image",
             "language": "Python",
-            "stars": 99328,
-            "stars_today": 99328,
+            "stars": 99334,
+            "stars_today": 99334,
             "url": "https://github.com/hacksider/Deep-Live-Cam"
         },
         {
@@ -318,14 +318,14 @@ window.__DATA__ = {
             "name": "OpenHands/OpenHands",
             "description": "🙌 OpenHands: AI-Driven Development",
             "language": "TypeScript",
-            "stars": 94998,
-            "stars_today": 94998,
+            "stars": 95021,
+            "stars_today": 95021,
             "url": "https://github.com/OpenHands/OpenHands"
         }
     ]
 },
   "products": {
-    "updated": "2026-12-06T14:46:35Z",
+    "updated": "2026-12-06T22:07:05Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2026-12-06T14:46:35Z",
+    "updated": "2026-12-06T22:07:05Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2026-12-06T14:46:35Z",
+    "updated": "2026-12-06T22:07:05Z",
     "signals": [
         {
             "source": "HackerNews",
             "title": "LLM UI Smells and How to Avoid Them",
-            "insight": "HN 热议：62 分 · 28 评论",
-            "sentiment": "neutral",
-            "comments": 28,
+            "insight": "HN 热议：533 分 · 242 评论",
+            "sentiment": "positive",
+            "comments": 242,
             "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
             "id": 1
         },
         {
             "source": "HackerNews",
-            "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-            "insight": "HN 热议：1167 分 · 775 评论",
-            "sentiment": "positive",
-            "comments": 775,
-            "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+            "title": "Learnings from running an LLM honeypot network",
+            "insight": "HN 热议：31 分 · 6 评论",
+            "sentiment": "neutral",
+            "comments": 6,
+            "url": "https://vectoral.com/blog/llm-honeypot-network",
             "id": 2
         },
         {
             "source": "HackerNews",
-            "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-            "insight": "HN 热议：312 分 · 98 评论",
-            "sentiment": "positive",
-            "comments": 98,
-            "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+            "title": "OpenAI trails internal targets in year-end push to increase revenue",
+            "insight": "HN 热议：18 分 · 10 评论",
+            "sentiment": "neutral",
+            "comments": 10,
+            "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
             "id": 3
         },
         {
             "source": "HackerNews",
-            "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-            "insight": "HN 热议：245 分 · 94 评论",
-            "sentiment": "positive",
-            "comments": 94,
-            "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+            "title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
+            "insight": "HN 热议：50 分 · 10 评论",
+            "sentiment": "neutral",
+            "comments": 10,
+            "url": "https://cactuscompute.com/blog/mirage",
             "id": 4
         },
         {
             "source": "HackerNews",
             "title": "The bitter lesson for agent memory",
-            "insight": "HN 热议：419 分 · 138 评论",
+            "insight": "HN 热议：519 分 · 164 评论",
             "sentiment": "positive",
-            "comments": 138,
+            "comments": 164,
             "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2026-12-06T14:46:35Z",
+    "updated": "2026-12-06T22:07:05Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",

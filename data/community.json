@@ -1,48 +1,48 @@
 {
-  "updated": "2026-12-06T14:46:35Z",
+  "updated": "2026-12-06T22:07:05Z",
   "signals": [
     {
       "source": "HackerNews",
       "title": "LLM UI Smells and How to Avoid Them",
-      "insight": "HN 热议：62 分 · 28 评论",
-      "sentiment": "neutral",
-      "comments": 28,
+      "insight": "HN 热议：533 分 · 242 评论",
+      "sentiment": "positive",
+      "comments": 242,
       "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
       "id": 1
     },
     {
       "source": "HackerNews",
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "insight": "HN 热议：1167 分 · 775 评论",
-      "sentiment": "positive",
-      "comments": 775,
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "title": "Learnings from running an LLM honeypot network",
+      "insight": "HN 热议：31 分 · 6 评论",
+      "sentiment": "neutral",
+      "comments": 6,
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
       "id": 2
     },
     {
       "source": "HackerNews",
-      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-      "insight": "HN 热议：312 分 · 98 评论",
-      "sentiment": "positive",
-      "comments": 98,
-      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "title": "OpenAI trails internal targets in year-end push to increase revenue",
+      "insight": "HN 热议：18 分 · 10 评论",
+      "sentiment": "neutral",
+      "comments": 10,
+      "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
       "id": 3
     },
     {
       "source": "HackerNews",
-      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-      "insight": "HN 热议：245 分 · 94 评论",
-      "sentiment": "positive",
-      "comments": 94,
-      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
+      "insight": "HN 热议：50 分 · 10 评论",
+      "sentiment": "neutral",
+      "comments": 10,
+      "url": "https://cactuscompute.com/blog/mirage",
       "id": 4
     },
     {
       "source": "HackerNews",
       "title": "The bitter lesson for agent memory",
-      "insight": "HN 热议：419 分 · 138 评论",
+      "insight": "HN 热议：519 分 · 164 评论",
       "sentiment": "positive",
-      "comments": 138,
+      "comments": 164,
       "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
       "id": 5
     }
