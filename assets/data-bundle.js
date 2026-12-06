@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2026-12-05T22:02:57Z",
+    "updated": "2026-12-06T04:33:07Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2026-12-05T22:02:57Z",
+    "updated": "2026-12-06T04:33:07Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -266,15 +266,15 @@ window.__DATA__ = {
     ]
 },
   "github_trending": {
-    "updated": "2026-12-05T22:02:57Z",
+    "updated": "2026-12-06T04:33:07Z",
     "repos": [
         {
             "rank": 1,
             "name": "Significant-Gravitas/AutoGPT",
             "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho",
             "language": "Python",
-            "stars": 188290,
-            "stars_today": 188290,
+            "stars": 188299,
+            "stars_today": 188299,
             "url": "https://github.com/Significant-Gravitas/AutoGPT"
         },
         {
@@ -282,8 +282,8 @@ window.__DATA__ = {
             "name": "f/prompts.chat",
             "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
             "language": "MDX",
-            "stars": 179320,
-            "stars_today": 179320,
+            "stars": 179327,
+            "stars_today": 179327,
             "url": "https://github.com/f/prompts.chat"
         },
         {
@@ -291,8 +291,8 @@ window.__DATA__ = {
             "name": "thedotmack/claude-mem",
             "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
             "language": "TypeScript",
-            "stars": 121869,
-            "stars_today": 121869,
+            "stars": 121894,
+            "stars_today": 121894,
             "url": "https://github.com/thedotmack/claude-mem"
         },
         {
@@ -300,8 +300,8 @@ window.__DATA__ = {
             "name": "rasbt/LLMs-from-scratch",
             "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
             "language": "Jupyter Notebook",
-            "stars": 109596,
-            "stars_today": 109596,
+            "stars": 109603,
+            "stars_today": 109603,
             "url": "https://github.com/rasbt/LLMs-from-scratch"
         },
         {
@@ -309,8 +309,8 @@ window.__DATA__ = {
             "name": "hacksider/Deep-Live-Cam",
             "description": "real time face swap and one-click video deepfake with only a single image",
             "language": "Python",
-            "stars": 99311,
-            "stars_today": 99311,
+            "stars": 99319,
+            "stars_today": 99319,
             "url": "https://github.com/hacksider/Deep-Live-Cam"
         },
         {
@@ -318,14 +318,14 @@ window.__DATA__ = {
             "name": "OpenHands/OpenHands",
             "description": "🙌 OpenHands: AI-Driven Development",
             "language": "TypeScript",
-            "stars": 94951,
-            "stars_today": 94951,
+            "stars": 94968,
+            "stars_today": 94968,
             "url": "https://github.com/OpenHands/OpenHands"
         }
     ]
 },
   "products": {
-    "updated": "2026-12-05T22:02:57Z",
+    "updated": "2026-12-06T04:33:07Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2026-12-05T22:02:57Z",
+    "updated": "2026-12-06T04:33:07Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2026-12-05T22:02:57Z",
+    "updated": "2026-12-06T04:33:07Z",
     "signals": [
         {
             "source": "HackerNews",
             "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-            "insight": "HN 热议：663 分 · 524 评论",
+            "insight": "HN 热议：985 分 · 694 评论",
             "sentiment": "positive",
-            "comments": 524,
+            "comments": 694,
             "url": "https://www.anthropic.com/news/joint-statement-cryptography",
             "id": 1
         },
         {
             "source": "HackerNews",
-            "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-            "insight": "HN 热议：25 分 · 1 评论",
+            "title": "The bitter lesson for agent memory",
+            "insight": "HN 热议：178 分 · 60 评论",
             "sentiment": "neutral",
-            "comments": 1,
-            "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+            "comments": 60,
+            "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
             "id": 2
         },
         {
             "source": "HackerNews",
-            "title": "Mistral Vibe: The coding agent for chonky codebases",
-            "insight": "HN 热议：248 分 · 94 评论",
-            "sentiment": "positive",
-            "comments": 94,
-            "url": "https://mistral.ai/products/vibe/",
+            "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+            "insight": "HN 热议：31 分 · 3 评论",
+            "sentiment": "neutral",
+            "comments": 3,
+            "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
             "id": 3
         },
         {
             "source": "HackerNews",
-            "title": "Anthropic is not living up to its ideals",
-            "insight": "HN 热议：135 分 · 76 评论",
+            "title": "I gave Claude a $100 drone and some instructions",
+            "insight": "HN 热议：93 分 · 24 评论",
             "sentiment": "neutral",
-            "comments": 76,
-            "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+            "comments": 24,
+            "url": "https://oleksgorpynich.com/blog/claude-drone",
             "id": 4
         },
         {
             "source": "HackerNews",
-            "title": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
-            "insight": "HN 热议：4 分 · 0 评论",
+            "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+            "insight": "HN 热议：11 分 · 0 评论",
             "sentiment": "neutral",
             "comments": 0,
-            "url": "https://d20bench.com",
+            "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2026-12-05T22:02:57Z",
+    "updated": "2026-12-06T04:33:07Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",
