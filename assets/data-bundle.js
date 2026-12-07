@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2026-12-07T04:53:07Z",
+    "updated": "2026-12-07T17:42:41Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2026-12-07T04:53:07Z",
+    "updated": "2026-12-07T17:42:41Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -325,7 +325,7 @@ window.__DATA__ = {
     ]
 },
   "products": {
-    "updated": "2026-12-07T04:53:07Z",
+    "updated": "2026-12-07T17:42:41Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2026-12-07T04:53:07Z",
+    "updated": "2026-12-07T17:42:41Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2026-12-07T04:53:07Z",
+    "updated": "2026-12-07T17:42:41Z",
     "signals": [
         {
             "source": "HackerNews",
-            "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
-            "insight": "HN 热议：57 分 · 16 评论",
+            "title": "Little Snitch 7 is available",
+            "insight": "HN 热议：67 分 · 47 评论",
             "sentiment": "neutral",
-            "comments": 16,
-            "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+            "comments": 47,
+            "url": "https://www.obdev.at/products/littlesnitch/index.html",
             "id": 1
         },
         {
             "source": "HackerNews",
-            "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
-            "insight": "HN 热议：46 分 · 28 评论",
+            "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+            "insight": "HN 热议：195 分 · 63 评论",
             "sentiment": "neutral",
-            "comments": 28,
-            "url": "https://www.cnas.org/publications/reports/sovereign-agents",
+            "comments": 63,
+            "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
             "id": 2
         },
         {
             "source": "HackerNews",
             "title": "NSA weighing restrictions on AI-powered cryptography work",
-            "insight": "HN 热议：231 分 · 221 评论",
+            "insight": "HN 热议：446 分 · 461 评论",
             "sentiment": "positive",
-            "comments": 221,
+            "comments": 461,
             "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
             "id": 3
         },
         {
             "source": "HackerNews",
-            "title": "LLM UI smells and how to avoid them",
-            "insight": "HN 热议：852 分 · 293 评论",
+            "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+            "insight": "HN 热议：223 分 · 184 评论",
             "sentiment": "positive",
-            "comments": 293,
-            "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+            "comments": 184,
+            "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
             "id": 4
         },
         {
             "source": "HackerNews",
-            "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
-            "insight": "HN 热议：251 分 · 64 评论",
+            "title": "The bitter lesson for agent memory",
+            "insight": "HN 热议：676 分 · 202 评论",
             "sentiment": "positive",
-            "comments": 64,
-            "url": "https://twitter.com/game00dev/status/2129709935953076495",
+            "comments": 202,
+            "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2026-12-07T04:53:07Z",
+    "updated": "2026-12-07T17:42:41Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",
