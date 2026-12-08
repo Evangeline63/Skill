@@ -1,49 +1,49 @@
 {
-  "updated": "2026-12-08T05:50:36Z",
+  "updated": "2026-12-08T17:18:45Z",
   "signals": [
     {
       "source": "HackerNews",
-      "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
-      "insight": "HN 热议：70 分 · 5 评论",
-      "sentiment": "neutral",
-      "comments": 5,
-      "url": "https://zhoujingyu.com/nedo/",
+      "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+      "insight": "HN 热议：586 分 · 567 评论",
+      "sentiment": "positive",
+      "comments": 567,
+      "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
       "id": 1
     },
     {
       "source": "HackerNews",
-      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-      "insight": "HN 热议：262 分 · 236 评论",
-      "sentiment": "positive",
-      "comments": 236,
-      "url": "https://news.ycombinator.com/item?id=50796504",
+      "title": "Trust no single read: repairing 40-year-old Apple II floppies by majority vote",
+      "insight": "HN 热议：51 分 · 27 评论",
+      "sentiment": "neutral",
+      "comments": 27,
+      "url": "https://norsewanderer.com/blog/BlogDSK7.html",
       "id": 2
     },
     {
       "source": "HackerNews",
-      "title": "Critical Vulnerability Chain in TeamViewer Clients",
-      "insight": "HN 热议：543 分 · 147 评论",
-      "sentiment": "positive",
-      "comments": 147,
-      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "title": "Anthropic makes first payment in record £1.1B settlement",
+      "insight": "HN 热议：68 分 · 55 评论",
+      "sentiment": "neutral",
+      "comments": 55,
+      "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
       "id": 3
     },
     {
       "source": "HackerNews",
-      "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
-      "insight": "HN 热议：16 分 · 8 评论",
-      "sentiment": "neutral",
-      "comments": 8,
-      "url": "https://getfrostbyte.dev/?via=hn",
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "insight": "HN 热议：461 分 · 414 评论",
+      "sentiment": "positive",
+      "comments": 414,
+      "url": "https://news.ycombinator.com/item?id=50796504",
       "id": 4
     },
     {
       "source": "HackerNews",
-      "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
-      "insight": "HN 热议：125 分 · 55 评论",
+      "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+      "insight": "HN 热议：158 分 · 22 评论",
       "sentiment": "neutral",
-      "comments": 55,
-      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
+      "comments": 22,
+      "url": "https://zhoujingyu.com/nedo/",
       "id": 5
     }
   ]

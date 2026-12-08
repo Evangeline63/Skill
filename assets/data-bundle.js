@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2026-12-08T05:50:36Z",
+    "updated": "2026-12-08T17:18:45Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2026-12-08T05:50:36Z",
+    "updated": "2026-12-08T17:18:45Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -266,15 +266,15 @@ window.__DATA__ = {
     ]
 },
   "github_trending": {
-    "updated": "2026-12-07T04:53:07Z",
+    "updated": "2026-12-08T17:18:45Z",
     "repos": [
         {
             "rank": 1,
             "name": "Significant-Gravitas/AutoGPT",
             "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho",
             "language": "Python",
-            "stars": 188320,
-            "stars_today": 188320,
+            "stars": 188364,
+            "stars_today": 188364,
             "url": "https://github.com/Significant-Gravitas/AutoGPT"
         },
         {
@@ -282,8 +282,8 @@ window.__DATA__ = {
             "name": "f/prompts.chat",
             "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
             "language": "MDX",
-            "stars": 179380,
-            "stars_today": 179380,
+            "stars": 179538,
+            "stars_today": 179538,
             "url": "https://github.com/f/prompts.chat"
         },
         {
@@ -291,8 +291,8 @@ window.__DATA__ = {
             "name": "thedotmack/claude-mem",
             "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
             "language": "TypeScript",
-            "stars": 122042,
-            "stars_today": 122042,
+            "stars": 122226,
+            "stars_today": 122226,
             "url": "https://github.com/thedotmack/claude-mem"
         },
         {
@@ -300,8 +300,8 @@ window.__DATA__ = {
             "name": "rasbt/LLMs-from-scratch",
             "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
             "language": "Jupyter Notebook",
-            "stars": 109648,
-            "stars_today": 109648,
+            "stars": 109720,
+            "stars_today": 109720,
             "url": "https://github.com/rasbt/LLMs-from-scratch"
         },
         {
@@ -309,8 +309,8 @@ window.__DATA__ = {
             "name": "hacksider/Deep-Live-Cam",
             "description": "real time face swap and one-click video deepfake with only a single image",
             "language": "Python",
-            "stars": 99341,
-            "stars_today": 99341,
+            "stars": 99369,
+            "stars_today": 99369,
             "url": "https://github.com/hacksider/Deep-Live-Cam"
         },
         {
@@ -318,14 +318,14 @@ window.__DATA__ = {
             "name": "OpenHands/OpenHands",
             "description": "🙌 OpenHands: AI-Driven Development",
             "language": "TypeScript",
-            "stars": 95032,
-            "stars_today": 95032,
+            "stars": 95145,
+            "stars_today": 95145,
             "url": "https://github.com/OpenHands/OpenHands"
         }
     ]
 },
   "products": {
-    "updated": "2026-12-08T05:50:36Z",
+    "updated": "2026-12-08T17:18:45Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2026-12-08T05:50:36Z",
+    "updated": "2026-12-08T17:18:45Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2026-12-08T05:50:36Z",
+    "updated": "2026-12-08T17:18:45Z",
     "signals": [
         {
             "source": "HackerNews",
-            "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
-            "insight": "HN 热议：70 分 · 5 评论",
-            "sentiment": "neutral",
-            "comments": 5,
-            "url": "https://zhoujingyu.com/nedo/",
+            "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+            "insight": "HN 热议：586 分 · 567 评论",
+            "sentiment": "positive",
+            "comments": 567,
+            "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
             "id": 1
         },
         {
             "source": "HackerNews",
-            "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-            "insight": "HN 热议：262 分 · 236 评论",
-            "sentiment": "positive",
-            "comments": 236,
-            "url": "https://news.ycombinator.com/item?id=50796504",
+            "title": "Trust no single read: repairing 40-year-old Apple II floppies by majority vote",
+            "insight": "HN 热议：51 分 · 27 评论",
+            "sentiment": "neutral",
+            "comments": 27,
+            "url": "https://norsewanderer.com/blog/BlogDSK7.html",
             "id": 2
         },
         {
             "source": "HackerNews",
-            "title": "Critical Vulnerability Chain in TeamViewer Clients",
-            "insight": "HN 热议：543 分 · 147 评论",
-            "sentiment": "positive",
-            "comments": 147,
-            "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+            "title": "Anthropic makes first payment in record £1.1B settlement",
+            "insight": "HN 热议：68 分 · 55 评论",
+            "sentiment": "neutral",
+            "comments": 55,
+            "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
             "id": 3
         },
         {
             "source": "HackerNews",
-            "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
-            "insight": "HN 热议：16 分 · 8 评论",
-            "sentiment": "neutral",
-            "comments": 8,
-            "url": "https://getfrostbyte.dev/?via=hn",
+            "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+            "insight": "HN 热议：461 分 · 414 评论",
+            "sentiment": "positive",
+            "comments": 414,
+            "url": "https://news.ycombinator.com/item?id=50796504",
             "id": 4
         },
         {
             "source": "HackerNews",
-            "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
-            "insight": "HN 热议：125 分 · 55 评论",
+            "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+            "insight": "HN 热议：158 分 · 22 评论",
             "sentiment": "neutral",
-            "comments": 55,
-            "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
+            "comments": 22,
+            "url": "https://zhoujingyu.com/nedo/",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2026-12-08T05:50:36Z",
+    "updated": "2026-12-08T17:18:45Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",
