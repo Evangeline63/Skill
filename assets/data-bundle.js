@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2026-12-07T17:42:41Z",
+    "updated": "2026-12-08T05:50:36Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2026-12-07T17:42:41Z",
+    "updated": "2026-12-08T05:50:36Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -325,7 +325,7 @@ window.__DATA__ = {
     ]
 },
   "products": {
-    "updated": "2026-12-07T17:42:41Z",
+    "updated": "2026-12-08T05:50:36Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2026-12-07T17:42:41Z",
+    "updated": "2026-12-08T05:50:36Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2026-12-07T17:42:41Z",
+    "updated": "2026-12-08T05:50:36Z",
     "signals": [
         {
             "source": "HackerNews",
-            "title": "Little Snitch 7 is available",
-            "insight": "HN 热议：67 分 · 47 评论",
+            "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+            "insight": "HN 热议：70 分 · 5 评论",
             "sentiment": "neutral",
-            "comments": 47,
-            "url": "https://www.obdev.at/products/littlesnitch/index.html",
+            "comments": 5,
+            "url": "https://zhoujingyu.com/nedo/",
             "id": 1
         },
         {
             "source": "HackerNews",
-            "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-            "insight": "HN 热议：195 分 · 63 评论",
-            "sentiment": "neutral",
-            "comments": 63,
-            "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+            "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+            "insight": "HN 热议：262 分 · 236 评论",
+            "sentiment": "positive",
+            "comments": 236,
+            "url": "https://news.ycombinator.com/item?id=50796504",
             "id": 2
         },
         {
             "source": "HackerNews",
-            "title": "NSA weighing restrictions on AI-powered cryptography work",
-            "insight": "HN 热议：446 分 · 461 评论",
+            "title": "Critical Vulnerability Chain in TeamViewer Clients",
+            "insight": "HN 热议：543 分 · 147 评论",
             "sentiment": "positive",
-            "comments": 461,
-            "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+            "comments": 147,
+            "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
             "id": 3
         },
         {
             "source": "HackerNews",
-            "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
-            "insight": "HN 热议：223 分 · 184 评论",
-            "sentiment": "positive",
-            "comments": 184,
-            "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+            "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+            "insight": "HN 热议：16 分 · 8 评论",
+            "sentiment": "neutral",
+            "comments": 8,
+            "url": "https://getfrostbyte.dev/?via=hn",
             "id": 4
         },
         {
             "source": "HackerNews",
-            "title": "The bitter lesson for agent memory",
-            "insight": "HN 热议：676 分 · 202 评论",
-            "sentiment": "positive",
-            "comments": 202,
-            "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+            "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+            "insight": "HN 热议：125 分 · 55 评论",
+            "sentiment": "neutral",
+            "comments": 55,
+            "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2026-12-07T17:42:41Z",
+    "updated": "2026-12-08T05:50:36Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",
