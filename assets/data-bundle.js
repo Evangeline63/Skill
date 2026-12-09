@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2026-12-08T17:18:45Z",
+    "updated": "2026-12-09T02:57:44Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2026-12-08T17:18:45Z",
+    "updated": "2026-12-09T02:57:44Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -266,15 +266,15 @@ window.__DATA__ = {
     ]
 },
   "github_trending": {
-    "updated": "2026-12-08T17:18:45Z",
+    "updated": "2026-12-09T02:57:44Z",
     "repos": [
         {
             "rank": 1,
             "name": "Significant-Gravitas/AutoGPT",
             "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho",
             "language": "Python",
-            "stars": 188364,
-            "stars_today": 188364,
+            "stars": 188378,
+            "stars_today": 188378,
             "url": "https://github.com/Significant-Gravitas/AutoGPT"
         },
         {
@@ -282,8 +282,8 @@ window.__DATA__ = {
             "name": "f/prompts.chat",
             "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
             "language": "MDX",
-            "stars": 179538,
-            "stars_today": 179538,
+            "stars": 179562,
+            "stars_today": 179562,
             "url": "https://github.com/f/prompts.chat"
         },
         {
@@ -291,8 +291,8 @@ window.__DATA__ = {
             "name": "thedotmack/claude-mem",
             "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
             "language": "TypeScript",
-            "stars": 122226,
-            "stars_today": 122226,
+            "stars": 122273,
+            "stars_today": 122273,
             "url": "https://github.com/thedotmack/claude-mem"
         },
         {
@@ -300,8 +300,8 @@ window.__DATA__ = {
             "name": "rasbt/LLMs-from-scratch",
             "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
             "language": "Jupyter Notebook",
-            "stars": 109720,
-            "stars_today": 109720,
+            "stars": 109735,
+            "stars_today": 109735,
             "url": "https://github.com/rasbt/LLMs-from-scratch"
         },
         {
@@ -309,8 +309,8 @@ window.__DATA__ = {
             "name": "hacksider/Deep-Live-Cam",
             "description": "real time face swap and one-click video deepfake with only a single image",
             "language": "Python",
-            "stars": 99369,
-            "stars_today": 99369,
+            "stars": 99378,
+            "stars_today": 99378,
             "url": "https://github.com/hacksider/Deep-Live-Cam"
         },
         {
@@ -318,14 +318,14 @@ window.__DATA__ = {
             "name": "OpenHands/OpenHands",
             "description": "🙌 OpenHands: AI-Driven Development",
             "language": "TypeScript",
-            "stars": 95145,
-            "stars_today": 95145,
+            "stars": 95179,
+            "stars_today": 95179,
             "url": "https://github.com/OpenHands/OpenHands"
         }
     ]
 },
   "products": {
-    "updated": "2026-12-08T17:18:45Z",
+    "updated": "2026-12-09T02:57:44Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2026-12-08T17:18:45Z",
+    "updated": "2026-12-09T02:57:44Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2026-12-08T17:18:45Z",
+    "updated": "2026-12-09T02:57:44Z",
     "signals": [
         {
             "source": "HackerNews",
-            "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
-            "insight": "HN 热议：586 分 · 567 评论",
+            "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+            "insight": "HN 热议：230 分 · 77 评论",
             "sentiment": "positive",
-            "comments": 567,
-            "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+            "comments": 77,
+            "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
             "id": 1
         },
         {
             "source": "HackerNews",
-            "title": "Trust no single read: repairing 40-year-old Apple II floppies by majority vote",
-            "insight": "HN 热议：51 分 · 27 评论",
-            "sentiment": "neutral",
-            "comments": 27,
-            "url": "https://norsewanderer.com/blog/BlogDSK7.html",
+            "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+            "insight": "HN 热议：698 分 · 496 评论",
+            "sentiment": "positive",
+            "comments": 496,
+            "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
             "id": 2
         },
         {
             "source": "HackerNews",
-            "title": "Anthropic makes first payment in record £1.1B settlement",
-            "insight": "HN 热议：68 分 · 55 评论",
-            "sentiment": "neutral",
-            "comments": 55,
-            "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
+            "title": "State of AI, 2026",
+            "insight": "HN 热议：334 分 · 122 评论",
+            "sentiment": "positive",
+            "comments": 122,
+            "url": "https://openrouter.ai/state-of-ai/2026",
             "id": 3
         },
         {
             "source": "HackerNews",
-            "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-            "insight": "HN 热议：461 分 · 414 评论",
+            "title": "Local LLM development is here?",
+            "insight": "HN 热议：264 分 · 288 评论",
             "sentiment": "positive",
-            "comments": 414,
-            "url": "https://news.ycombinator.com/item?id=50796504",
+            "comments": 288,
+            "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
             "id": 4
         },
         {
             "source": "HackerNews",
-            "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
-            "insight": "HN 热议：158 分 · 22 评论",
+            "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+            "insight": "HN 热议：87 分 · 31 评论",
             "sentiment": "neutral",
-            "comments": 22,
-            "url": "https://zhoujingyu.com/nedo/",
+            "comments": 31,
+            "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2026-12-08T17:18:45Z",
+    "updated": "2026-12-09T02:57:44Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",
