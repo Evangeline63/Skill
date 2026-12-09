@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2026-12-09T02:57:44Z",
+    "updated": "2026-12-09T15:50:53Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2026-12-09T02:57:44Z",
+    "updated": "2026-12-09T15:50:53Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -325,7 +325,7 @@ window.__DATA__ = {
     ]
 },
   "products": {
-    "updated": "2026-12-09T02:57:44Z",
+    "updated": "2026-12-09T15:50:53Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2026-12-09T02:57:44Z",
+    "updated": "2026-12-09T15:50:53Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2026-12-09T02:57:44Z",
+    "updated": "2026-12-09T15:50:53Z",
     "signals": [
         {
             "source": "HackerNews",
-            "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-            "insight": "HN 热议：230 分 · 77 评论",
-            "sentiment": "positive",
-            "comments": 77,
-            "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+            "title": "Theta. The first foundation model of neural networks",
+            "insight": "HN 热议：27 分 · 8 评论",
+            "sentiment": "neutral",
+            "comments": 8,
+            "url": "https://weightspacelabs.ai/theta/",
             "id": 1
         },
         {
             "source": "HackerNews",
-            "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-            "insight": "HN 热议：698 分 · 496 评论",
-            "sentiment": "positive",
-            "comments": 496,
-            "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+            "title": "Why are we taking AI executives seriously?",
+            "insight": "HN 热议：134 分 · 64 评论",
+            "sentiment": "neutral",
+            "comments": 64,
+            "url": "https://news.ycombinator.com/item?id=50822944",
             "id": 2
         },
         {
             "source": "HackerNews",
-            "title": "State of AI, 2026",
-            "insight": "HN 热议：334 分 · 122 评论",
+            "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+            "insight": "HN 热议：987 分 · 643 评论",
             "sentiment": "positive",
-            "comments": 122,
-            "url": "https://openrouter.ai/state-of-ai/2026",
+            "comments": 643,
+            "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
             "id": 3
         },
         {
             "source": "HackerNews",
-            "title": "Local LLM development is here?",
-            "insight": "HN 热议：264 分 · 288 评论",
+            "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+            "insight": "HN 热议：432 分 · 177 评论",
             "sentiment": "positive",
-            "comments": 288,
-            "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+            "comments": 177,
+            "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
             "id": 4
         },
         {
             "source": "HackerNews",
-            "title": "Cloudflare CLI (cf) 1.0 is now generally available",
-            "insight": "HN 热议：87 分 · 31 评论",
-            "sentiment": "neutral",
-            "comments": 31,
-            "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+            "title": "State of AI, 2026",
+            "insight": "HN 热议：549 分 · 189 评论",
+            "sentiment": "positive",
+            "comments": 189,
+            "url": "https://openrouter.ai/state-of-ai/2026",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2026-12-09T02:57:44Z",
+    "updated": "2026-12-09T15:50:53Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",
