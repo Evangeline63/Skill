@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2026-12-10T07:11:17Z",
+    "updated": "2026-12-11T02:05:54Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2026-12-10T07:11:17Z",
+    "updated": "2026-12-11T02:05:54Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -266,15 +266,15 @@ window.__DATA__ = {
     ]
 },
   "github_trending": {
-    "updated": "2026-12-10T07:11:17Z",
+    "updated": "2026-12-11T02:05:54Z",
     "repos": [
         {
             "rank": 1,
             "name": "Significant-Gravitas/AutoGPT",
             "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho",
             "language": "Python",
-            "stars": 188403,
-            "stars_today": 188403,
+            "stars": 188434,
+            "stars_today": 188434,
             "url": "https://github.com/Significant-Gravitas/AutoGPT"
         },
         {
@@ -282,8 +282,8 @@ window.__DATA__ = {
             "name": "f/prompts.chat",
             "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
             "language": "MDX",
-            "stars": 179727,
-            "stars_today": 179727,
+            "stars": 179801,
+            "stars_today": 179801,
             "url": "https://github.com/f/prompts.chat"
         },
         {
@@ -291,8 +291,8 @@ window.__DATA__ = {
             "name": "thedotmack/claude-mem",
             "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
             "language": "TypeScript",
-            "stars": 122407,
-            "stars_today": 122407,
+            "stars": 122511,
+            "stars_today": 122511,
             "url": "https://github.com/thedotmack/claude-mem"
         },
         {
@@ -300,32 +300,32 @@ window.__DATA__ = {
             "name": "rasbt/LLMs-from-scratch",
             "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
             "language": "Jupyter Notebook",
-            "stars": 109776,
-            "stars_today": 109776,
+            "stars": 109804,
+            "stars_today": 109804,
             "url": "https://github.com/rasbt/LLMs-from-scratch"
         },
         {
             "rank": 5,
-            "name": "hacksider/Deep-Live-Cam",
-            "description": "real time face swap and one-click video deepfake with only a single image",
-            "language": "Python",
-            "stars": 99413,
-            "stars_today": 99413,
-            "url": "https://github.com/hacksider/Deep-Live-Cam"
-        },
-        {
-            "rank": 6,
             "name": "OpenHands/OpenHands",
             "description": "🙌 OpenHands: AI-Driven Development",
             "language": "TypeScript",
-            "stars": 95265,
-            "stars_today": 95265,
+            "stars": 95317,
+            "stars_today": 95317,
             "url": "https://github.com/OpenHands/OpenHands"
+        },
+        {
+            "rank": 6,
+            "name": "mvanhorn/last30days-skill",
+            "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Pol",
+            "language": "Python",
+            "stars": 83263,
+            "stars_today": 83263,
+            "url": "https://github.com/mvanhorn/last30days-skill"
         }
     ]
 },
   "products": {
-    "updated": "2026-12-10T07:11:17Z",
+    "updated": "2026-12-11T02:05:54Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2026-12-10T07:11:17Z",
+    "updated": "2026-12-11T02:05:54Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2026-12-10T07:11:17Z",
+    "updated": "2026-12-11T02:05:54Z",
     "signals": [
         {
             "source": "HackerNews",
-            "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
-            "insight": "HN 热议：181 分 · 100 评论",
-            "sentiment": "neutral",
-            "comments": 100,
-            "url": "https://github.com/facebookresearch/universal-brain",
+            "title": "Gemini Transcribe 1",
+            "insight": "HN 热议：418 分 · 239 评论",
+            "sentiment": "positive",
+            "comments": 239,
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
             "id": 1
         },
         {
             "source": "HackerNews",
-            "title": "US draft law that could restrict publication of open weights AI models [pdf]",
-            "insight": "HN 热议：208 分 · 131 评论",
-            "sentiment": "positive",
-            "comments": 131,
-            "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+            "title": "Artex: AI autonomous penetration testing system",
+            "insight": "HN 热议：26 分 · 7 评论",
+            "sentiment": "neutral",
+            "comments": 7,
+            "url": "https://github.com/BaaRai/ARTEX",
             "id": 2
         },
         {
             "source": "HackerNews",
-            "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
-            "insight": "HN 热议：156 分 · 64 评论",
+            "title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
+            "insight": "HN 热议：88 分 · 14 评论",
             "sentiment": "neutral",
-            "comments": 64,
-            "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+            "comments": 14,
+            "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
             "id": 3
         },
         {
             "source": "HackerNews",
-            "title": "Theta – A foundation model trained on neural network weights directly",
-            "insight": "HN 热议：533 分 · 175 评论",
-            "sentiment": "positive",
-            "comments": 175,
-            "url": "https://weightspacelabs.ai/theta/",
+            "title": "Pretraining Data Can Play a Large Role in Misalignment",
+            "insight": "HN 热议：3 分 · 0 评论",
+            "sentiment": "neutral",
+            "comments": 0,
+            "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
             "id": 4
         },
         {
             "source": "HackerNews",
-            "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
-            "insight": "HN 热议：9 分 · 4 评论",
+            "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
+            "insight": "HN 热议：48 分 · 32 评论",
             "sentiment": "neutral",
-            "comments": 4,
-            "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
+            "comments": 32,
+            "url": "https://news.ycombinator.com/item?id=50840628",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2026-12-10T07:11:17Z",
+    "updated": "2026-12-11T02:05:54Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",
