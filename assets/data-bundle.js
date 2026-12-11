@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2026-12-11T02:05:54Z",
+    "updated": "2026-12-11T18:46:29Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2026-12-11T02:05:54Z",
+    "updated": "2026-12-11T18:46:29Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -266,15 +266,15 @@ window.__DATA__ = {
     ]
 },
   "github_trending": {
-    "updated": "2026-12-11T02:05:54Z",
+    "updated": "2026-12-11T18:46:29Z",
     "repos": [
         {
             "rank": 1,
             "name": "Significant-Gravitas/AutoGPT",
             "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho",
             "language": "Python",
-            "stars": 188434,
-            "stars_today": 188434,
+            "stars": 188449,
+            "stars_today": 188449,
             "url": "https://github.com/Significant-Gravitas/AutoGPT"
         },
         {
@@ -282,8 +282,8 @@ window.__DATA__ = {
             "name": "f/prompts.chat",
             "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
             "language": "MDX",
-            "stars": 179801,
-            "stars_today": 179801,
+            "stars": 179849,
+            "stars_today": 179849,
             "url": "https://github.com/f/prompts.chat"
         },
         {
@@ -291,8 +291,8 @@ window.__DATA__ = {
             "name": "thedotmack/claude-mem",
             "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
             "language": "TypeScript",
-            "stars": 122511,
-            "stars_today": 122511,
+            "stars": 122593,
+            "stars_today": 122593,
             "url": "https://github.com/thedotmack/claude-mem"
         },
         {
@@ -300,8 +300,8 @@ window.__DATA__ = {
             "name": "rasbt/LLMs-from-scratch",
             "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
             "language": "Jupyter Notebook",
-            "stars": 109804,
-            "stars_today": 109804,
+            "stars": 109845,
+            "stars_today": 109845,
             "url": "https://github.com/rasbt/LLMs-from-scratch"
         },
         {
@@ -309,8 +309,8 @@ window.__DATA__ = {
             "name": "OpenHands/OpenHands",
             "description": "🙌 OpenHands: AI-Driven Development",
             "language": "TypeScript",
-            "stars": 95317,
-            "stars_today": 95317,
+            "stars": 95363,
+            "stars_today": 95363,
             "url": "https://github.com/OpenHands/OpenHands"
         },
         {
@@ -318,14 +318,14 @@ window.__DATA__ = {
             "name": "mvanhorn/last30days-skill",
             "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Pol",
             "language": "Python",
-            "stars": 83263,
-            "stars_today": 83263,
+            "stars": 83498,
+            "stars_today": 83498,
             "url": "https://github.com/mvanhorn/last30days-skill"
         }
     ]
 },
   "products": {
-    "updated": "2026-12-11T02:05:54Z",
+    "updated": "2026-12-11T18:46:29Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2026-12-11T02:05:54Z",
+    "updated": "2026-12-11T18:46:29Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2026-12-11T02:05:54Z",
+    "updated": "2026-12-11T18:46:29Z",
     "signals": [
         {
             "source": "HackerNews",
-            "title": "Gemini Transcribe 1",
-            "insight": "HN 热议：418 分 · 239 评论",
-            "sentiment": "positive",
-            "comments": 239,
-            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+            "title": "Revealed: UK Police Are Using Phone-Extraction Technology Against Activists",
+            "insight": "HN 热议：145 分 · 71 评论",
+            "sentiment": "neutral",
+            "comments": 71,
+            "url": "https://zeteo.uk/p/revealed-how-uk-police-use-phone",
             "id": 1
         },
         {
             "source": "HackerNews",
-            "title": "Artex: AI autonomous penetration testing system",
-            "insight": "HN 热议：26 分 · 7 评论",
-            "sentiment": "neutral",
-            "comments": 7,
-            "url": "https://github.com/BaaRai/ARTEX",
+            "title": "OpenFace – A permanent archive for open-source AI models",
+            "insight": "HN 热议：636 分 · 131 评论",
+            "sentiment": "positive",
+            "comments": 131,
+            "url": "https://openface.co/",
             "id": 2
         },
         {
             "source": "HackerNews",
-            "title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
-            "insight": "HN 热议：88 分 · 14 评论",
-            "sentiment": "neutral",
-            "comments": 14,
-            "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+            "title": "Is your son an open source AI hacker?",
+            "insight": "HN 热议：980 分 · 168 评论",
+            "sentiment": "positive",
+            "comments": 168,
+            "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
             "id": 3
         },
         {
             "source": "HackerNews",
-            "title": "Pretraining Data Can Play a Large Role in Misalignment",
-            "insight": "HN 热议：3 分 · 0 评论",
+            "title": "We May Not Need Backpropagation to Fine-Tune LLMs Anymore",
+            "insight": "HN 热议：17 分 · 0 评论",
             "sentiment": "neutral",
             "comments": 0,
-            "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+            "url": "https://arxiv.org/abs/2509.24372",
             "id": 4
         },
         {
             "source": "HackerNews",
-            "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
-            "insight": "HN 热议：48 分 · 32 评论",
+            "title": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
+            "insight": "HN 热议：186 分 · 146 评论",
             "sentiment": "neutral",
-            "comments": 32,
-            "url": "https://news.ycombinator.com/item?id=50840628",
+            "comments": 146,
+            "url": "https://twitter.com/jcenters/status/2131159012800626885",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2026-12-11T02:05:54Z",
+    "updated": "2026-12-11T18:46:29Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",
