@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2026-12-11T18:46:29Z",
+    "updated": "2026-12-12T10:47:48Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2026-12-11T18:46:29Z",
+    "updated": "2026-12-12T10:47:48Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -266,15 +266,15 @@ window.__DATA__ = {
     ]
 },
   "github_trending": {
-    "updated": "2026-12-11T18:46:29Z",
+    "updated": "2026-12-12T10:47:48Z",
     "repos": [
         {
             "rank": 1,
             "name": "Significant-Gravitas/AutoGPT",
             "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho",
             "language": "Python",
-            "stars": 188449,
-            "stars_today": 188449,
+            "stars": 188470,
+            "stars_today": 188470,
             "url": "https://github.com/Significant-Gravitas/AutoGPT"
         },
         {
@@ -282,8 +282,8 @@ window.__DATA__ = {
             "name": "f/prompts.chat",
             "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
             "language": "MDX",
-            "stars": 179849,
-            "stars_today": 179849,
+            "stars": 179884,
+            "stars_today": 179884,
             "url": "https://github.com/f/prompts.chat"
         },
         {
@@ -291,8 +291,8 @@ window.__DATA__ = {
             "name": "thedotmack/claude-mem",
             "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
             "language": "TypeScript",
-            "stars": 122593,
-            "stars_today": 122593,
+            "stars": 122646,
+            "stars_today": 122646,
             "url": "https://github.com/thedotmack/claude-mem"
         },
         {
@@ -300,8 +300,8 @@ window.__DATA__ = {
             "name": "rasbt/LLMs-from-scratch",
             "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
             "language": "Jupyter Notebook",
-            "stars": 109845,
-            "stars_today": 109845,
+            "stars": 109859,
+            "stars_today": 109859,
             "url": "https://github.com/rasbt/LLMs-from-scratch"
         },
         {
@@ -309,8 +309,8 @@ window.__DATA__ = {
             "name": "OpenHands/OpenHands",
             "description": "🙌 OpenHands: AI-Driven Development",
             "language": "TypeScript",
-            "stars": 95363,
-            "stars_today": 95363,
+            "stars": 95401,
+            "stars_today": 95401,
             "url": "https://github.com/OpenHands/OpenHands"
         },
         {
@@ -318,14 +318,14 @@ window.__DATA__ = {
             "name": "mvanhorn/last30days-skill",
             "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Pol",
             "language": "Python",
-            "stars": 83498,
-            "stars_today": 83498,
+            "stars": 83670,
+            "stars_today": 83670,
             "url": "https://github.com/mvanhorn/last30days-skill"
         }
     ]
 },
   "products": {
-    "updated": "2026-12-11T18:46:29Z",
+    "updated": "2026-12-12T10:47:48Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2026-12-11T18:46:29Z",
+    "updated": "2026-12-12T10:47:48Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2026-12-11T18:46:29Z",
+    "updated": "2026-12-12T10:47:48Z",
     "signals": [
         {
             "source": "HackerNews",
-            "title": "Revealed: UK Police Are Using Phone-Extraction Technology Against Activists",
-            "insight": "HN 热议：145 分 · 71 评论",
-            "sentiment": "neutral",
-            "comments": 71,
-            "url": "https://zeteo.uk/p/revealed-how-uk-police-use-phone",
+            "title": "GPT-6.3 Astra",
+            "insight": "HN 热议：1462 分 · 797 评论",
+            "sentiment": "positive",
+            "comments": 797,
+            "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
             "id": 1
         },
         {
             "source": "HackerNews",
-            "title": "OpenFace – A permanent archive for open-source AI models",
-            "insight": "HN 热议：636 分 · 131 评论",
-            "sentiment": "positive",
-            "comments": 131,
-            "url": "https://openface.co/",
+            "title": "Search smuggling: AI rigs its research to prove its point",
+            "insight": "HN 热议：126 分 · 35 评论",
+            "sentiment": "neutral",
+            "comments": 35,
+            "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
             "id": 2
         },
         {
             "source": "HackerNews",
-            "title": "Is your son an open source AI hacker?",
-            "insight": "HN 热议：980 分 · 168 评论",
-            "sentiment": "positive",
-            "comments": 168,
-            "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+            "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
+            "insight": "HN 热议：4 分 · 1 评论",
+            "sentiment": "neutral",
+            "comments": 1,
+            "url": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
             "id": 3
         },
         {
             "source": "HackerNews",
-            "title": "We May Not Need Backpropagation to Fine-Tune LLMs Anymore",
-            "insight": "HN 热议：17 分 · 0 评论",
+            "title": "TensorFlow Enters Maintenance Mode",
+            "insight": "HN 热议：134 分 · 29 评论",
             "sentiment": "neutral",
-            "comments": 0,
-            "url": "https://arxiv.org/abs/2509.24372",
+            "comments": 29,
+            "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
             "id": 4
         },
         {
             "source": "HackerNews",
-            "title": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
-            "insight": "HN 热议：186 分 · 146 评论",
-            "sentiment": "neutral",
-            "comments": 146,
-            "url": "https://twitter.com/jcenters/status/2131159012800626885",
+            "title": "Ask HN: Technical books for learning AI?",
+            "insight": "HN 热议：228 分 · 107 评论",
+            "sentiment": "positive",
+            "comments": 107,
+            "url": "https://news.ycombinator.com/item?id=50854831",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2026-12-11T18:46:29Z",
+    "updated": "2026-12-12T10:47:48Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",
