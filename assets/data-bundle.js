@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2026-12-13T03:24:55Z",
+    "updated": "2026-12-13T20:29:47Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2026-12-13T03:24:55Z",
+    "updated": "2026-12-13T20:29:47Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -266,15 +266,15 @@ window.__DATA__ = {
     ]
 },
   "github_trending": {
-    "updated": "2026-12-13T03:24:55Z",
+    "updated": "2026-12-13T20:29:47Z",
     "repos": [
         {
             "rank": 1,
             "name": "Significant-Gravitas/AutoGPT",
             "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho",
             "language": "Python",
-            "stars": 188477,
-            "stars_today": 188477,
+            "stars": 188496,
+            "stars_today": 188496,
             "url": "https://github.com/Significant-Gravitas/AutoGPT"
         },
         {
@@ -282,8 +282,8 @@ window.__DATA__ = {
             "name": "f/prompts.chat",
             "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
             "language": "MDX",
-            "stars": 179916,
-            "stars_today": 179916,
+            "stars": 179963,
+            "stars_today": 179963,
             "url": "https://github.com/f/prompts.chat"
         },
         {
@@ -291,8 +291,8 @@ window.__DATA__ = {
             "name": "thedotmack/claude-mem",
             "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
             "language": "TypeScript",
-            "stars": 122723,
-            "stars_today": 122723,
+            "stars": 122798,
+            "stars_today": 122798,
             "url": "https://github.com/thedotmack/claude-mem"
         },
         {
@@ -300,32 +300,32 @@ window.__DATA__ = {
             "name": "rasbt/LLMs-from-scratch",
             "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
             "language": "Jupyter Notebook",
-            "stars": 109902,
-            "stars_today": 109902,
+            "stars": 109930,
+            "stars_today": 109930,
             "url": "https://github.com/rasbt/LLMs-from-scratch"
         },
         {
             "rank": 5,
-            "name": "OpenHands/OpenHands",
-            "description": "🙌 OpenHands: AI-Driven Development",
-            "language": "TypeScript",
-            "stars": 95441,
-            "stars_today": 95441,
-            "url": "https://github.com/OpenHands/OpenHands"
+            "name": "hacksider/Deep-Live-Cam",
+            "description": "real time face swap and one-click video deepfake with only a single image",
+            "language": "Python",
+            "stars": 99505,
+            "stars_today": 99505,
+            "url": "https://github.com/hacksider/Deep-Live-Cam"
         },
         {
             "rank": 6,
-            "name": "mvanhorn/last30days-skill",
-            "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Pol",
-            "language": "Python",
-            "stars": 83899,
-            "stars_today": 83899,
-            "url": "https://github.com/mvanhorn/last30days-skill"
+            "name": "OpenHands/OpenHands",
+            "description": "🙌 OpenHands: AI-Driven Development",
+            "language": "TypeScript",
+            "stars": 95486,
+            "stars_today": 95486,
+            "url": "https://github.com/OpenHands/OpenHands"
         }
     ]
 },
   "products": {
-    "updated": "2026-12-13T03:24:55Z",
+    "updated": "2026-12-13T20:29:47Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2026-12-13T03:24:55Z",
+    "updated": "2026-12-13T20:29:47Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2026-12-13T03:24:55Z",
+    "updated": "2026-12-13T20:29:47Z",
     "signals": [
         {
             "source": "HackerNews",
-            "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-            "insight": "HN 热议：207 分 · 124 评论",
-            "sentiment": "positive",
-            "comments": 124,
-            "url": "https://math.mit.edu/~drew/erh/",
+            "title": "AI is writing the equivalent of the public internet every 15 days",
+            "insight": "HN 热议：116 分 · 105 评论",
+            "sentiment": "neutral",
+            "comments": 105,
+            "url": "https://www.sid.ai/research/llm-output-vs-human-text",
             "id": 1
         },
         {
             "source": "HackerNews",
-            "title": "Algebraic Independence of Odd Zeta Values [pdf]",
-            "insight": "HN 热议：42 分 · 14 评论",
+            "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+            "insight": "HN 热议：50 分 · 5 评论",
             "sentiment": "neutral",
-            "comments": 14,
-            "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
+            "comments": 5,
+            "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
             "id": 2
         },
         {
             "source": "HackerNews",
-            "title": "A Brain Tumor Patient's Journey",
-            "insight": "HN 热议：78 分 · 13 评论",
+            "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+            "insight": "HN 热议：58 分 · 26 评论",
             "sentiment": "neutral",
-            "comments": 13,
-            "url": "https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/",
+            "comments": 26,
+            "url": "https://www.air.security/blog-posts/ai-hulud",
             "id": 3
         },
         {
             "source": "HackerNews",
-            "title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
-            "insight": "HN 热议：64 分 · 38 评论",
+            "title": "Spain's ISPs block IP addresses a football league picks, every match day",
+            "insight": "HN 热议：16 分 · 0 评论",
             "sentiment": "neutral",
-            "comments": 38,
-            "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+            "comments": 0,
+            "url": "https://davidpoblador.com/deep-dives/laliga-ip-blocking/",
             "id": 4
         },
         {
             "source": "HackerNews",
             "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
-            "insight": "HN 热议：79 分 · 26 评论",
+            "insight": "HN 热议：118 分 · 47 评论",
             "sentiment": "neutral",
-            "comments": 26,
+            "comments": 47,
             "url": "https://github.com/tuct/alpstuga-esphome",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2026-12-13T03:24:55Z",
+    "updated": "2026-12-13T20:29:47Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",

@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-13T03:24:55Z",
+  "updated": "2026-12-13T20:29:47Z",
   "repos": [
     {
       "rank": 1,
       "name": "Significant-Gravitas/AutoGPT",
       "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho",
       "language": "Python",
-      "stars": 188477,
-      "stars_today": 188477,
+      "stars": 188496,
+      "stars_today": 188496,
       "url": "https://github.com/Significant-Gravitas/AutoGPT"
     },
     {
@@ -15,8 +15,8 @@
       "name": "f/prompts.chat",
       "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
       "language": "MDX",
-      "stars": 179916,
-      "stars_today": 179916,
+      "stars": 179963,
+      "stars_today": 179963,
       "url": "https://github.com/f/prompts.chat"
     },
     {
@@ -24,8 +24,8 @@
       "name": "thedotmack/claude-mem",
       "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
       "language": "TypeScript",
-      "stars": 122723,
-      "stars_today": 122723,
+      "stars": 122798,
+      "stars_today": 122798,
       "url": "https://github.com/thedotmack/claude-mem"
     },
     {
@@ -33,27 +33,27 @@
       "name": "rasbt/LLMs-from-scratch",
       "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
       "language": "Jupyter Notebook",
-      "stars": 109902,
-      "stars_today": 109902,
+      "stars": 109930,
+      "stars_today": 109930,
       "url": "https://github.com/rasbt/LLMs-from-scratch"
     },
     {
       "rank": 5,
-      "name": "OpenHands/OpenHands",
-      "description": "🙌 OpenHands: AI-Driven Development",
-      "language": "TypeScript",
-      "stars": 95441,
-      "stars_today": 95441,
-      "url": "https://github.com/OpenHands/OpenHands"
+      "name": "hacksider/Deep-Live-Cam",
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "language": "Python",
+      "stars": 99505,
+      "stars_today": 99505,
+      "url": "https://github.com/hacksider/Deep-Live-Cam"
     },
     {
       "rank": 6,
-      "name": "mvanhorn/last30days-skill",
-      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Pol",
-      "language": "Python",
-      "stars": 83899,
-      "stars_today": 83899,
-      "url": "https://github.com/mvanhorn/last30days-skill"
+      "name": "OpenHands/OpenHands",
+      "description": "🙌 OpenHands: AI-Driven Development",
+      "language": "TypeScript",
+      "stars": 95486,
+      "stars_today": 95486,
+      "url": "https://github.com/OpenHands/OpenHands"
     }
   ]
 }
