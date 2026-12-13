@@ -1,49 +1,49 @@
 {
-  "updated": "2026-12-12T10:47:48Z",
+  "updated": "2026-12-13T03:24:55Z",
   "signals": [
     {
       "source": "HackerNews",
-      "title": "GPT-6.3 Astra",
-      "insight": "HN 热议：1462 分 · 797 评论",
+      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+      "insight": "HN 热议：207 分 · 124 评论",
       "sentiment": "positive",
-      "comments": 797,
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "comments": 124,
+      "url": "https://math.mit.edu/~drew/erh/",
       "id": 1
     },
     {
       "source": "HackerNews",
-      "title": "Search smuggling: AI rigs its research to prove its point",
-      "insight": "HN 热议：126 分 · 35 评论",
+      "title": "Algebraic Independence of Odd Zeta Values [pdf]",
+      "insight": "HN 热议：42 分 · 14 评论",
       "sentiment": "neutral",
-      "comments": 35,
-      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "comments": 14,
+      "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
       "id": 2
     },
     {
       "source": "HackerNews",
-      "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
-      "insight": "HN 热议：4 分 · 1 评论",
+      "title": "A Brain Tumor Patient's Journey",
+      "insight": "HN 热议：78 分 · 13 评论",
       "sentiment": "neutral",
-      "comments": 1,
-      "url": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
+      "comments": 13,
+      "url": "https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/",
       "id": 3
     },
     {
       "source": "HackerNews",
-      "title": "TensorFlow Enters Maintenance Mode",
-      "insight": "HN 热议：134 分 · 29 评论",
+      "title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
+      "insight": "HN 热议：64 分 · 38 评论",
       "sentiment": "neutral",
-      "comments": 29,
-      "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+      "comments": 38,
+      "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
       "id": 4
     },
     {
       "source": "HackerNews",
-      "title": "Ask HN: Technical books for learning AI?",
-      "insight": "HN 热议：228 分 · 107 评论",
-      "sentiment": "positive",
-      "comments": 107,
-      "url": "https://news.ycombinator.com/item?id=50854831",
+      "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+      "insight": "HN 热议：79 分 · 26 评论",
+      "sentiment": "neutral",
+      "comments": 26,
+      "url": "https://github.com/tuct/alpstuga-esphome",
       "id": 5
     }
   ]
