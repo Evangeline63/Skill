@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2026-12-13T20:29:47Z",
+    "updated": "2026-12-14T09:12:50Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2026-12-13T20:29:47Z",
+    "updated": "2026-12-14T09:12:50Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -266,15 +266,15 @@ window.__DATA__ = {
     ]
 },
   "github_trending": {
-    "updated": "2026-12-13T20:29:47Z",
+    "updated": "2026-12-14T09:12:50Z",
     "repos": [
         {
             "rank": 1,
             "name": "Significant-Gravitas/AutoGPT",
             "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho",
             "language": "Python",
-            "stars": 188496,
-            "stars_today": 188496,
+            "stars": 188503,
+            "stars_today": 188503,
             "url": "https://github.com/Significant-Gravitas/AutoGPT"
         },
         {
@@ -282,8 +282,8 @@ window.__DATA__ = {
             "name": "f/prompts.chat",
             "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
             "language": "MDX",
-            "stars": 179963,
-            "stars_today": 179963,
+            "stars": 179992,
+            "stars_today": 179992,
             "url": "https://github.com/f/prompts.chat"
         },
         {
@@ -291,8 +291,8 @@ window.__DATA__ = {
             "name": "thedotmack/claude-mem",
             "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
             "language": "TypeScript",
-            "stars": 122798,
-            "stars_today": 122798,
+            "stars": 122847,
+            "stars_today": 122847,
             "url": "https://github.com/thedotmack/claude-mem"
         },
         {
@@ -300,8 +300,8 @@ window.__DATA__ = {
             "name": "rasbt/LLMs-from-scratch",
             "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
             "language": "Jupyter Notebook",
-            "stars": 109930,
-            "stars_today": 109930,
+            "stars": 109951,
+            "stars_today": 109951,
             "url": "https://github.com/rasbt/LLMs-from-scratch"
         },
         {
@@ -309,8 +309,8 @@ window.__DATA__ = {
             "name": "hacksider/Deep-Live-Cam",
             "description": "real time face swap and one-click video deepfake with only a single image",
             "language": "Python",
-            "stars": 99505,
-            "stars_today": 99505,
+            "stars": 99518,
+            "stars_today": 99518,
             "url": "https://github.com/hacksider/Deep-Live-Cam"
         },
         {
@@ -318,14 +318,14 @@ window.__DATA__ = {
             "name": "OpenHands/OpenHands",
             "description": "🙌 OpenHands: AI-Driven Development",
             "language": "TypeScript",
-            "stars": 95486,
-            "stars_today": 95486,
+            "stars": 95514,
+            "stars_today": 95514,
             "url": "https://github.com/OpenHands/OpenHands"
         }
     ]
 },
   "products": {
-    "updated": "2026-12-13T20:29:47Z",
+    "updated": "2026-12-14T09:12:50Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2026-12-13T20:29:47Z",
+    "updated": "2026-12-14T09:12:50Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2026-12-13T20:29:47Z",
+    "updated": "2026-12-14T09:12:50Z",
     "signals": [
         {
             "source": "HackerNews",
-            "title": "AI is writing the equivalent of the public internet every 15 days",
-            "insight": "HN 热议：116 分 · 105 评论",
-            "sentiment": "neutral",
-            "comments": 105,
-            "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+            "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+            "insight": "HN 热议：587 分 · 187 评论",
+            "sentiment": "positive",
+            "comments": 187,
+            "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
             "id": 1
         },
         {
             "source": "HackerNews",
-            "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-            "insight": "HN 热议：50 分 · 5 评论",
-            "sentiment": "neutral",
-            "comments": 5,
-            "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+            "title": "Young viewers are losing interest in AI-made content",
+            "insight": "HN 热议：487 分 · 582 评论",
+            "sentiment": "positive",
+            "comments": 582,
+            "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
             "id": 2
         },
         {
             "source": "HackerNews",
-            "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
-            "insight": "HN 热议：58 分 · 26 评论",
-            "sentiment": "neutral",
-            "comments": 26,
-            "url": "https://www.air.security/blog-posts/ai-hulud",
+            "title": "AI is writing the equivalent of the public internet every 15 days",
+            "insight": "HN 热议：407 分 · 259 评论",
+            "sentiment": "positive",
+            "comments": 259,
+            "url": "https://www.sid.ai/research/llm-output-vs-human-text",
             "id": 3
         },
         {
             "source": "HackerNews",
-            "title": "Spain's ISPs block IP addresses a football league picks, every match day",
-            "insight": "HN 热议：16 分 · 0 评论",
+            "title": "OpenDNS Service Unavailable to Users in Belgium",
+            "insight": "HN 热议：32 分 · 13 评论",
             "sentiment": "neutral",
-            "comments": 0,
-            "url": "https://davidpoblador.com/deep-dives/laliga-ip-blocking/",
+            "comments": 13,
+            "url": "https://community.cisco.com/t5/security-knowledge-base/opendns-service-unavailable-to-users-in-belgium/ta-p/5590519",
             "id": 4
         },
         {
             "source": "HackerNews",
-            "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
-            "insight": "HN 热议：118 分 · 47 评论",
+            "title": "Bloomberg: The Bitcoin Faithful Are Losing Their Religion and Cashing Out",
+            "insight": "HN 热议：24 分 · 13 评论",
             "sentiment": "neutral",
-            "comments": 47,
-            "url": "https://github.com/tuct/alpstuga-esphome",
+            "comments": 13,
+            "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-faithful-losing-religion-cashing-140000026.html",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2026-12-13T20:29:47Z",
+    "updated": "2026-12-14T09:12:50Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",
