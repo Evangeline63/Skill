@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2026-12-15T09:00:16Z",
+    "updated": "2026-12-16T05:18:19Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2026-12-15T09:00:16Z",
+    "updated": "2026-12-16T05:18:19Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -266,15 +266,15 @@ window.__DATA__ = {
     ]
 },
   "github_trending": {
-    "updated": "2026-12-15T09:00:16Z",
+    "updated": "2026-12-16T05:18:19Z",
     "repos": [
         {
             "rank": 1,
             "name": "Significant-Gravitas/AutoGPT",
             "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho",
             "language": "Python",
-            "stars": 188516,
-            "stars_today": 188516,
+            "stars": 188533,
+            "stars_today": 188533,
             "url": "https://github.com/Significant-Gravitas/AutoGPT"
         },
         {
@@ -282,8 +282,8 @@ window.__DATA__ = {
             "name": "f/prompts.chat",
             "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
             "language": "MDX",
-            "stars": 180070,
-            "stars_today": 180070,
+            "stars": 180114,
+            "stars_today": 180114,
             "url": "https://github.com/f/prompts.chat"
         },
         {
@@ -291,8 +291,8 @@ window.__DATA__ = {
             "name": "thedotmack/claude-mem",
             "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
             "language": "TypeScript",
-            "stars": 122959,
-            "stars_today": 122959,
+            "stars": 123047,
+            "stars_today": 123047,
             "url": "https://github.com/thedotmack/claude-mem"
         },
         {
@@ -300,8 +300,8 @@ window.__DATA__ = {
             "name": "rasbt/LLMs-from-scratch",
             "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
             "language": "Jupyter Notebook",
-            "stars": 110001,
-            "stars_today": 110001,
+            "stars": 110035,
+            "stars_today": 110035,
             "url": "https://github.com/rasbt/LLMs-from-scratch"
         },
         {
@@ -309,8 +309,8 @@ window.__DATA__ = {
             "name": "hacksider/Deep-Live-Cam",
             "description": "real time face swap and one-click video deepfake with only a single image",
             "language": "Python",
-            "stars": 99548,
-            "stars_today": 99548,
+            "stars": 99573,
+            "stars_today": 99573,
             "url": "https://github.com/hacksider/Deep-Live-Cam"
         },
         {
@@ -318,14 +318,14 @@ window.__DATA__ = {
             "name": "OpenHands/OpenHands",
             "description": "🙌 OpenHands: AI-Driven Development",
             "language": "TypeScript",
-            "stars": 95581,
-            "stars_today": 95581,
+            "stars": 95630,
+            "stars_today": 95630,
             "url": "https://github.com/OpenHands/OpenHands"
         }
     ]
 },
   "products": {
-    "updated": "2026-12-15T09:00:16Z",
+    "updated": "2026-12-16T05:18:19Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2026-12-15T09:00:16Z",
+    "updated": "2026-12-16T05:18:19Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2026-12-15T09:00:16Z",
+    "updated": "2026-12-16T05:18:19Z",
     "signals": [
         {
             "source": "HackerNews",
-            "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-            "insight": "HN 热议：571 分 · 251 评论",
-            "sentiment": "positive",
-            "comments": 251,
-            "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+            "title": "AI attack tools are making margin calls on tech debt",
+            "insight": "HN 热议：74 分 · 42 评论",
+            "sentiment": "neutral",
+            "comments": 42,
+            "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
             "id": 1
         },
         {
             "source": "HackerNews",
-            "title": "Gemini Agent",
-            "insight": "HN 热议：523 分 · 258 评论",
-            "sentiment": "positive",
-            "comments": 258,
-            "url": "https://gemini.google/overview/agent/",
+            "title": "Way faster lossless compression with LLMs",
+            "insight": "HN 热议：74 分 · 23 评论",
+            "sentiment": "neutral",
+            "comments": 23,
+            "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
             "id": 2
         },
         {
             "source": "HackerNews",
-            "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
-            "insight": "HN 热议：105 分 · 75 评论",
-            "sentiment": "neutral",
-            "comments": 75,
-            "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+            "title": "Gemini Decision 2",
+            "insight": "HN 热议：301 分 · 93 评论",
+            "sentiment": "positive",
+            "comments": 93,
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
             "id": 3
         },
         {
             "source": "HackerNews",
-            "title": "Haiku Activity and Contract Report, November 2026",
-            "insight": "HN 热议：73 分 · 30 评论",
-            "sentiment": "neutral",
-            "comments": 30,
-            "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
+            "title": "Go Contributions in the LLM Era",
+            "insight": "HN 热议：374 分 · 129 评论",
+            "sentiment": "positive",
+            "comments": 129,
+            "url": "https://go.dev/blog/llm-era",
             "id": 4
         },
         {
             "source": "HackerNews",
-            "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
-            "insight": "HN 热议：181 分 · 236 评论",
+            "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+            "insight": "HN 热议：183 分 · 110 评论",
             "sentiment": "neutral",
-            "comments": 236,
-            "url": "https://twitter.com/paulg/status/2132515722815316160",
+            "comments": 110,
+            "url": "https://jo3-l.dev/posts/chonky-sdk/",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2026-12-15T09:00:16Z",
+    "updated": "2026-12-16T05:18:19Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",
