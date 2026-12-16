@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2026-12-16T05:18:19Z",
+    "updated": "2026-12-16T16:24:01Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2026-12-16T05:18:19Z",
+    "updated": "2026-12-16T16:24:01Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -266,15 +266,15 @@ window.__DATA__ = {
     ]
 },
   "github_trending": {
-    "updated": "2026-12-16T05:18:19Z",
+    "updated": "2026-12-16T16:24:01Z",
     "repos": [
         {
             "rank": 1,
             "name": "Significant-Gravitas/AutoGPT",
             "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho",
             "language": "Python",
-            "stars": 188533,
-            "stars_today": 188533,
+            "stars": 188538,
+            "stars_today": 188538,
             "url": "https://github.com/Significant-Gravitas/AutoGPT"
         },
         {
@@ -282,8 +282,8 @@ window.__DATA__ = {
             "name": "f/prompts.chat",
             "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
             "language": "MDX",
-            "stars": 180114,
-            "stars_today": 180114,
+            "stars": 180146,
+            "stars_today": 180146,
             "url": "https://github.com/f/prompts.chat"
         },
         {
@@ -291,8 +291,8 @@ window.__DATA__ = {
             "name": "thedotmack/claude-mem",
             "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
             "language": "TypeScript",
-            "stars": 123047,
-            "stars_today": 123047,
+            "stars": 123109,
+            "stars_today": 123109,
             "url": "https://github.com/thedotmack/claude-mem"
         },
         {
@@ -300,8 +300,8 @@ window.__DATA__ = {
             "name": "rasbt/LLMs-from-scratch",
             "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
             "language": "Jupyter Notebook",
-            "stars": 110035,
-            "stars_today": 110035,
+            "stars": 110055,
+            "stars_today": 110055,
             "url": "https://github.com/rasbt/LLMs-from-scratch"
         },
         {
@@ -309,8 +309,8 @@ window.__DATA__ = {
             "name": "hacksider/Deep-Live-Cam",
             "description": "real time face swap and one-click video deepfake with only a single image",
             "language": "Python",
-            "stars": 99573,
-            "stars_today": 99573,
+            "stars": 99589,
+            "stars_today": 99589,
             "url": "https://github.com/hacksider/Deep-Live-Cam"
         },
         {
@@ -318,14 +318,14 @@ window.__DATA__ = {
             "name": "OpenHands/OpenHands",
             "description": "🙌 OpenHands: AI-Driven Development",
             "language": "TypeScript",
-            "stars": 95630,
-            "stars_today": 95630,
+            "stars": 95677,
+            "stars_today": 95677,
             "url": "https://github.com/OpenHands/OpenHands"
         }
     ]
 },
   "products": {
-    "updated": "2026-12-16T05:18:19Z",
+    "updated": "2026-12-16T16:24:01Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2026-12-16T05:18:19Z",
+    "updated": "2026-12-16T16:24:01Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2026-12-16T05:18:19Z",
+    "updated": "2026-12-16T16:24:01Z",
     "signals": [
         {
             "source": "HackerNews",
-            "title": "AI attack tools are making margin calls on tech debt",
-            "insight": "HN 热议：74 分 · 42 评论",
+            "title": "Gemini Titanium",
+            "insight": "HN 热议：58 分 · 13 评论",
             "sentiment": "neutral",
-            "comments": 42,
-            "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+            "comments": 13,
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
             "id": 1
         },
         {
             "source": "HackerNews",
-            "title": "Way faster lossless compression with LLMs",
-            "insight": "HN 热议：74 分 · 23 评论",
+            "title": "Opensky – The best open-source alternative to OpenAI Skydive",
+            "insight": "HN 热议：75 分 · 26 评论",
             "sentiment": "neutral",
-            "comments": 23,
-            "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+            "comments": 26,
+            "url": "https://github.com/saadkamal/opensky",
             "id": 2
         },
         {
             "source": "HackerNews",
-            "title": "Gemini Decision 2",
-            "insight": "HN 热议：301 分 · 93 评论",
-            "sentiment": "positive",
-            "comments": 93,
-            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+            "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+            "insight": "HN 热议：54 分 · 1 评论",
+            "sentiment": "neutral",
+            "comments": 1,
+            "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
             "id": 3
         },
         {
             "source": "HackerNews",
-            "title": "Go Contributions in the LLM Era",
-            "insight": "HN 热议：374 分 · 129 评论",
-            "sentiment": "positive",
-            "comments": 129,
-            "url": "https://go.dev/blog/llm-era",
+            "title": "OpenAI: Dynamic Weird Machine Programming",
+            "insight": "HN 热议：26 分 · 16 评论",
+            "sentiment": "neutral",
+            "comments": 16,
+            "url": "https://openai.com/index/dynamic-weird-machine-programming/",
             "id": 4
         },
         {
             "source": "HackerNews",
-            "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-            "insight": "HN 热议：183 分 · 110 评论",
-            "sentiment": "neutral",
-            "comments": 110,
-            "url": "https://jo3-l.dev/posts/chonky-sdk/",
+            "title": "AI attack tools are making margin calls on tech debt",
+            "insight": "HN 热议：393 分 · 242 评论",
+            "sentiment": "positive",
+            "comments": 242,
+            "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2026-12-16T05:18:19Z",
+    "updated": "2026-12-16T16:24:01Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",
