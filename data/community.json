@@ -1,49 +1,49 @@
 {
-  "updated": "2026-12-17T17:39:27Z",
+  "updated": "2026-12-17T21:34:13Z",
   "signals": [
     {
       "source": "HackerNews",
-      "title": "Mistral 5 Flash and Nano",
-      "insight": "HN 热议：196 分 · 53 评论",
-      "sentiment": "neutral",
-      "comments": 53,
-      "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+      "title": "Mistral 5 Nano and Flash",
+      "insight": "HN 热议：535 分 · 177 评论",
+      "sentiment": "positive",
+      "comments": 177,
+      "url": "https://mistral.ai/news/mistral-5/",
       "id": 1
     },
     {
       "source": "HackerNews",
       "title": "Claude Conjectures",
-      "insight": "HN 热议：46 分 · 8 评论",
-      "sentiment": "neutral",
-      "comments": 8,
+      "insight": "HN 热议：364 分 · 206 评论",
+      "sentiment": "positive",
+      "comments": 206,
       "url": "https://www.anthropic.com/conjectures",
       "id": 2
     },
     {
       "source": "HackerNews",
-      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-      "insight": "HN 热议：363 分 · 138 评论",
-      "sentiment": "positive",
-      "comments": 138,
-      "url": "https://news.ycombinator.com/item?id=50936177",
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "insight": "HN 热议：178 分 · 91 评论",
+      "sentiment": "neutral",
+      "comments": 91,
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
       "id": 3
     },
     {
       "source": "HackerNews",
-      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-      "insight": "HN 热议：33 分 · 7 评论",
-      "sentiment": "neutral",
-      "comments": 7,
-      "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+      "insight": "HN 热议：545 分 · 216 评论",
+      "sentiment": "positive",
+      "comments": 216,
+      "url": "https://news.ycombinator.com/item?id=50936177",
       "id": 4
     },
     {
       "source": "HackerNews",
-      "title": "The campaign to push Northstar web browser into Linux distributions",
-      "insight": "HN 热议：47 分 · 19 评论",
+      "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
+      "insight": "HN 热议：18 分 · 1 评论",
       "sentiment": "neutral",
-      "comments": 19,
-      "url": "https://lwn.net/Articles/1102738/",
+      "comments": 1,
+      "url": "https://www.impulselabs.ai/",
       "id": 5
     }
   ]
