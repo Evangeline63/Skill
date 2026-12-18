@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2026-12-17T21:34:13Z",
+    "updated": "2026-12-18T02:56:21Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2026-12-17T21:34:13Z",
+    "updated": "2026-12-18T02:56:21Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -266,15 +266,15 @@ window.__DATA__ = {
     ]
 },
   "github_trending": {
-    "updated": "2026-12-17T21:34:13Z",
+    "updated": "2026-12-18T02:56:21Z",
     "repos": [
         {
             "rank": 1,
             "name": "Significant-Gravitas/AutoGPT",
             "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho",
             "language": "Python",
-            "stars": 188578,
-            "stars_today": 188578,
+            "stars": 188588,
+            "stars_today": 188588,
             "url": "https://github.com/Significant-Gravitas/AutoGPT"
         },
         {
@@ -282,8 +282,8 @@ window.__DATA__ = {
             "name": "f/prompts.chat",
             "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
             "language": "MDX",
-            "stars": 180230,
-            "stars_today": 180230,
+            "stars": 180241,
+            "stars_today": 180241,
             "url": "https://github.com/f/prompts.chat"
         },
         {
@@ -291,8 +291,8 @@ window.__DATA__ = {
             "name": "thedotmack/claude-mem",
             "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
             "language": "TypeScript",
-            "stars": 123241,
-            "stars_today": 123241,
+            "stars": 123255,
+            "stars_today": 123255,
             "url": "https://github.com/thedotmack/claude-mem"
         },
         {
@@ -300,8 +300,8 @@ window.__DATA__ = {
             "name": "rasbt/LLMs-from-scratch",
             "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
             "language": "Jupyter Notebook",
-            "stars": 110125,
-            "stars_today": 110125,
+            "stars": 110131,
+            "stars_today": 110131,
             "url": "https://github.com/rasbt/LLMs-from-scratch"
         },
         {
@@ -309,8 +309,8 @@ window.__DATA__ = {
             "name": "hacksider/Deep-Live-Cam",
             "description": "real time face swap and one-click video deepfake with only a single image",
             "language": "Python",
-            "stars": 99625,
-            "stars_today": 99625,
+            "stars": 99631,
+            "stars_today": 99631,
             "url": "https://github.com/hacksider/Deep-Live-Cam"
         },
         {
@@ -318,14 +318,14 @@ window.__DATA__ = {
             "name": "OpenHands/OpenHands",
             "description": "🙌 OpenHands: AI-Driven Development",
             "language": "TypeScript",
-            "stars": 95777,
-            "stars_today": 95777,
+            "stars": 95788,
+            "stars_today": 95788,
             "url": "https://github.com/OpenHands/OpenHands"
         }
     ]
 },
   "products": {
-    "updated": "2026-12-17T21:34:13Z",
+    "updated": "2026-12-18T02:56:21Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2026-12-17T21:34:13Z",
+    "updated": "2026-12-18T02:56:21Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2026-12-17T21:34:13Z",
+    "updated": "2026-12-18T02:56:21Z",
     "signals": [
         {
             "source": "HackerNews",
             "title": "Mistral 5 Nano and Flash",
-            "insight": "HN 热议：535 分 · 177 评论",
+            "insight": "HN 热议：1027 分 · 278 评论",
             "sentiment": "positive",
-            "comments": 177,
+            "comments": 278,
             "url": "https://mistral.ai/news/mistral-5/",
             "id": 1
         },
         {
             "source": "HackerNews",
-            "title": "Claude Conjectures",
-            "insight": "HN 热议：364 分 · 206 评论",
-            "sentiment": "positive",
-            "comments": 206,
-            "url": "https://www.anthropic.com/conjectures",
+            "title": "Gmail \"Send as\" for third-party accounts is staying",
+            "insight": "HN 热议：59 分 · 27 评论",
+            "sentiment": "neutral",
+            "comments": 27,
+            "url": "https://support.google.com/mail/answer/17101213?hl=en",
             "id": 2
         },
         {
             "source": "HackerNews",
             "title": "1Password autofill leaked name, email and partial card numbers",
-            "insight": "HN 热议：178 分 · 91 评论",
-            "sentiment": "neutral",
-            "comments": 91,
+            "insight": "HN 热议：351 分 · 170 评论",
+            "sentiment": "positive",
+            "comments": 170,
             "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
             "id": 3
         },
         {
             "source": "HackerNews",
-            "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-            "insight": "HN 热议：545 分 · 216 评论",
+            "title": "Claude Conjectures",
+            "insight": "HN 热议：509 分 · 295 评论",
             "sentiment": "positive",
-            "comments": 216,
-            "url": "https://news.ycombinator.com/item?id=50936177",
+            "comments": 295,
+            "url": "https://www.anthropic.com/conjectures",
             "id": 4
         },
         {
             "source": "HackerNews",
-            "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
-            "insight": "HN 热议：18 分 · 1 评论",
-            "sentiment": "neutral",
-            "comments": 1,
-            "url": "https://www.impulselabs.ai/",
+            "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+            "insight": "HN 热议：643 分 · 243 评论",
+            "sentiment": "positive",
+            "comments": 243,
+            "url": "https://news.ycombinator.com/item?id=50936177",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2026-12-17T21:34:13Z",
+    "updated": "2026-12-18T02:56:21Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",
