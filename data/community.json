@@ -1,48 +1,48 @@
 {
-  "updated": "2026-12-18T08:58:39Z",
+  "updated": "2026-12-18T15:34:27Z",
   "signals": [
     {
       "source": "HackerNews",
-      "title": "Mistral 5 Nano and Flash",
-      "insight": "HN 热议：1328 分 · 336 评论",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "insight": "HN 热议：269 分 · 105 评论",
       "sentiment": "positive",
-      "comments": 336,
-      "url": "https://mistral.ai/news/mistral-5/",
+      "comments": 105,
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
       "id": 1
     },
     {
       "source": "HackerNews",
-      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-      "insight": "HN 热议：76 分 · 39 评论",
-      "sentiment": "neutral",
-      "comments": 39,
-      "url": "https://github.com/web-casa/divemakeup",
+      "title": "Mistral 5 Nano and Flash",
+      "insight": "HN 热议：1534 分 · 367 评论",
+      "sentiment": "positive",
+      "comments": 367,
+      "url": "https://mistral.ai/news/mistral-5/",
       "id": 2
     },
     {
       "source": "HackerNews",
-      "title": "Gmail \"Send as\" for third-party accounts is staying",
-      "insight": "HN 热议：280 分 · 125 评论",
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "insight": "HN 热议：205 分 · 94 评论",
       "sentiment": "positive",
-      "comments": 125,
-      "url": "https://support.google.com/mail/answer/17101213?hl=en",
+      "comments": 94,
+      "url": "https://github.com/web-casa/divemakeup",
       "id": 3
     },
     {
       "source": "HackerNews",
-      "title": "What Should Students of Machine Learning Still Learn?",
-      "insight": "HN 热议：10 分 · 3 评论",
-      "sentiment": "neutral",
-      "comments": 3,
-      "url": "https://arxiv.org/abs/2612.28743",
+      "title": "Gmail \"Send as\" for third-party accounts is staying",
+      "insight": "HN 热议：399 分 · 163 评论",
+      "sentiment": "positive",
+      "comments": 163,
+      "url": "https://support.google.com/mail/answer/17101213?hl=en",
       "id": 4
     },
     {
       "source": "HackerNews",
       "title": "1Password autofill leaked name, email and partial card numbers",
-      "insight": "HN 热议：460 分 · 223 评论",
+      "insight": "HN 热议：531 分 · 254 评论",
       "sentiment": "positive",
-      "comments": 223,
+      "comments": 254,
       "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
       "id": 5
     }
