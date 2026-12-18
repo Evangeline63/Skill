@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2026-12-18T02:56:21Z",
+    "updated": "2026-12-18T08:58:39Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2026-12-18T02:56:21Z",
+    "updated": "2026-12-18T08:58:39Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -266,15 +266,15 @@ window.__DATA__ = {
     ]
 },
   "github_trending": {
-    "updated": "2026-12-18T02:56:21Z",
+    "updated": "2026-12-18T08:58:39Z",
     "repos": [
         {
             "rank": 1,
             "name": "Significant-Gravitas/AutoGPT",
             "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho",
             "language": "Python",
-            "stars": 188588,
-            "stars_today": 188588,
+            "stars": 188596,
+            "stars_today": 188596,
             "url": "https://github.com/Significant-Gravitas/AutoGPT"
         },
         {
@@ -282,8 +282,8 @@ window.__DATA__ = {
             "name": "f/prompts.chat",
             "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
             "language": "MDX",
-            "stars": 180241,
-            "stars_today": 180241,
+            "stars": 180268,
+            "stars_today": 180268,
             "url": "https://github.com/f/prompts.chat"
         },
         {
@@ -291,8 +291,8 @@ window.__DATA__ = {
             "name": "thedotmack/claude-mem",
             "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
             "language": "TypeScript",
-            "stars": 123255,
-            "stars_today": 123255,
+            "stars": 123284,
+            "stars_today": 123284,
             "url": "https://github.com/thedotmack/claude-mem"
         },
         {
@@ -300,8 +300,8 @@ window.__DATA__ = {
             "name": "rasbt/LLMs-from-scratch",
             "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
             "language": "Jupyter Notebook",
-            "stars": 110131,
-            "stars_today": 110131,
+            "stars": 110148,
+            "stars_today": 110148,
             "url": "https://github.com/rasbt/LLMs-from-scratch"
         },
         {
@@ -309,8 +309,8 @@ window.__DATA__ = {
             "name": "hacksider/Deep-Live-Cam",
             "description": "real time face swap and one-click video deepfake with only a single image",
             "language": "Python",
-            "stars": 99631,
-            "stars_today": 99631,
+            "stars": 99638,
+            "stars_today": 99638,
             "url": "https://github.com/hacksider/Deep-Live-Cam"
         },
         {
@@ -318,14 +318,14 @@ window.__DATA__ = {
             "name": "OpenHands/OpenHands",
             "description": "🙌 OpenHands: AI-Driven Development",
             "language": "TypeScript",
-            "stars": 95788,
-            "stars_today": 95788,
+            "stars": 95808,
+            "stars_today": 95808,
             "url": "https://github.com/OpenHands/OpenHands"
         }
     ]
 },
   "products": {
-    "updated": "2026-12-18T02:56:21Z",
+    "updated": "2026-12-18T08:58:39Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2026-12-18T02:56:21Z",
+    "updated": "2026-12-18T08:58:39Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2026-12-18T02:56:21Z",
+    "updated": "2026-12-18T08:58:39Z",
     "signals": [
         {
             "source": "HackerNews",
             "title": "Mistral 5 Nano and Flash",
-            "insight": "HN 热议：1027 分 · 278 评论",
+            "insight": "HN 热议：1328 分 · 336 评论",
             "sentiment": "positive",
-            "comments": 278,
+            "comments": 336,
             "url": "https://mistral.ai/news/mistral-5/",
             "id": 1
         },
         {
             "source": "HackerNews",
-            "title": "Gmail \"Send as\" for third-party accounts is staying",
-            "insight": "HN 热议：59 分 · 27 评论",
+            "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+            "insight": "HN 热议：76 分 · 39 评论",
             "sentiment": "neutral",
-            "comments": 27,
-            "url": "https://support.google.com/mail/answer/17101213?hl=en",
+            "comments": 39,
+            "url": "https://github.com/web-casa/divemakeup",
             "id": 2
         },
         {
             "source": "HackerNews",
-            "title": "1Password autofill leaked name, email and partial card numbers",
-            "insight": "HN 热议：351 分 · 170 评论",
+            "title": "Gmail \"Send as\" for third-party accounts is staying",
+            "insight": "HN 热议：280 分 · 125 评论",
             "sentiment": "positive",
-            "comments": 170,
-            "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+            "comments": 125,
+            "url": "https://support.google.com/mail/answer/17101213?hl=en",
             "id": 3
         },
         {
             "source": "HackerNews",
-            "title": "Claude Conjectures",
-            "insight": "HN 热议：509 分 · 295 评论",
-            "sentiment": "positive",
-            "comments": 295,
-            "url": "https://www.anthropic.com/conjectures",
+            "title": "What Should Students of Machine Learning Still Learn?",
+            "insight": "HN 热议：10 分 · 3 评论",
+            "sentiment": "neutral",
+            "comments": 3,
+            "url": "https://arxiv.org/abs/2612.28743",
             "id": 4
         },
         {
             "source": "HackerNews",
-            "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-            "insight": "HN 热议：643 分 · 243 评论",
+            "title": "1Password autofill leaked name, email and partial card numbers",
+            "insight": "HN 热议：460 分 · 223 评论",
             "sentiment": "positive",
-            "comments": 243,
-            "url": "https://news.ycombinator.com/item?id=50936177",
+            "comments": 223,
+            "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2026-12-18T02:56:21Z",
+    "updated": "2026-12-18T08:58:39Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",

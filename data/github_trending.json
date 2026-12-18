@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-18T02:56:21Z",
+  "updated": "2026-12-18T08:58:39Z",
   "repos": [
     {
       "rank": 1,
       "name": "Significant-Gravitas/AutoGPT",
       "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho",
       "language": "Python",
-      "stars": 188588,
-      "stars_today": 188588,
+      "stars": 188596,
+      "stars_today": 188596,
       "url": "https://github.com/Significant-Gravitas/AutoGPT"
     },
     {
@@ -15,8 +15,8 @@
       "name": "f/prompts.chat",
       "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
       "language": "MDX",
-      "stars": 180241,
-      "stars_today": 180241,
+      "stars": 180268,
+      "stars_today": 180268,
       "url": "https://github.com/f/prompts.chat"
     },
     {
@@ -24,8 +24,8 @@
       "name": "thedotmack/claude-mem",
       "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
       "language": "TypeScript",
-      "stars": 123255,
-      "stars_today": 123255,
+      "stars": 123284,
+      "stars_today": 123284,
       "url": "https://github.com/thedotmack/claude-mem"
     },
     {
@@ -33,8 +33,8 @@
       "name": "rasbt/LLMs-from-scratch",
       "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
       "language": "Jupyter Notebook",
-      "stars": 110131,
-      "stars_today": 110131,
+      "stars": 110148,
+      "stars_today": 110148,
       "url": "https://github.com/rasbt/LLMs-from-scratch"
     },
     {
@@ -42,8 +42,8 @@
       "name": "hacksider/Deep-Live-Cam",
       "description": "real time face swap and one-click video deepfake with only a single image",
       "language": "Python",
-      "stars": 99631,
-      "stars_today": 99631,
+      "stars": 99638,
+      "stars_today": 99638,
       "url": "https://github.com/hacksider/Deep-Live-Cam"
     },
     {
@@ -51,8 +51,8 @@
       "name": "OpenHands/OpenHands",
       "description": "🙌 OpenHands: AI-Driven Development",
       "language": "TypeScript",
-      "stars": 95788,
-      "stars_today": 95788,
+      "stars": 95808,
+      "stars_today": 95808,
       "url": "https://github.com/OpenHands/OpenHands"
     }
   ]
