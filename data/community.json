@@ -1,49 +1,49 @@
 {
-  "updated": "2026-12-19T08:44:23Z",
+  "updated": "2026-12-19T14:45:59Z",
   "signals": [
     {
       "source": "HackerNews",
-      "title": "Gemini Helium",
-      "insight": "HN 热议：676 分 · 554 评论",
+      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "insight": "HN 热议：552 分 · 154 评论",
       "sentiment": "positive",
-      "comments": 554,
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "comments": 154,
+      "url": "https://news.ycombinator.com/item?id=50962809",
       "id": 1
     },
     {
       "source": "HackerNews",
-      "title": "Expanding our safeguards on AI research",
-      "insight": "HN 热议：495 分 · 499 评论",
+      "title": "Gemini Helium",
+      "insight": "HN 热议：758 分 · 616 评论",
       "sentiment": "positive",
-      "comments": 499,
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "comments": 616,
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "id": 2
     },
     {
       "source": "HackerNews",
-      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-      "insight": "HN 热议：292 分 · 91 评论",
-      "sentiment": "positive",
-      "comments": 91,
-      "url": "https://github.com/V3sr/chonk.cpp",
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "insight": "HN 热议：24 分 · 21 评论",
+      "sentiment": "neutral",
+      "comments": 21,
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
       "id": 3
     },
     {
       "source": "HackerNews",
-      "title": "Anthropic's Rattle Language",
-      "insight": "HN 热议：645 分 · 378 评论",
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "insight": "HN 热议：365 分 · 106 评论",
       "sentiment": "positive",
-      "comments": 378,
-      "url": "https://github.com/anthropics/rattle",
+      "comments": 106,
+      "url": "https://github.com/V3sr/chonk.cpp",
       "id": 4
     },
     {
       "source": "HackerNews",
-      "title": "Three bugs in Anthropic's verified Rattle parser",
-      "insight": "HN 热议：454 分 · 106 评论",
+      "title": "Anthropic's Rattle Language",
+      "insight": "HN 热议：730 分 · 406 评论",
       "sentiment": "positive",
-      "comments": 106,
-      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "comments": 406,
+      "url": "https://github.com/anthropics/rattle",
       "id": 5
     }
   ]
