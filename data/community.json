@@ -1,49 +1,49 @@
 {
-  "updated": "2026-12-19T18:56:31Z",
+  "updated": "2026-12-19T23:37:13Z",
   "signals": [
     {
       "source": "HackerNews",
-      "title": "Mitnc – MIT for everyone except Anthropic license",
-      "insight": "HN 热议：766 分 · 231 评论",
-      "sentiment": "positive",
-      "comments": 231,
-      "url": "https://github.com/the-shop/mitnc",
+      "title": "Don't Pay Claude API Rates",
+      "insight": "HN 热议：156 分 · 50 评论",
+      "sentiment": "neutral",
+      "comments": 50,
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
       "id": 1
     },
     {
       "source": "HackerNews",
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "insight": "HN 热议：1085 分 · 430 评论",
-      "sentiment": "positive",
-      "comments": 430,
-      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+      "insight": "HN 热议：51 分 · 0 评论",
+      "sentiment": "neutral",
+      "comments": 0,
+      "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
       "id": 2
     },
     {
       "source": "HackerNews",
-      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-      "insight": "HN 热议：858 分 · 264 评论",
-      "sentiment": "positive",
-      "comments": 264,
-      "url": "https://news.ycombinator.com/item?id=50962809",
+      "title": "City Wikis could make the internet kinda fun again",
+      "insight": "HN 热议：112 分 · 34 评论",
+      "sentiment": "neutral",
+      "comments": 34,
+      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
       "id": 3
     },
     {
       "source": "HackerNews",
-      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-      "insight": "HN 热议：281 分 · 178 评论",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "insight": "HN 热议：1839 分 · 674 评论",
       "sentiment": "positive",
-      "comments": 178,
-      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "comments": 674,
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
       "id": 4
     },
     {
       "source": "HackerNews",
-      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-      "insight": "HN 热议：13 分 · 1 评论",
-      "sentiment": "neutral",
-      "comments": 1,
-      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "insight": "HN 热议：1561 分 · 392 评论",
+      "sentiment": "positive",
+      "comments": 392,
+      "url": "https://github.com/the-shop/mitnc",
       "id": 5
     }
   ]

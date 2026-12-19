@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2026-12-19T18:56:31Z",
+    "updated": "2026-12-19T23:37:13Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2026-12-19T18:56:31Z",
+    "updated": "2026-12-19T23:37:13Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -266,15 +266,15 @@ window.__DATA__ = {
     ]
 },
   "github_trending": {
-    "updated": "2026-12-19T18:56:31Z",
+    "updated": "2026-12-19T23:37:13Z",
     "repos": [
         {
             "rank": 1,
             "name": "Significant-Gravitas/AutoGPT",
             "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho",
             "language": "Python",
-            "stars": 188616,
-            "stars_today": 188616,
+            "stars": 188622,
+            "stars_today": 188622,
             "url": "https://github.com/Significant-Gravitas/AutoGPT"
         },
         {
@@ -282,8 +282,8 @@ window.__DATA__ = {
             "name": "f/prompts.chat",
             "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
             "language": "MDX",
-            "stars": 180379,
-            "stars_today": 180379,
+            "stars": 180383,
+            "stars_today": 180383,
             "url": "https://github.com/f/prompts.chat"
         },
         {
@@ -291,8 +291,8 @@ window.__DATA__ = {
             "name": "thedotmack/claude-mem",
             "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
             "language": "TypeScript",
-            "stars": 123446,
-            "stars_today": 123446,
+            "stars": 123466,
+            "stars_today": 123466,
             "url": "https://github.com/thedotmack/claude-mem"
         },
         {
@@ -300,8 +300,8 @@ window.__DATA__ = {
             "name": "rasbt/LLMs-from-scratch",
             "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
             "language": "Jupyter Notebook",
-            "stars": 110204,
-            "stars_today": 110204,
+            "stars": 110209,
+            "stars_today": 110209,
             "url": "https://github.com/rasbt/LLMs-from-scratch"
         },
         {
@@ -309,8 +309,8 @@ window.__DATA__ = {
             "name": "hacksider/Deep-Live-Cam",
             "description": "real time face swap and one-click video deepfake with only a single image",
             "language": "Python",
-            "stars": 99667,
-            "stars_today": 99667,
+            "stars": 99669,
+            "stars_today": 99669,
             "url": "https://github.com/hacksider/Deep-Live-Cam"
         },
         {
@@ -318,14 +318,14 @@ window.__DATA__ = {
             "name": "OpenHands/OpenHands",
             "description": "🙌 OpenHands: AI-Driven Development",
             "language": "TypeScript",
-            "stars": 95886,
-            "stars_today": 95886,
+            "stars": 95894,
+            "stars_today": 95894,
             "url": "https://github.com/OpenHands/OpenHands"
         }
     ]
 },
   "products": {
-    "updated": "2026-12-19T18:56:31Z",
+    "updated": "2026-12-19T23:37:13Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2026-12-19T18:56:31Z",
+    "updated": "2026-12-19T23:37:13Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2026-12-19T18:56:31Z",
+    "updated": "2026-12-19T23:37:13Z",
     "signals": [
         {
             "source": "HackerNews",
-            "title": "Mitnc – MIT for everyone except Anthropic license",
-            "insight": "HN 热议：766 分 · 231 评论",
-            "sentiment": "positive",
-            "comments": 231,
-            "url": "https://github.com/the-shop/mitnc",
+            "title": "Don't Pay Claude API Rates",
+            "insight": "HN 热议：156 分 · 50 评论",
+            "sentiment": "neutral",
+            "comments": 50,
+            "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
             "id": 1
         },
         {
             "source": "HackerNews",
-            "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-            "insight": "HN 热议：1085 分 · 430 评论",
-            "sentiment": "positive",
-            "comments": 430,
-            "url": "https://twitter.com/mark_k/status/2134189805395120497",
+            "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+            "insight": "HN 热议：51 分 · 0 评论",
+            "sentiment": "neutral",
+            "comments": 0,
+            "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
             "id": 2
         },
         {
             "source": "HackerNews",
-            "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-            "insight": "HN 热议：858 分 · 264 评论",
-            "sentiment": "positive",
-            "comments": 264,
-            "url": "https://news.ycombinator.com/item?id=50962809",
+            "title": "City Wikis could make the internet kinda fun again",
+            "insight": "HN 热议：112 分 · 34 评论",
+            "sentiment": "neutral",
+            "comments": 34,
+            "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
             "id": 3
         },
         {
             "source": "HackerNews",
-            "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-            "insight": "HN 热议：281 分 · 178 评论",
+            "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+            "insight": "HN 热议：1839 分 · 674 评论",
             "sentiment": "positive",
-            "comments": 178,
-            "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+            "comments": 674,
+            "url": "https://twitter.com/mark_k/status/2134189805395120497",
             "id": 4
         },
         {
             "source": "HackerNews",
-            "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-            "insight": "HN 热议：13 分 · 1 评论",
-            "sentiment": "neutral",
-            "comments": 1,
-            "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+            "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+            "insight": "HN 热议：1561 分 · 392 评论",
+            "sentiment": "positive",
+            "comments": 392,
+            "url": "https://github.com/the-shop/mitnc",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2026-12-19T18:56:31Z",
+    "updated": "2026-12-19T23:37:13Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",
