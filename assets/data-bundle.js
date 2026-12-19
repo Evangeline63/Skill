@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2026-12-18T21:22:12Z",
+    "updated": "2026-12-19T02:52:24Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2026-12-18T21:22:12Z",
+    "updated": "2026-12-19T02:52:24Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -266,15 +266,15 @@ window.__DATA__ = {
     ]
 },
   "github_trending": {
-    "updated": "2026-12-18T21:22:12Z",
+    "updated": "2026-12-19T02:52:24Z",
     "repos": [
         {
             "rank": 1,
             "name": "Significant-Gravitas/AutoGPT",
             "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho",
             "language": "Python",
-            "stars": 188610,
-            "stars_today": 188610,
+            "stars": 188607,
+            "stars_today": 188607,
             "url": "https://github.com/Significant-Gravitas/AutoGPT"
         },
         {
@@ -282,8 +282,8 @@ window.__DATA__ = {
             "name": "f/prompts.chat",
             "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
             "language": "MDX",
-            "stars": 180326,
-            "stars_today": 180326,
+            "stars": 180335,
+            "stars_today": 180335,
             "url": "https://github.com/f/prompts.chat"
         },
         {
@@ -291,8 +291,8 @@ window.__DATA__ = {
             "name": "thedotmack/claude-mem",
             "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
             "language": "TypeScript",
-            "stars": 123341,
-            "stars_today": 123341,
+            "stars": 123363,
+            "stars_today": 123363,
             "url": "https://github.com/thedotmack/claude-mem"
         },
         {
@@ -300,8 +300,8 @@ window.__DATA__ = {
             "name": "rasbt/LLMs-from-scratch",
             "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
             "language": "Jupyter Notebook",
-            "stars": 110174,
-            "stars_today": 110174,
+            "stars": 110178,
+            "stars_today": 110178,
             "url": "https://github.com/rasbt/LLMs-from-scratch"
         },
         {
@@ -309,8 +309,8 @@ window.__DATA__ = {
             "name": "hacksider/Deep-Live-Cam",
             "description": "real time face swap and one-click video deepfake with only a single image",
             "language": "Python",
-            "stars": 99649,
-            "stars_today": 99649,
+            "stars": 99654,
+            "stars_today": 99654,
             "url": "https://github.com/hacksider/Deep-Live-Cam"
         },
         {
@@ -318,14 +318,14 @@ window.__DATA__ = {
             "name": "OpenHands/OpenHands",
             "description": "🙌 OpenHands: AI-Driven Development",
             "language": "TypeScript",
-            "stars": 95841,
-            "stars_today": 95841,
+            "stars": 95850,
+            "stars_today": 95850,
             "url": "https://github.com/OpenHands/OpenHands"
         }
     ]
 },
   "products": {
-    "updated": "2026-12-18T21:22:12Z",
+    "updated": "2026-12-19T02:52:24Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2026-12-18T21:22:12Z",
+    "updated": "2026-12-19T02:52:24Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2026-12-18T21:22:12Z",
+    "updated": "2026-12-19T02:52:24Z",
     "signals": [
         {
             "source": "HackerNews",
-            "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
-            "insight": "HN 热议：62 分 · 15 评论",
-            "sentiment": "neutral",
-            "comments": 15,
-            "url": "https://github.com/V3sr/chonk.cpp",
+            "title": "Three bugs in Anthropic's verified Rattle parser",
+            "insight": "HN 热议：287 分 · 70 评论",
+            "sentiment": "positive",
+            "comments": 70,
+            "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
             "id": 1
         },
         {
             "source": "HackerNews",
-            "title": "GPT‑Live‑1.2 with full-duplex video",
-            "insight": "HN 热议：330 分 · 149 评论",
-            "sentiment": "positive",
-            "comments": 149,
-            "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+            "title": "Expanding our safeguards on AI research",
+            "insight": "HN 热议：58 分 · 34 评论",
+            "sentiment": "neutral",
+            "comments": 34,
+            "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
             "id": 2
         },
         {
             "source": "HackerNews",
-            "title": "Gemini Helium",
-            "insight": "HN 热议：471 分 · 403 评论",
+            "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+            "insight": "HN 热议：220 分 · 78 评论",
             "sentiment": "positive",
-            "comments": 403,
-            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+            "comments": 78,
+            "url": "https://github.com/V3sr/chonk.cpp",
             "id": 3
         },
         {
             "source": "HackerNews",
-            "title": "M 7.1 – East of Hokkaido, Japan",
-            "insight": "HN 热议：119 分 · 22 评论",
-            "sentiment": "neutral",
-            "comments": 22,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+            "title": "GPT‑Live‑1.2 with full-duplex video",
+            "insight": "HN 热议：409 分 · 176 评论",
+            "sentiment": "positive",
+            "comments": 176,
+            "url": "https://openai.com/index/introducing-gpt-live-1-2/",
             "id": 4
         },
         {
             "source": "HackerNews",
-            "title": "Anthropic's Rattle Language",
-            "insight": "HN 热议：435 分 · 310 评论",
+            "title": "Gemini Helium",
+            "insight": "HN 热议：629 分 · 508 评论",
             "sentiment": "positive",
-            "comments": 310,
-            "url": "https://github.com/anthropics/rattle",
+            "comments": 508,
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2026-12-18T21:22:12Z",
+    "updated": "2026-12-19T02:52:24Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",

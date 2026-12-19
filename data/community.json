@@ -1,49 +1,49 @@
 {
-  "updated": "2026-12-18T21:22:12Z",
+  "updated": "2026-12-19T02:52:24Z",
   "signals": [
     {
       "source": "HackerNews",
-      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
-      "insight": "HN 热议：62 分 · 15 评论",
-      "sentiment": "neutral",
-      "comments": 15,
-      "url": "https://github.com/V3sr/chonk.cpp",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "insight": "HN 热议：287 分 · 70 评论",
+      "sentiment": "positive",
+      "comments": 70,
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
       "id": 1
     },
     {
       "source": "HackerNews",
-      "title": "GPT‑Live‑1.2 with full-duplex video",
-      "insight": "HN 热议：330 分 · 149 评论",
-      "sentiment": "positive",
-      "comments": 149,
-      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "title": "Expanding our safeguards on AI research",
+      "insight": "HN 热议：58 分 · 34 评论",
+      "sentiment": "neutral",
+      "comments": 34,
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "id": 2
     },
     {
       "source": "HackerNews",
-      "title": "Gemini Helium",
-      "insight": "HN 热议：471 分 · 403 评论",
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "insight": "HN 热议：220 分 · 78 评论",
       "sentiment": "positive",
-      "comments": 403,
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "comments": 78,
+      "url": "https://github.com/V3sr/chonk.cpp",
       "id": 3
     },
     {
       "source": "HackerNews",
-      "title": "M 7.1 – East of Hokkaido, Japan",
-      "insight": "HN 热议：119 分 · 22 评论",
-      "sentiment": "neutral",
-      "comments": 22,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "insight": "HN 热议：409 分 · 176 评论",
+      "sentiment": "positive",
+      "comments": 176,
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
       "id": 4
     },
     {
       "source": "HackerNews",
-      "title": "Anthropic's Rattle Language",
-      "insight": "HN 热议：435 分 · 310 评论",
+      "title": "Gemini Helium",
+      "insight": "HN 热议：629 分 · 508 评论",
       "sentiment": "positive",
-      "comments": 310,
-      "url": "https://github.com/anthropics/rattle",
+      "comments": 508,
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "id": 5
     }
   ]
