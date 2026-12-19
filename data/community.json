@@ -1,49 +1,49 @@
 {
-  "updated": "2026-12-19T14:45:59Z",
+  "updated": "2026-12-19T18:56:31Z",
   "signals": [
     {
       "source": "HackerNews",
-      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-      "insight": "HN 热议：552 分 · 154 评论",
+      "title": "Mitnc – MIT for everyone except Anthropic license",
+      "insight": "HN 热议：766 分 · 231 评论",
       "sentiment": "positive",
-      "comments": 154,
-      "url": "https://news.ycombinator.com/item?id=50962809",
+      "comments": 231,
+      "url": "https://github.com/the-shop/mitnc",
       "id": 1
     },
     {
       "source": "HackerNews",
-      "title": "Gemini Helium",
-      "insight": "HN 热议：758 分 · 616 评论",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "insight": "HN 热议：1085 分 · 430 评论",
       "sentiment": "positive",
-      "comments": 616,
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "comments": 430,
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
       "id": 2
     },
     {
       "source": "HackerNews",
-      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-      "insight": "HN 热议：24 分 · 21 评论",
-      "sentiment": "neutral",
-      "comments": 21,
-      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "insight": "HN 热议：858 分 · 264 评论",
+      "sentiment": "positive",
+      "comments": 264,
+      "url": "https://news.ycombinator.com/item?id=50962809",
       "id": 3
     },
     {
       "source": "HackerNews",
-      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-      "insight": "HN 热议：365 分 · 106 评论",
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "insight": "HN 热议：281 分 · 178 评论",
       "sentiment": "positive",
-      "comments": 106,
-      "url": "https://github.com/V3sr/chonk.cpp",
+      "comments": 178,
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
       "id": 4
     },
     {
       "source": "HackerNews",
-      "title": "Anthropic's Rattle Language",
-      "insight": "HN 热议：730 分 · 406 评论",
-      "sentiment": "positive",
-      "comments": 406,
-      "url": "https://github.com/anthropics/rattle",
+      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+      "insight": "HN 热议：13 分 · 1 评论",
+      "sentiment": "neutral",
+      "comments": 1,
+      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
       "id": 5
     }
   ]
