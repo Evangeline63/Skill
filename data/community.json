@@ -1,49 +1,49 @@
 {
-  "updated": "2026-12-19T23:37:13Z",
+  "updated": "2026-12-20T02:36:26Z",
   "signals": [
     {
       "source": "HackerNews",
-      "title": "Don't Pay Claude API Rates",
-      "insight": "HN 热议：156 分 · 50 评论",
-      "sentiment": "neutral",
-      "comments": 50,
+      "title": "Don't pay Claude API rates",
+      "insight": "HN 热议：455 分 · 219 评论",
+      "sentiment": "positive",
+      "comments": 219,
       "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
       "id": 1
     },
     {
       "source": "HackerNews",
-      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
-      "insight": "HN 热议：51 分 · 0 评论",
+      "title": "City Wikis could make the internet kinda fun again",
+      "insight": "HN 热议：180 分 · 57 评论",
       "sentiment": "neutral",
-      "comments": 0,
-      "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+      "comments": 57,
+      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
       "id": 2
     },
     {
       "source": "HackerNews",
-      "title": "City Wikis could make the internet kinda fun again",
-      "insight": "HN 热议：112 分 · 34 评论",
+      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+      "insight": "HN 热议：72 分 · 4 评论",
       "sentiment": "neutral",
-      "comments": 34,
-      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+      "comments": 4,
+      "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
       "id": 3
     },
     {
       "source": "HackerNews",
       "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "insight": "HN 热议：1839 分 · 674 评论",
+      "insight": "HN 热议：2074 分 · 724 评论",
       "sentiment": "positive",
-      "comments": 674,
+      "comments": 724,
       "url": "https://twitter.com/mark_k/status/2134189805395120497",
       "id": 4
     },
     {
       "source": "HackerNews",
-      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "insight": "HN 热议：1561 分 · 392 评论",
-      "sentiment": "positive",
-      "comments": 392,
-      "url": "https://github.com/the-shop/mitnc",
+      "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+      "insight": "HN 热议：65 分 · 16 评论",
+      "sentiment": "neutral",
+      "comments": 16,
+      "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
       "id": 5
     }
   ]
