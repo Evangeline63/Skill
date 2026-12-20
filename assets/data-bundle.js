@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2026-12-20T18:57:35Z",
+    "updated": "2026-12-20T23:59:13Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2026-12-20T18:57:35Z",
+    "updated": "2026-12-20T23:59:13Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -266,15 +266,15 @@ window.__DATA__ = {
     ]
 },
   "github_trending": {
-    "updated": "2026-12-20T18:57:35Z",
+    "updated": "2026-12-20T23:59:13Z",
     "repos": [
         {
             "rank": 1,
             "name": "Significant-Gravitas/AutoGPT",
             "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho",
             "language": "Python",
-            "stars": 188647,
-            "stars_today": 188647,
+            "stars": 188649,
+            "stars_today": 188649,
             "url": "https://github.com/Significant-Gravitas/AutoGPT"
         },
         {
@@ -282,8 +282,8 @@ window.__DATA__ = {
             "name": "f/prompts.chat",
             "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
             "language": "MDX",
-            "stars": 180431,
-            "stars_today": 180431,
+            "stars": 180437,
+            "stars_today": 180437,
             "url": "https://github.com/f/prompts.chat"
         },
         {
@@ -291,8 +291,8 @@ window.__DATA__ = {
             "name": "thedotmack/claude-mem",
             "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
             "language": "TypeScript",
-            "stars": 123573,
-            "stars_today": 123573,
+            "stars": 123606,
+            "stars_today": 123606,
             "url": "https://github.com/thedotmack/claude-mem"
         },
         {
@@ -300,8 +300,8 @@ window.__DATA__ = {
             "name": "rasbt/LLMs-from-scratch",
             "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
             "language": "Jupyter Notebook",
-            "stars": 110262,
-            "stars_today": 110262,
+            "stars": 110271,
+            "stars_today": 110271,
             "url": "https://github.com/rasbt/LLMs-from-scratch"
         },
         {
@@ -309,8 +309,8 @@ window.__DATA__ = {
             "name": "hacksider/Deep-Live-Cam",
             "description": "real time face swap and one-click video deepfake with only a single image",
             "language": "Python",
-            "stars": 99756,
-            "stars_today": 99756,
+            "stars": 99763,
+            "stars_today": 99763,
             "url": "https://github.com/hacksider/Deep-Live-Cam"
         },
         {
@@ -318,14 +318,14 @@ window.__DATA__ = {
             "name": "OpenHands/OpenHands",
             "description": "🙌 OpenHands: AI-Driven Development",
             "language": "TypeScript",
-            "stars": 95946,
-            "stars_today": 95946,
+            "stars": 95958,
+            "stars_today": 95958,
             "url": "https://github.com/OpenHands/OpenHands"
         }
     ]
 },
   "products": {
-    "updated": "2026-12-20T18:57:35Z",
+    "updated": "2026-12-20T23:59:13Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2026-12-20T18:57:35Z",
+    "updated": "2026-12-20T23:59:13Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2026-12-20T18:57:35Z",
+    "updated": "2026-12-20T23:59:13Z",
     "signals": [
         {
             "source": "HackerNews",
-            "title": "Mistral 5 Architecture Notes",
-            "insight": "HN 热议：59 分 · 0 评论",
-            "sentiment": "neutral",
-            "comments": 0,
-            "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+            "title": "I got a live feed of everyone's Gemini chat titles",
+            "insight": "HN 热议：318 分 · 98 评论",
+            "sentiment": "positive",
+            "comments": 98,
+            "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
             "id": 1
         },
         {
             "source": "HackerNews",
-            "title": "Block Anthropic traffic from your websites",
-            "insight": "HN 热议：1142 分 · 468 评论",
+            "title": "Mistral 5 Architecture Notes",
+            "insight": "HN 热议：301 分 · 41 评论",
             "sentiment": "positive",
-            "comments": 468,
-            "url": "https://github.com/LEXUGE/robotic",
+            "comments": 41,
+            "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
             "id": 2
         },
         {
             "source": "HackerNews",
-            "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
-            "insight": "HN 热议：46 分 · 17 评论",
-            "sentiment": "neutral",
-            "comments": 17,
-            "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
+            "title": "Block Anthropic traffic from your websites",
+            "insight": "HN 热议：1355 分 · 575 评论",
+            "sentiment": "positive",
+            "comments": 575,
+            "url": "https://github.com/LEXUGE/robotic",
             "id": 3
         },
         {
             "source": "HackerNews",
-            "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
-            "insight": "HN 热议：61 分 · 33 评论",
+            "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+            "insight": "HN 热议：78 分 · 48 评论",
             "sentiment": "neutral",
-            "comments": 33,
-            "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
+            "comments": 48,
+            "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
             "id": 4
         },
         {
             "source": "HackerNews",
-            "title": "Rozz Games quits the game industry after someone used ChatGPT to clone his game",
-            "insight": "HN 热议：54 分 · 29 评论",
+            "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
+            "insight": "HN 热议：192 分 · 67 评论",
             "sentiment": "neutral",
-            "comments": 29,
-            "url": "https://twitter.com/IndieGameJoe/status/2134655237818294442",
+            "comments": 67,
+            "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2026-12-20T18:57:35Z",
+    "updated": "2026-12-20T23:59:13Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",

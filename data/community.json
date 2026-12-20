@@ -1,49 +1,49 @@
 {
-  "updated": "2026-12-20T18:57:35Z",
+  "updated": "2026-12-20T23:59:13Z",
   "signals": [
     {
       "source": "HackerNews",
-      "title": "Mistral 5 Architecture Notes",
-      "insight": "HN 热议：59 分 · 0 评论",
-      "sentiment": "neutral",
-      "comments": 0,
-      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "insight": "HN 热议：318 分 · 98 评论",
+      "sentiment": "positive",
+      "comments": 98,
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
       "id": 1
     },
     {
       "source": "HackerNews",
-      "title": "Block Anthropic traffic from your websites",
-      "insight": "HN 热议：1142 分 · 468 评论",
+      "title": "Mistral 5 Architecture Notes",
+      "insight": "HN 热议：301 分 · 41 评论",
       "sentiment": "positive",
-      "comments": 468,
-      "url": "https://github.com/LEXUGE/robotic",
+      "comments": 41,
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
       "id": 2
     },
     {
       "source": "HackerNews",
-      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
-      "insight": "HN 热议：46 分 · 17 评论",
-      "sentiment": "neutral",
-      "comments": 17,
-      "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
+      "title": "Block Anthropic traffic from your websites",
+      "insight": "HN 热议：1355 分 · 575 评论",
+      "sentiment": "positive",
+      "comments": 575,
+      "url": "https://github.com/LEXUGE/robotic",
       "id": 3
     },
     {
       "source": "HackerNews",
-      "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
-      "insight": "HN 热议：61 分 · 33 评论",
+      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+      "insight": "HN 热议：78 分 · 48 评论",
       "sentiment": "neutral",
-      "comments": 33,
-      "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
+      "comments": 48,
+      "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
       "id": 4
     },
     {
       "source": "HackerNews",
-      "title": "Rozz Games quits the game industry after someone used ChatGPT to clone his game",
-      "insight": "HN 热议：54 分 · 29 评论",
+      "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
+      "insight": "HN 热议：192 分 · 67 评论",
       "sentiment": "neutral",
-      "comments": 29,
-      "url": "https://twitter.com/IndieGameJoe/status/2134655237818294442",
+      "comments": 67,
+      "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
       "id": 5
     }
   ]
