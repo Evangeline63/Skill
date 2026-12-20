@@ -1,49 +1,49 @@
 {
-  "updated": "2026-12-20T08:48:31Z",
+  "updated": "2026-12-20T14:55:39Z",
   "signals": [
     {
       "source": "HackerNews",
-      "title": "The reconstructed Simula 1986 standard is now available",
-      "insight": "HN 热议：46 分 · 0 评论",
-      "sentiment": "neutral",
-      "comments": 0,
-      "url": "https://news.ycombinator.com/item?id=50929628",
+      "title": "Block Anthropic traffic from your websites",
+      "insight": "HN 热议：477 分 · 236 评论",
+      "sentiment": "positive",
+      "comments": 236,
+      "url": "https://github.com/LEXUGE/robotic",
       "id": 1
     },
     {
       "source": "HackerNews",
-      "title": "Don't pay Claude API rates",
-      "insight": "HN 热议：736 分 · 336 评论",
-      "sentiment": "positive",
-      "comments": 336,
-      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "title": "The reconstructed Simula 1986 standard is now available",
+      "insight": "HN 热议：112 分 · 12 评论",
+      "sentiment": "neutral",
+      "comments": 12,
+      "url": "https://news.ycombinator.com/item?id=50929628",
       "id": 2
     },
     {
       "source": "HackerNews",
-      "title": "City Wikis could make the internet kinda fun again",
-      "insight": "HN 热议：265 分 · 85 评论",
-      "sentiment": "positive",
-      "comments": 85,
-      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+      "title": "Future of AI",
+      "insight": "HN 热议：10 分 · 9 评论",
+      "sentiment": "neutral",
+      "comments": 9,
+      "url": "https://news.ycombinator.com/item?id=50977135",
       "id": 3
     },
     {
       "source": "HackerNews",
-      "title": "Evan Czaplicki: Dragging SQL into the '90s [video]",
-      "insight": "HN 热议：33 分 · 2 评论",
-      "sentiment": "neutral",
-      "comments": 2,
-      "url": "https://www.youtube.com/watch?v=O9XRIgwDbMw",
+      "title": "City Wikis could make the internet kinda fun again",
+      "insight": "HN 热议：327 分 · 110 评论",
+      "sentiment": "positive",
+      "comments": 110,
+      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
       "id": 4
     },
     {
       "source": "HackerNews",
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "insight": "HN 热议：2380 分 · 804 评论",
+      "title": "Don't pay Claude API rates",
+      "insight": "HN 热议：873 分 · 398 评论",
       "sentiment": "positive",
-      "comments": 804,
-      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "comments": 398,
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
       "id": 5
     }
   ]
