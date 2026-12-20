@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2026-12-20T02:36:26Z",
+    "updated": "2026-12-20T08:48:31Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2026-12-20T02:36:26Z",
+    "updated": "2026-12-20T08:48:31Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -266,15 +266,15 @@ window.__DATA__ = {
     ]
 },
   "github_trending": {
-    "updated": "2026-12-20T02:36:26Z",
+    "updated": "2026-12-20T08:48:31Z",
     "repos": [
         {
             "rank": 1,
             "name": "Significant-Gravitas/AutoGPT",
             "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho",
             "language": "Python",
-            "stars": 188627,
-            "stars_today": 188627,
+            "stars": 188630,
+            "stars_today": 188630,
             "url": "https://github.com/Significant-Gravitas/AutoGPT"
         },
         {
@@ -282,8 +282,8 @@ window.__DATA__ = {
             "name": "f/prompts.chat",
             "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
             "language": "MDX",
-            "stars": 180392,
-            "stars_today": 180392,
+            "stars": 180399,
+            "stars_today": 180399,
             "url": "https://github.com/f/prompts.chat"
         },
         {
@@ -291,8 +291,8 @@ window.__DATA__ = {
             "name": "thedotmack/claude-mem",
             "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
             "language": "TypeScript",
-            "stars": 123480,
-            "stars_today": 123480,
+            "stars": 123506,
+            "stars_today": 123506,
             "url": "https://github.com/thedotmack/claude-mem"
         },
         {
@@ -300,8 +300,8 @@ window.__DATA__ = {
             "name": "rasbt/LLMs-from-scratch",
             "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
             "language": "Jupyter Notebook",
-            "stars": 110215,
-            "stars_today": 110215,
+            "stars": 110231,
+            "stars_today": 110231,
             "url": "https://github.com/rasbt/LLMs-from-scratch"
         },
         {
@@ -309,8 +309,8 @@ window.__DATA__ = {
             "name": "hacksider/Deep-Live-Cam",
             "description": "real time face swap and one-click video deepfake with only a single image",
             "language": "Python",
-            "stars": 99672,
-            "stars_today": 99672,
+            "stars": 99686,
+            "stars_today": 99686,
             "url": "https://github.com/hacksider/Deep-Live-Cam"
         },
         {
@@ -318,14 +318,14 @@ window.__DATA__ = {
             "name": "OpenHands/OpenHands",
             "description": "🙌 OpenHands: AI-Driven Development",
             "language": "TypeScript",
-            "stars": 95903,
-            "stars_today": 95903,
+            "stars": 95919,
+            "stars_today": 95919,
             "url": "https://github.com/OpenHands/OpenHands"
         }
     ]
 },
   "products": {
-    "updated": "2026-12-20T02:36:26Z",
+    "updated": "2026-12-20T08:48:31Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2026-12-20T02:36:26Z",
+    "updated": "2026-12-20T08:48:31Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2026-12-20T02:36:26Z",
+    "updated": "2026-12-20T08:48:31Z",
     "signals": [
         {
             "source": "HackerNews",
-            "title": "Don't pay Claude API rates",
-            "insight": "HN 热议：455 分 · 219 评论",
-            "sentiment": "positive",
-            "comments": 219,
-            "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+            "title": "The reconstructed Simula 1986 standard is now available",
+            "insight": "HN 热议：46 分 · 0 评论",
+            "sentiment": "neutral",
+            "comments": 0,
+            "url": "https://news.ycombinator.com/item?id=50929628",
             "id": 1
         },
         {
             "source": "HackerNews",
-            "title": "City Wikis could make the internet kinda fun again",
-            "insight": "HN 热议：180 分 · 57 评论",
-            "sentiment": "neutral",
-            "comments": 57,
-            "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+            "title": "Don't pay Claude API rates",
+            "insight": "HN 热议：736 分 · 336 评论",
+            "sentiment": "positive",
+            "comments": 336,
+            "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
             "id": 2
         },
         {
             "source": "HackerNews",
-            "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
-            "insight": "HN 热议：72 分 · 4 评论",
-            "sentiment": "neutral",
-            "comments": 4,
-            "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+            "title": "City Wikis could make the internet kinda fun again",
+            "insight": "HN 热议：265 分 · 85 评论",
+            "sentiment": "positive",
+            "comments": 85,
+            "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
             "id": 3
         },
         {
             "source": "HackerNews",
-            "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-            "insight": "HN 热议：2074 分 · 724 评论",
-            "sentiment": "positive",
-            "comments": 724,
-            "url": "https://twitter.com/mark_k/status/2134189805395120497",
+            "title": "Evan Czaplicki: Dragging SQL into the '90s [video]",
+            "insight": "HN 热议：33 分 · 2 评论",
+            "sentiment": "neutral",
+            "comments": 2,
+            "url": "https://www.youtube.com/watch?v=O9XRIgwDbMw",
             "id": 4
         },
         {
             "source": "HackerNews",
-            "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
-            "insight": "HN 热议：65 分 · 16 评论",
-            "sentiment": "neutral",
-            "comments": 16,
-            "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+            "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+            "insight": "HN 热议：2380 分 · 804 评论",
+            "sentiment": "positive",
+            "comments": 804,
+            "url": "https://twitter.com/mark_k/status/2134189805395120497",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2026-12-20T02:36:26Z",
+    "updated": "2026-12-20T08:48:31Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",
