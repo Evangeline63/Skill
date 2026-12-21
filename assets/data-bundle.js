@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2026-12-21T04:01:17Z",
+    "updated": "2026-12-21T13:40:30Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2026-12-21T04:01:17Z",
+    "updated": "2026-12-21T13:40:30Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -266,15 +266,15 @@ window.__DATA__ = {
     ]
 },
   "github_trending": {
-    "updated": "2026-12-21T04:01:17Z",
+    "updated": "2026-12-21T13:40:30Z",
     "repos": [
         {
             "rank": 1,
             "name": "Significant-Gravitas/AutoGPT",
             "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho",
             "language": "Python",
-            "stars": 188652,
-            "stars_today": 188652,
+            "stars": 188659,
+            "stars_today": 188659,
             "url": "https://github.com/Significant-Gravitas/AutoGPT"
         },
         {
@@ -282,8 +282,8 @@ window.__DATA__ = {
             "name": "f/prompts.chat",
             "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
             "language": "MDX",
-            "stars": 180447,
-            "stars_today": 180447,
+            "stars": 180465,
+            "stars_today": 180465,
             "url": "https://github.com/f/prompts.chat"
         },
         {
@@ -291,8 +291,8 @@ window.__DATA__ = {
             "name": "thedotmack/claude-mem",
             "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
             "language": "TypeScript",
-            "stars": 123624,
-            "stars_today": 123624,
+            "stars": 123684,
+            "stars_today": 123684,
             "url": "https://github.com/thedotmack/claude-mem"
         },
         {
@@ -300,8 +300,8 @@ window.__DATA__ = {
             "name": "rasbt/LLMs-from-scratch",
             "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
             "language": "Jupyter Notebook",
-            "stars": 110284,
-            "stars_today": 110284,
+            "stars": 110318,
+            "stars_today": 110318,
             "url": "https://github.com/rasbt/LLMs-from-scratch"
         },
         {
@@ -309,8 +309,8 @@ window.__DATA__ = {
             "name": "hacksider/Deep-Live-Cam",
             "description": "real time face swap and one-click video deepfake with only a single image",
             "language": "Python",
-            "stars": 99785,
-            "stars_today": 99785,
+            "stars": 99971,
+            "stars_today": 99971,
             "url": "https://github.com/hacksider/Deep-Live-Cam"
         },
         {
@@ -318,14 +318,14 @@ window.__DATA__ = {
             "name": "OpenHands/OpenHands",
             "description": "🙌 OpenHands: AI-Driven Development",
             "language": "TypeScript",
-            "stars": 95970,
-            "stars_today": 95970,
+            "stars": 96001,
+            "stars_today": 96001,
             "url": "https://github.com/OpenHands/OpenHands"
         }
     ]
 },
   "products": {
-    "updated": "2026-12-21T04:01:17Z",
+    "updated": "2026-12-21T13:40:30Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2026-12-21T04:01:17Z",
+    "updated": "2026-12-21T13:40:30Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2026-12-21T04:01:17Z",
+    "updated": "2026-12-21T13:40:30Z",
     "signals": [
         {
             "source": "HackerNews",
-            "title": "Goodbye, Anthropic",
-            "insight": "HN 热议：509 分 · 254 评论",
+            "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
+            "insight": "HN 热议：611 分 · 233 评论",
             "sentiment": "positive",
-            "comments": 254,
-            "url": "https://verne.sh/goodbye-anthropic/",
+            "comments": 233,
+            "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
             "id": 1
         },
         {
             "source": "HackerNews",
-            "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-            "insight": "HN 热议：258 分 · 71 评论",
-            "sentiment": "positive",
-            "comments": 71,
-            "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+            "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+            "insight": "HN 热议：16 分 · 3 评论",
+            "sentiment": "neutral",
+            "comments": 3,
+            "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
             "id": 2
         },
         {
             "source": "HackerNews",
-            "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
-            "insight": "HN 热议：71 分 · 30 评论",
+            "title": "Good Rag: Typography details and meticulous typesetting",
+            "insight": "HN 热议：29 分 · 8 评论",
             "sentiment": "neutral",
-            "comments": 30,
-            "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+            "comments": 8,
+            "url": "https://goodrag.design/",
             "id": 3
         },
         {
             "source": "HackerNews",
-            "title": "I got a live feed of everyone's Gemini chat titles",
-            "insight": "HN 热议：557 分 · 170 评论",
+            "title": "Mistral 5 Architecture Notes",
+            "insight": "HN 热议：535 分 · 56 评论",
             "sentiment": "positive",
-            "comments": 170,
-            "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+            "comments": 56,
+            "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
             "id": 4
         },
         {
             "source": "HackerNews",
-            "title": "Mistral 5 Architecture Notes",
-            "insight": "HN 热议：377 分 · 49 评论",
-            "sentiment": "positive",
-            "comments": 49,
-            "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+            "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+            "insight": "HN 热议：124 分 · 27 评论",
+            "sentiment": "neutral",
+            "comments": 27,
+            "url": "https://words.filippo.io/yubikey-agent-pqc/",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2026-12-21T04:01:17Z",
+    "updated": "2026-12-21T13:40:30Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",
