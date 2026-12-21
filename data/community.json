@@ -1,49 +1,49 @@
 {
-  "updated": "2026-12-21T13:40:30Z",
+  "updated": "2026-12-21T22:16:49Z",
   "signals": [
     {
       "source": "HackerNews",
-      "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
-      "insight": "HN 热议：611 分 · 233 评论",
-      "sentiment": "positive",
-      "comments": 233,
-      "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "insight": "HN 热议：96 分 · 15 评论",
+      "sentiment": "neutral",
+      "comments": 15,
+      "url": "https://commontraces.org/",
       "id": 1
     },
     {
       "source": "HackerNews",
-      "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
-      "insight": "HN 热议：16 分 · 3 评论",
-      "sentiment": "neutral",
-      "comments": 3,
-      "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "insight": "HN 热议：235 分 · 73 评论",
+      "sentiment": "positive",
+      "comments": 73,
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
       "id": 2
     },
     {
       "source": "HackerNews",
-      "title": "Good Rag: Typography details and meticulous typesetting",
-      "insight": "HN 热议：29 分 · 8 评论",
-      "sentiment": "neutral",
-      "comments": 8,
-      "url": "https://goodrag.design/",
+      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+      "insight": "HN 热议：300 分 · 135 评论",
+      "sentiment": "positive",
+      "comments": 135,
+      "url": "https://openai.com/index/gpt-ada-physics/",
       "id": 3
     },
     {
       "source": "HackerNews",
-      "title": "Mistral 5 Architecture Notes",
-      "insight": "HN 热议：535 分 · 56 评论",
+      "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+      "insight": "HN 热议：291 分 · 109 评论",
       "sentiment": "positive",
-      "comments": 56,
-      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "comments": 109,
+      "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
       "id": 4
     },
     {
       "source": "HackerNews",
-      "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
-      "insight": "HN 热议：124 分 · 27 评论",
+      "title": "The Secret Pipe Saving Europe's Most Fairytale Lake",
+      "insight": "HN 热议：49 分 · 6 评论",
       "sentiment": "neutral",
-      "comments": 27,
-      "url": "https://words.filippo.io/yubikey-agent-pqc/",
+      "comments": 6,
+      "url": "https://practical.engineering/blog/2026/12/15/the-secret-pipe-saving-europes-most-fairytale-lake",
       "id": 5
     }
   ]
