@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2026-12-21T22:16:49Z",
+    "updated": "2026-12-22T04:37:29Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2026-12-21T22:16:49Z",
+    "updated": "2026-12-22T04:37:29Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -266,15 +266,15 @@ window.__DATA__ = {
     ]
 },
   "github_trending": {
-    "updated": "2026-12-21T22:16:49Z",
+    "updated": "2026-12-22T04:37:29Z",
     "repos": [
         {
             "rank": 1,
             "name": "Significant-Gravitas/AutoGPT",
             "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho",
             "language": "Python",
-            "stars": 188665,
-            "stars_today": 188665,
+            "stars": 188667,
+            "stars_today": 188667,
             "url": "https://github.com/Significant-Gravitas/AutoGPT"
         },
         {
@@ -282,8 +282,8 @@ window.__DATA__ = {
             "name": "f/prompts.chat",
             "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
             "language": "MDX",
-            "stars": 180486,
-            "stars_today": 180486,
+            "stars": 180497,
+            "stars_today": 180497,
             "url": "https://github.com/f/prompts.chat"
         },
         {
@@ -291,8 +291,8 @@ window.__DATA__ = {
             "name": "thedotmack/claude-mem",
             "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
             "language": "TypeScript",
-            "stars": 123722,
-            "stars_today": 123722,
+            "stars": 123760,
+            "stars_today": 123760,
             "url": "https://github.com/thedotmack/claude-mem"
         },
         {
@@ -300,8 +300,8 @@ window.__DATA__ = {
             "name": "rasbt/LLMs-from-scratch",
             "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
             "language": "Jupyter Notebook",
-            "stars": 110343,
-            "stars_today": 110343,
+            "stars": 110352,
+            "stars_today": 110352,
             "url": "https://github.com/rasbt/LLMs-from-scratch"
         },
         {
@@ -309,8 +309,8 @@ window.__DATA__ = {
             "name": "hacksider/Deep-Live-Cam",
             "description": "real time face swap and one-click video deepfake with only a single image",
             "language": "Python",
-            "stars": 100089,
-            "stars_today": 100089,
+            "stars": 100155,
+            "stars_today": 100155,
             "url": "https://github.com/hacksider/Deep-Live-Cam"
         },
         {
@@ -318,14 +318,14 @@ window.__DATA__ = {
             "name": "OpenHands/OpenHands",
             "description": "🙌 OpenHands: AI-Driven Development",
             "language": "TypeScript",
-            "stars": 96041,
-            "stars_today": 96041,
+            "stars": 96062,
+            "stars_today": 96062,
             "url": "https://github.com/OpenHands/OpenHands"
         }
     ]
 },
   "products": {
-    "updated": "2026-12-21T22:16:49Z",
+    "updated": "2026-12-22T04:37:29Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2026-12-21T22:16:49Z",
+    "updated": "2026-12-22T04:37:29Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2026-12-21T22:16:49Z",
+    "updated": "2026-12-22T04:37:29Z",
     "signals": [
         {
             "source": "HackerNews",
-            "title": "Upload your agent logs to accelerate open-source LLM research",
-            "insight": "HN 热议：96 分 · 15 评论",
+            "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+            "insight": "HN 热议：199 分 · 92 评论",
             "sentiment": "neutral",
-            "comments": 15,
-            "url": "https://commontraces.org/",
+            "comments": 92,
+            "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
             "id": 1
         },
         {
             "source": "HackerNews",
-            "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
-            "insight": "HN 热议：235 分 · 73 评论",
-            "sentiment": "positive",
-            "comments": 73,
-            "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+            "title": "Sitting Congress members have ties to Anthropic",
+            "insight": "HN 热议：60 分 · 9 评论",
+            "sentiment": "neutral",
+            "comments": 9,
+            "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
             "id": 2
         },
         {
             "source": "HackerNews",
-            "title": "GPT‑Ada helps physicists make progress on decades-old problems",
-            "insight": "HN 热议：300 分 · 135 评论",
+            "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+            "insight": "HN 热议：204 分 · 40 评论",
             "sentiment": "positive",
-            "comments": 135,
-            "url": "https://openai.com/index/gpt-ada-physics/",
+            "comments": 40,
+            "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
             "id": 3
         },
         {
             "source": "HackerNews",
-            "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
-            "insight": "HN 热议：291 分 · 109 评论",
+            "title": "Upload your agent logs to accelerate open-source LLM research",
+            "insight": "HN 热议：558 分 · 228 评论",
             "sentiment": "positive",
-            "comments": 109,
-            "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+            "comments": 228,
+            "url": "https://commontraces.org/",
             "id": 4
         },
         {
             "source": "HackerNews",
-            "title": "The Secret Pipe Saving Europe's Most Fairytale Lake",
-            "insight": "HN 热议：49 分 · 6 评论",
+            "title": "Apple Container (2025)",
+            "insight": "HN 热议：161 分 · 29 评论",
             "sentiment": "neutral",
-            "comments": 6,
-            "url": "https://practical.engineering/blog/2026/12/15/the-secret-pipe-saving-europes-most-fairytale-lake",
+            "comments": 29,
+            "url": "https://github.com/apple/container",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2026-12-21T22:16:49Z",
+    "updated": "2026-12-22T04:37:29Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",
