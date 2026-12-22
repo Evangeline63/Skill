@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2026-12-22T04:37:29Z",
+    "updated": "2026-12-22T13:03:49Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2026-12-22T04:37:29Z",
+    "updated": "2026-12-22T13:03:49Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -266,15 +266,15 @@ window.__DATA__ = {
     ]
 },
   "github_trending": {
-    "updated": "2026-12-22T04:37:29Z",
+    "updated": "2026-12-22T13:03:49Z",
     "repos": [
         {
             "rank": 1,
             "name": "Significant-Gravitas/AutoGPT",
             "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho",
             "language": "Python",
-            "stars": 188667,
-            "stars_today": 188667,
+            "stars": 188670,
+            "stars_today": 188670,
             "url": "https://github.com/Significant-Gravitas/AutoGPT"
         },
         {
@@ -282,8 +282,8 @@ window.__DATA__ = {
             "name": "f/prompts.chat",
             "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
             "language": "MDX",
-            "stars": 180497,
-            "stars_today": 180497,
+            "stars": 180541,
+            "stars_today": 180541,
             "url": "https://github.com/f/prompts.chat"
         },
         {
@@ -291,8 +291,8 @@ window.__DATA__ = {
             "name": "thedotmack/claude-mem",
             "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
             "language": "TypeScript",
-            "stars": 123760,
-            "stars_today": 123760,
+            "stars": 123806,
+            "stars_today": 123806,
             "url": "https://github.com/thedotmack/claude-mem"
         },
         {
@@ -300,8 +300,8 @@ window.__DATA__ = {
             "name": "rasbt/LLMs-from-scratch",
             "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
             "language": "Jupyter Notebook",
-            "stars": 110352,
-            "stars_today": 110352,
+            "stars": 110373,
+            "stars_today": 110373,
             "url": "https://github.com/rasbt/LLMs-from-scratch"
         },
         {
@@ -309,8 +309,8 @@ window.__DATA__ = {
             "name": "hacksider/Deep-Live-Cam",
             "description": "real time face swap and one-click video deepfake with only a single image",
             "language": "Python",
-            "stars": 100155,
-            "stars_today": 100155,
+            "stars": 100358,
+            "stars_today": 100358,
             "url": "https://github.com/hacksider/Deep-Live-Cam"
         },
         {
@@ -318,14 +318,14 @@ window.__DATA__ = {
             "name": "OpenHands/OpenHands",
             "description": "🙌 OpenHands: AI-Driven Development",
             "language": "TypeScript",
-            "stars": 96062,
-            "stars_today": 96062,
+            "stars": 96106,
+            "stars_today": 96106,
             "url": "https://github.com/OpenHands/OpenHands"
         }
     ]
 },
   "products": {
-    "updated": "2026-12-22T04:37:29Z",
+    "updated": "2026-12-22T13:03:49Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2026-12-22T04:37:29Z",
+    "updated": "2026-12-22T13:03:49Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2026-12-22T04:37:29Z",
+    "updated": "2026-12-22T13:03:49Z",
     "signals": [
         {
             "source": "HackerNews",
-            "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-            "insight": "HN 热议：199 分 · 92 评论",
-            "sentiment": "neutral",
-            "comments": 92,
-            "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+            "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+            "insight": "HN 热议：913 分 · 246 评论",
+            "sentiment": "positive",
+            "comments": 246,
+            "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
             "id": 1
         },
         {
             "source": "HackerNews",
-            "title": "Sitting Congress members have ties to Anthropic",
-            "insight": "HN 热议：60 分 · 9 评论",
-            "sentiment": "neutral",
-            "comments": 9,
-            "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+            "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+            "insight": "HN 热议：471 分 · 198 评论",
+            "sentiment": "positive",
+            "comments": 198,
+            "url": "https://news.ycombinator.com/item?id=51004044",
             "id": 2
         },
         {
             "source": "HackerNews",
-            "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-            "insight": "HN 热议：204 分 · 40 评论",
+            "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+            "insight": "HN 热议：822 分 · 389 评论",
             "sentiment": "positive",
-            "comments": 40,
-            "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+            "comments": 389,
+            "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
             "id": 3
         },
         {
             "source": "HackerNews",
-            "title": "Upload your agent logs to accelerate open-source LLM research",
-            "insight": "HN 热议：558 分 · 228 评论",
+            "title": "Ask HN: Where did you move to from Claude Code",
+            "insight": "HN 热议：544 分 · 271 评论",
             "sentiment": "positive",
-            "comments": 228,
-            "url": "https://commontraces.org/",
+            "comments": 271,
+            "url": "https://news.ycombinator.com/item?id=51002896",
             "id": 4
         },
         {
             "source": "HackerNews",
-            "title": "Apple Container (2025)",
-            "insight": "HN 热议：161 分 · 29 评论",
-            "sentiment": "neutral",
-            "comments": 29,
-            "url": "https://github.com/apple/container",
+            "title": "I'm canceling my Anthropic Max subscription",
+            "insight": "HN 热议：601 分 · 158 评论",
+            "sentiment": "positive",
+            "comments": 158,
+            "url": "https://news.ycombinator.com/item?id=51002983",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2026-12-22T04:37:29Z",
+    "updated": "2026-12-22T13:03:49Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",

@@ -1,49 +1,49 @@
 {
-  "updated": "2026-12-22T04:37:29Z",
+  "updated": "2026-12-22T13:03:49Z",
   "signals": [
     {
       "source": "HackerNews",
-      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "insight": "HN 热议：199 分 · 92 评论",
-      "sentiment": "neutral",
-      "comments": 92,
-      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "insight": "HN 热议：913 分 · 246 评论",
+      "sentiment": "positive",
+      "comments": 246,
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
       "id": 1
     },
     {
       "source": "HackerNews",
-      "title": "Sitting Congress members have ties to Anthropic",
-      "insight": "HN 热议：60 分 · 9 评论",
-      "sentiment": "neutral",
-      "comments": 9,
-      "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "insight": "HN 热议：471 分 · 198 评论",
+      "sentiment": "positive",
+      "comments": 198,
+      "url": "https://news.ycombinator.com/item?id=51004044",
       "id": 2
     },
     {
       "source": "HackerNews",
-      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "insight": "HN 热议：204 分 · 40 评论",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "insight": "HN 热议：822 分 · 389 评论",
       "sentiment": "positive",
-      "comments": 40,
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "comments": 389,
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
       "id": 3
     },
     {
       "source": "HackerNews",
-      "title": "Upload your agent logs to accelerate open-source LLM research",
-      "insight": "HN 热议：558 分 · 228 评论",
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "insight": "HN 热议：544 分 · 271 评论",
       "sentiment": "positive",
-      "comments": 228,
-      "url": "https://commontraces.org/",
+      "comments": 271,
+      "url": "https://news.ycombinator.com/item?id=51002896",
       "id": 4
     },
     {
       "source": "HackerNews",
-      "title": "Apple Container (2025)",
-      "insight": "HN 热议：161 分 · 29 评论",
-      "sentiment": "neutral",
-      "comments": 29,
-      "url": "https://github.com/apple/container",
+      "title": "I'm canceling my Anthropic Max subscription",
+      "insight": "HN 热议：601 分 · 158 评论",
+      "sentiment": "positive",
+      "comments": 158,
+      "url": "https://news.ycombinator.com/item?id=51002983",
       "id": 5
     }
   ]
