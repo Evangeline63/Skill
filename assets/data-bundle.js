@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2026-12-23T00:50:41Z",
+    "updated": "2026-12-23T09:16:56Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2026-12-23T00:50:41Z",
+    "updated": "2026-12-23T09:16:56Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -266,15 +266,15 @@ window.__DATA__ = {
     ]
 },
   "github_trending": {
-    "updated": "2026-12-23T00:50:41Z",
+    "updated": "2026-12-23T09:16:56Z",
     "repos": [
         {
             "rank": 1,
             "name": "Significant-Gravitas/AutoGPT",
             "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho",
             "language": "Python",
-            "stars": 188683,
-            "stars_today": 188683,
+            "stars": 188679,
+            "stars_today": 188679,
             "url": "https://github.com/Significant-Gravitas/AutoGPT"
         },
         {
@@ -282,8 +282,8 @@ window.__DATA__ = {
             "name": "f/prompts.chat",
             "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
             "language": "MDX",
-            "stars": 180579,
-            "stars_today": 180579,
+            "stars": 180636,
+            "stars_today": 180636,
             "url": "https://github.com/f/prompts.chat"
         },
         {
@@ -291,8 +291,8 @@ window.__DATA__ = {
             "name": "thedotmack/claude-mem",
             "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
             "language": "TypeScript",
-            "stars": 123869,
-            "stars_today": 123869,
+            "stars": 123899,
+            "stars_today": 123899,
             "url": "https://github.com/thedotmack/claude-mem"
         },
         {
@@ -300,8 +300,8 @@ window.__DATA__ = {
             "name": "rasbt/LLMs-from-scratch",
             "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
             "language": "Jupyter Notebook",
-            "stars": 110394,
-            "stars_today": 110394,
+            "stars": 110415,
+            "stars_today": 110415,
             "url": "https://github.com/rasbt/LLMs-from-scratch"
         },
         {
@@ -309,8 +309,8 @@ window.__DATA__ = {
             "name": "hacksider/Deep-Live-Cam",
             "description": "real time face swap and one-click video deepfake with only a single image",
             "language": "Python",
-            "stars": 100658,
-            "stars_today": 100658,
+            "stars": 101059,
+            "stars_today": 101059,
             "url": "https://github.com/hacksider/Deep-Live-Cam"
         },
         {
@@ -318,14 +318,14 @@ window.__DATA__ = {
             "name": "OpenHands/OpenHands",
             "description": "🙌 OpenHands: AI-Driven Development",
             "language": "TypeScript",
-            "stars": 96142,
-            "stars_today": 96142,
+            "stars": 96170,
+            "stars_today": 96170,
             "url": "https://github.com/OpenHands/OpenHands"
         }
     ]
 },
   "products": {
-    "updated": "2026-12-23T00:50:41Z",
+    "updated": "2026-12-23T09:16:56Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2026-12-23T00:50:41Z",
+    "updated": "2026-12-23T09:16:56Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2026-12-23T00:50:41Z",
+    "updated": "2026-12-23T09:16:56Z",
     "signals": [
         {
             "source": "HackerNews",
-            "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-            "insight": "HN 热议：1268 分 · 256 评论",
-            "sentiment": "positive",
-            "comments": 256,
-            "url": "https://mistral.ai/news/mistral-discovery/",
+            "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+            "insight": "HN 热议：117 分 · 80 评论",
+            "sentiment": "neutral",
+            "comments": 80,
+            "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
             "id": 1
         },
         {
             "source": "HackerNews",
-            "title": "I do not consent to be governed by AI corporations",
-            "insight": "HN 热议：361 分 · 152 评论",
+            "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+            "insight": "HN 热议：491 分 · 54 评论",
             "sentiment": "positive",
-            "comments": 152,
-            "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+            "comments": 54,
+            "url": "https://news.ycombinator.com/item?id=51016411",
             "id": 2
         },
         {
             "source": "HackerNews",
             "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-            "insight": "HN 热议：118 分 · 30 评论",
-            "sentiment": "neutral",
-            "comments": 30,
+            "insight": "HN 热议：311 分 · 79 评论",
+            "sentiment": "positive",
+            "comments": 79,
             "url": "https://mistral.ai/pricing/",
             "id": 3
         },
         {
             "source": "HackerNews",
             "title": "Google got Gemini back to the frontier",
-            "insight": "HN 热议：218 分 · 83 评论",
+            "insight": "HN 热议：406 分 · 197 评论",
             "sentiment": "positive",
-            "comments": 83,
+            "comments": 197,
             "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
             "id": 4
         },
         {
             "source": "HackerNews",
-            "title": "An update on OpenAI's approach to safety cases",
-            "insight": "HN 热议：39 分 · 4 评论",
+            "title": "Tell HN: Claude Is Stopping My Everything",
+            "insight": "HN 热议：22 分 · 2 评论",
             "sentiment": "neutral",
-            "comments": 4,
-            "url": "https://openai.com/index/openai-safety-cases-update/",
+            "comments": 2,
+            "url": "https://news.ycombinator.com/item?id=51019938",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2026-12-23T00:50:41Z",
+    "updated": "2026-12-23T09:16:56Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",
