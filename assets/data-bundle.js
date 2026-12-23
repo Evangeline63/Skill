@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2026-12-22T20:36:36Z",
+    "updated": "2026-12-23T00:50:41Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2026-12-22T20:36:36Z",
+    "updated": "2026-12-23T00:50:41Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -266,15 +266,15 @@ window.__DATA__ = {
     ]
 },
   "github_trending": {
-    "updated": "2026-12-22T20:36:36Z",
+    "updated": "2026-12-23T00:50:41Z",
     "repos": [
         {
             "rank": 1,
             "name": "Significant-Gravitas/AutoGPT",
             "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho",
             "language": "Python",
-            "stars": 188676,
-            "stars_today": 188676,
+            "stars": 188683,
+            "stars_today": 188683,
             "url": "https://github.com/Significant-Gravitas/AutoGPT"
         },
         {
@@ -282,8 +282,8 @@ window.__DATA__ = {
             "name": "f/prompts.chat",
             "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
             "language": "MDX",
-            "stars": 180570,
-            "stars_today": 180570,
+            "stars": 180579,
+            "stars_today": 180579,
             "url": "https://github.com/f/prompts.chat"
         },
         {
@@ -291,8 +291,8 @@ window.__DATA__ = {
             "name": "thedotmack/claude-mem",
             "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
             "language": "TypeScript",
-            "stars": 123853,
-            "stars_today": 123853,
+            "stars": 123869,
+            "stars_today": 123869,
             "url": "https://github.com/thedotmack/claude-mem"
         },
         {
@@ -300,8 +300,8 @@ window.__DATA__ = {
             "name": "rasbt/LLMs-from-scratch",
             "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
             "language": "Jupyter Notebook",
-            "stars": 110391,
-            "stars_today": 110391,
+            "stars": 110394,
+            "stars_today": 110394,
             "url": "https://github.com/rasbt/LLMs-from-scratch"
         },
         {
@@ -309,8 +309,8 @@ window.__DATA__ = {
             "name": "hacksider/Deep-Live-Cam",
             "description": "real time face swap and one-click video deepfake with only a single image",
             "language": "Python",
-            "stars": 100553,
-            "stars_today": 100553,
+            "stars": 100658,
+            "stars_today": 100658,
             "url": "https://github.com/hacksider/Deep-Live-Cam"
         },
         {
@@ -318,14 +318,14 @@ window.__DATA__ = {
             "name": "OpenHands/OpenHands",
             "description": "🙌 OpenHands: AI-Driven Development",
             "language": "TypeScript",
-            "stars": 96133,
-            "stars_today": 96133,
+            "stars": 96142,
+            "stars_today": 96142,
             "url": "https://github.com/OpenHands/OpenHands"
         }
     ]
 },
   "products": {
-    "updated": "2026-12-22T20:36:36Z",
+    "updated": "2026-12-23T00:50:41Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2026-12-22T20:36:36Z",
+    "updated": "2026-12-23T00:50:41Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2026-12-22T20:36:36Z",
+    "updated": "2026-12-23T00:50:41Z",
     "signals": [
         {
             "source": "HackerNews",
             "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-            "insight": "HN 热议：946 分 · 191 评论",
+            "insight": "HN 热议：1268 分 · 256 评论",
             "sentiment": "positive",
-            "comments": 191,
+            "comments": 256,
             "url": "https://mistral.ai/news/mistral-discovery/",
             "id": 1
         },
         {
             "source": "HackerNews",
-            "title": "Ask HN: Are you going to stop using Claude at work?",
-            "insight": "HN 热议：364 分 · 353 评论",
+            "title": "I do not consent to be governed by AI corporations",
+            "insight": "HN 热议：361 分 · 152 评论",
             "sentiment": "positive",
-            "comments": 353,
-            "url": "https://news.ycombinator.com/item?id=51010756",
+            "comments": 152,
+            "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
             "id": 2
         },
         {
             "source": "HackerNews",
-            "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-            "insight": "HN 热议：1608 分 · 483 评论",
-            "sentiment": "positive",
-            "comments": 483,
-            "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+            "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+            "insight": "HN 热议：118 分 · 30 评论",
+            "sentiment": "neutral",
+            "comments": 30,
+            "url": "https://mistral.ai/pricing/",
             "id": 3
         },
         {
             "source": "HackerNews",
-            "title": "Andrej Karpathy has deleted his post announcing he joined Anthropic",
-            "insight": "HN 热议：21 分 · 1 评论",
-            "sentiment": "neutral",
-            "comments": 1,
-            "url": "https://twitter.com/alexmichael/status/2135050860703129608",
+            "title": "Google got Gemini back to the frontier",
+            "insight": "HN 热议：218 分 · 83 评论",
+            "sentiment": "positive",
+            "comments": 83,
+            "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
             "id": 4
         },
         {
             "source": "HackerNews",
-            "title": "Ask HN: Where did you move to from Claude Code",
-            "insight": "HN 热议：1117 分 · 462 评论",
-            "sentiment": "positive",
-            "comments": 462,
-            "url": "https://news.ycombinator.com/item?id=51002896",
+            "title": "An update on OpenAI's approach to safety cases",
+            "insight": "HN 热议：39 分 · 4 评论",
+            "sentiment": "neutral",
+            "comments": 4,
+            "url": "https://openai.com/index/openai-safety-cases-update/",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2026-12-22T20:36:36Z",
+    "updated": "2026-12-23T00:50:41Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",
