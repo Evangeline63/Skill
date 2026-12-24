@@ -1,49 +1,49 @@
 {
-  "updated": "2026-12-24T09:34:24Z",
+  "updated": "2026-12-24T17:58:52Z",
   "signals": [
     {
       "source": "HackerNews",
-      "title": "I Won Fabraix's Playground Challenge. Then They Asked for My ID",
-      "insight": "HN 热议：18 分 · 0 评论",
-      "sentiment": "neutral",
-      "comments": 0,
-      "url": "https://www.lovethatforyou.blog/article/fabraix-playground-prize-not-paid",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "insight": "HN 热议：811 分 · 485 评论",
+      "sentiment": "positive",
+      "comments": 485,
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "id": 1
     },
     {
       "source": "HackerNews",
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "insight": "HN 热议：437 分 · 196 评论",
+      "title": "OpenAI has banned composing music in Codex",
+      "insight": "HN 热议：316 分 · 183 评论",
       "sentiment": "positive",
-      "comments": 196,
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "comments": 183,
+      "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
       "id": 2
     },
     {
       "source": "HackerNews",
-      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-      "insight": "HN 热议：170 分 · 78 评论",
+      "title": "White-tailed deer glow under UV light, generating photoluminescence",
+      "insight": "HN 热议：24 分 · 5 评论",
       "sentiment": "neutral",
-      "comments": 78,
-      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "comments": 5,
+      "url": "https://news.uga.edu/glowing-deer/",
       "id": 3
     },
     {
       "source": "HackerNews",
-      "title": "The Tragedy of WebRTC",
-      "insight": "HN 热议：127 分 · 47 评论",
+      "title": "Community Sans: an average of crowdsourced handwriting",
+      "insight": "HN 热议：72 分 · 11 评论",
       "sentiment": "neutral",
-      "comments": 47,
-      "url": "https://pion.ly/blog/the-tragedy-of-webrtc/",
+      "comments": 11,
+      "url": "https://communitysans.com/",
       "id": 4
     },
     {
       "source": "HackerNews",
-      "title": "Did OpenAI just ban Codex from composing music through code?",
-      "insight": "HN 热议：97 分 · 41 评论",
+      "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
+      "insight": "HN 热议：166 分 · 108 评论",
       "sentiment": "neutral",
-      "comments": 41,
-      "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+      "comments": 108,
+      "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
       "id": 5
     }
   ]
