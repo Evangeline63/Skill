@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2026-12-23T18:19:38Z",
+    "updated": "2026-12-24T00:58:25Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2026-12-23T18:19:38Z",
+    "updated": "2026-12-24T00:58:25Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -266,15 +266,15 @@ window.__DATA__ = {
     ]
 },
   "github_trending": {
-    "updated": "2026-12-23T18:19:38Z",
+    "updated": "2026-12-24T00:58:25Z",
     "repos": [
         {
             "rank": 1,
             "name": "Significant-Gravitas/AutoGPT",
             "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho",
             "language": "Python",
-            "stars": 188690,
-            "stars_today": 188690,
+            "stars": 188694,
+            "stars_today": 188694,
             "url": "https://github.com/Significant-Gravitas/AutoGPT"
         },
         {
@@ -282,8 +282,8 @@ window.__DATA__ = {
             "name": "f/prompts.chat",
             "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
             "language": "MDX",
-            "stars": 180693,
-            "stars_today": 180693,
+            "stars": 180708,
+            "stars_today": 180708,
             "url": "https://github.com/f/prompts.chat"
         },
         {
@@ -291,41 +291,41 @@ window.__DATA__ = {
             "name": "thedotmack/claude-mem",
             "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
             "language": "TypeScript",
-            "stars": 123947,
-            "stars_today": 123947,
+            "stars": 123972,
+            "stars_today": 123972,
             "url": "https://github.com/thedotmack/claude-mem"
         },
         {
             "rank": 4,
-            "name": "rasbt/LLMs-from-scratch",
-            "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
-            "language": "Jupyter Notebook",
-            "stars": 110428,
-            "stars_today": 110428,
-            "url": "https://github.com/rasbt/LLMs-from-scratch"
-        },
-        {
-            "rank": 5,
             "name": "hacksider/Deep-Live-Cam",
             "description": "real time face swap and one-click video deepfake with only a single image",
             "language": "Python",
-            "stars": 101369,
-            "stars_today": 101369,
+            "stars": 101495,
+            "stars_today": 101495,
             "url": "https://github.com/hacksider/Deep-Live-Cam"
         },
         {
-            "rank": 6,
+            "rank": 5,
             "name": "OpenHands/OpenHands",
             "description": "🙌 OpenHands: AI-Driven Development",
             "language": "TypeScript",
-            "stars": 96190,
-            "stars_today": 96190,
+            "stars": 96211,
+            "stars_today": 96211,
             "url": "https://github.com/OpenHands/OpenHands"
+        },
+        {
+            "rank": 6,
+            "name": "mvanhorn/last30days-skill",
+            "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Pol",
+            "language": "Python",
+            "stars": 87098,
+            "stars_today": 87098,
+            "url": "https://github.com/mvanhorn/last30days-skill"
         }
     ]
 },
   "products": {
-    "updated": "2026-12-23T18:19:38Z",
+    "updated": "2026-12-24T00:58:25Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2026-12-23T18:19:38Z",
+    "updated": "2026-12-24T00:58:25Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2026-12-23T18:19:38Z",
+    "updated": "2026-12-24T00:58:25Z",
     "signals": [
         {
             "source": "HackerNews",
-            "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-            "insight": "HN 热议：230 分 · 57 评论",
+            "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+            "insight": "HN 热议：334 分 · 162 评论",
             "sentiment": "positive",
-            "comments": 57,
-            "url": "https://github.com/erfanzar/inferrex",
+            "comments": 162,
+            "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
             "id": 1
         },
         {
             "source": "HackerNews",
-            "title": "Tell HN: Claude Is Stopping My Everything",
-            "insight": "HN 热议：1434 分 · 610 评论",
+            "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+            "insight": "HN 热议：386 分 · 167 评论",
             "sentiment": "positive",
-            "comments": 610,
-            "url": "https://news.ycombinator.com/item?id=51019938",
+            "comments": 167,
+            "url": "https://news.ycombinator.com/item?id=51027707",
             "id": 2
         },
         {
             "source": "HackerNews",
-            "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-            "insight": "HN 热议：468 分 · 134 评论",
-            "sentiment": "positive",
-            "comments": 134,
-            "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+            "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+            "insight": "HN 热议：107 分 · 58 评论",
+            "sentiment": "neutral",
+            "comments": 58,
+            "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
             "id": 3
         },
         {
             "source": "HackerNews",
-            "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-            "insight": "HN 热议：456 分 · 344 评论",
-            "sentiment": "positive",
-            "comments": 344,
-            "url": "https://news.ycombinator.com/item?id=51020354",
+            "title": "Ono-Sendai Model 7",
+            "insight": "HN 热议：22 分 · 10 评论",
+            "sentiment": "neutral",
+            "comments": 10,
+            "url": "https://runbeyondreality.com/",
             "id": 4
         },
         {
             "source": "HackerNews",
-            "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
-            "insight": "HN 热议：146 分 · 113 评论",
-            "sentiment": "neutral",
-            "comments": 113,
-            "url": "https://yle.fi/a/74-20263893",
+            "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+            "insight": "HN 热议：295 分 · 89 评论",
+            "sentiment": "positive",
+            "comments": 89,
+            "url": "https://github.com/erfanzar/inferrex",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2026-12-23T18:19:38Z",
+    "updated": "2026-12-24T00:58:25Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",

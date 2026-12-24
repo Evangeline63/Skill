@@ -1,49 +1,49 @@
 {
-  "updated": "2026-12-23T18:19:38Z",
+  "updated": "2026-12-24T00:58:25Z",
   "signals": [
     {
       "source": "HackerNews",
-      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "insight": "HN 热议：230 分 · 57 评论",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "insight": "HN 热议：334 分 · 162 评论",
       "sentiment": "positive",
-      "comments": 57,
-      "url": "https://github.com/erfanzar/inferrex",
+      "comments": 162,
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
       "id": 1
     },
     {
       "source": "HackerNews",
-      "title": "Tell HN: Claude Is Stopping My Everything",
-      "insight": "HN 热议：1434 分 · 610 评论",
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "insight": "HN 热议：386 分 · 167 评论",
       "sentiment": "positive",
-      "comments": 610,
-      "url": "https://news.ycombinator.com/item?id=51019938",
+      "comments": 167,
+      "url": "https://news.ycombinator.com/item?id=51027707",
       "id": 2
     },
     {
       "source": "HackerNews",
-      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-      "insight": "HN 热议：468 分 · 134 评论",
-      "sentiment": "positive",
-      "comments": 134,
-      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "insight": "HN 热议：107 分 · 58 评论",
+      "sentiment": "neutral",
+      "comments": 58,
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
       "id": 3
     },
     {
       "source": "HackerNews",
-      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "insight": "HN 热议：456 分 · 344 评论",
-      "sentiment": "positive",
-      "comments": 344,
-      "url": "https://news.ycombinator.com/item?id=51020354",
+      "title": "Ono-Sendai Model 7",
+      "insight": "HN 热议：22 分 · 10 评论",
+      "sentiment": "neutral",
+      "comments": 10,
+      "url": "https://runbeyondreality.com/",
       "id": 4
     },
     {
       "source": "HackerNews",
-      "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
-      "insight": "HN 热议：146 分 · 113 评论",
-      "sentiment": "neutral",
-      "comments": 113,
-      "url": "https://yle.fi/a/74-20263893",
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "insight": "HN 热议：295 分 · 89 评论",
+      "sentiment": "positive",
+      "comments": 89,
+      "url": "https://github.com/erfanzar/inferrex",
       "id": 5
     }
   ]
