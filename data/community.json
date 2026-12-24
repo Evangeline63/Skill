@@ -1,49 +1,49 @@
 {
-  "updated": "2026-12-24T00:58:25Z",
+  "updated": "2026-12-24T09:34:24Z",
   "signals": [
     {
       "source": "HackerNews",
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "insight": "HN 热议：334 分 · 162 评论",
-      "sentiment": "positive",
-      "comments": 162,
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "title": "I Won Fabraix's Playground Challenge. Then They Asked for My ID",
+      "insight": "HN 热议：18 分 · 0 评论",
+      "sentiment": "neutral",
+      "comments": 0,
+      "url": "https://www.lovethatforyou.blog/article/fabraix-playground-prize-not-paid",
       "id": 1
     },
     {
       "source": "HackerNews",
-      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-      "insight": "HN 热议：386 分 · 167 评论",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "insight": "HN 热议：437 分 · 196 评论",
       "sentiment": "positive",
-      "comments": 167,
-      "url": "https://news.ycombinator.com/item?id=51027707",
+      "comments": 196,
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
       "id": 2
     },
     {
       "source": "HackerNews",
       "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-      "insight": "HN 热议：107 分 · 58 评论",
+      "insight": "HN 热议：170 分 · 78 评论",
       "sentiment": "neutral",
-      "comments": 58,
+      "comments": 78,
       "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
       "id": 3
     },
     {
       "source": "HackerNews",
-      "title": "Ono-Sendai Model 7",
-      "insight": "HN 热议：22 分 · 10 评论",
+      "title": "The Tragedy of WebRTC",
+      "insight": "HN 热议：127 分 · 47 评论",
       "sentiment": "neutral",
-      "comments": 10,
-      "url": "https://runbeyondreality.com/",
+      "comments": 47,
+      "url": "https://pion.ly/blog/the-tragedy-of-webrtc/",
       "id": 4
     },
     {
       "source": "HackerNews",
-      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "insight": "HN 热议：295 分 · 89 评论",
-      "sentiment": "positive",
-      "comments": 89,
-      "url": "https://github.com/erfanzar/inferrex",
+      "title": "Did OpenAI just ban Codex from composing music through code?",
+      "insight": "HN 热议：97 分 · 41 评论",
+      "sentiment": "neutral",
+      "comments": 41,
+      "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
       "id": 5
     }
   ]

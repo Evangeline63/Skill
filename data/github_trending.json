@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-24T00:58:25Z",
+  "updated": "2026-12-24T09:34:24Z",
   "repos": [
     {
       "rank": 1,
       "name": "Significant-Gravitas/AutoGPT",
       "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho",
       "language": "Python",
-      "stars": 188694,
-      "stars_today": 188694,
+      "stars": 188703,
+      "stars_today": 188703,
       "url": "https://github.com/Significant-Gravitas/AutoGPT"
     },
     {
@@ -15,8 +15,8 @@
       "name": "f/prompts.chat",
       "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
       "language": "MDX",
-      "stars": 180708,
-      "stars_today": 180708,
+      "stars": 180743,
+      "stars_today": 180743,
       "url": "https://github.com/f/prompts.chat"
     },
     {
@@ -24,8 +24,8 @@
       "name": "thedotmack/claude-mem",
       "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
       "language": "TypeScript",
-      "stars": 123972,
-      "stars_today": 123972,
+      "stars": 124000,
+      "stars_today": 124000,
       "url": "https://github.com/thedotmack/claude-mem"
     },
     {
@@ -33,8 +33,8 @@
       "name": "hacksider/Deep-Live-Cam",
       "description": "real time face swap and one-click video deepfake with only a single image",
       "language": "Python",
-      "stars": 101495,
-      "stars_today": 101495,
+      "stars": 101558,
+      "stars_today": 101558,
       "url": "https://github.com/hacksider/Deep-Live-Cam"
     },
     {
@@ -42,8 +42,8 @@
       "name": "OpenHands/OpenHands",
       "description": "🙌 OpenHands: AI-Driven Development",
       "language": "TypeScript",
-      "stars": 96211,
-      "stars_today": 96211,
+      "stars": 96249,
+      "stars_today": 96249,
       "url": "https://github.com/OpenHands/OpenHands"
     },
     {
@@ -51,8 +51,8 @@
       "name": "mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Pol",
       "language": "Python",
-      "stars": 87098,
-      "stars_today": 87098,
+      "stars": 87210,
+      "stars_today": 87210,
       "url": "https://github.com/mvanhorn/last30days-skill"
     }
   ]

@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2026-12-24T00:58:25Z",
+    "updated": "2026-12-24T09:34:24Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2026-12-24T00:58:25Z",
+    "updated": "2026-12-24T09:34:24Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -266,15 +266,15 @@ window.__DATA__ = {
     ]
 },
   "github_trending": {
-    "updated": "2026-12-24T00:58:25Z",
+    "updated": "2026-12-24T09:34:24Z",
     "repos": [
         {
             "rank": 1,
             "name": "Significant-Gravitas/AutoGPT",
             "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho",
             "language": "Python",
-            "stars": 188694,
-            "stars_today": 188694,
+            "stars": 188703,
+            "stars_today": 188703,
             "url": "https://github.com/Significant-Gravitas/AutoGPT"
         },
         {
@@ -282,8 +282,8 @@ window.__DATA__ = {
             "name": "f/prompts.chat",
             "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
             "language": "MDX",
-            "stars": 180708,
-            "stars_today": 180708,
+            "stars": 180743,
+            "stars_today": 180743,
             "url": "https://github.com/f/prompts.chat"
         },
         {
@@ -291,8 +291,8 @@ window.__DATA__ = {
             "name": "thedotmack/claude-mem",
             "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
             "language": "TypeScript",
-            "stars": 123972,
-            "stars_today": 123972,
+            "stars": 124000,
+            "stars_today": 124000,
             "url": "https://github.com/thedotmack/claude-mem"
         },
         {
@@ -300,8 +300,8 @@ window.__DATA__ = {
             "name": "hacksider/Deep-Live-Cam",
             "description": "real time face swap and one-click video deepfake with only a single image",
             "language": "Python",
-            "stars": 101495,
-            "stars_today": 101495,
+            "stars": 101558,
+            "stars_today": 101558,
             "url": "https://github.com/hacksider/Deep-Live-Cam"
         },
         {
@@ -309,8 +309,8 @@ window.__DATA__ = {
             "name": "OpenHands/OpenHands",
             "description": "🙌 OpenHands: AI-Driven Development",
             "language": "TypeScript",
-            "stars": 96211,
-            "stars_today": 96211,
+            "stars": 96249,
+            "stars_today": 96249,
             "url": "https://github.com/OpenHands/OpenHands"
         },
         {
@@ -318,14 +318,14 @@ window.__DATA__ = {
             "name": "mvanhorn/last30days-skill",
             "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Pol",
             "language": "Python",
-            "stars": 87098,
-            "stars_today": 87098,
+            "stars": 87210,
+            "stars_today": 87210,
             "url": "https://github.com/mvanhorn/last30days-skill"
         }
     ]
 },
   "products": {
-    "updated": "2026-12-24T00:58:25Z",
+    "updated": "2026-12-24T09:34:24Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2026-12-24T00:58:25Z",
+    "updated": "2026-12-24T09:34:24Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2026-12-24T00:58:25Z",
+    "updated": "2026-12-24T09:34:24Z",
     "signals": [
         {
             "source": "HackerNews",
-            "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-            "insight": "HN 热议：334 分 · 162 评论",
-            "sentiment": "positive",
-            "comments": 162,
-            "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+            "title": "I Won Fabraix's Playground Challenge. Then They Asked for My ID",
+            "insight": "HN 热议：18 分 · 0 评论",
+            "sentiment": "neutral",
+            "comments": 0,
+            "url": "https://www.lovethatforyou.blog/article/fabraix-playground-prize-not-paid",
             "id": 1
         },
         {
             "source": "HackerNews",
-            "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-            "insight": "HN 热议：386 分 · 167 评论",
+            "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+            "insight": "HN 热议：437 分 · 196 评论",
             "sentiment": "positive",
-            "comments": 167,
-            "url": "https://news.ycombinator.com/item?id=51027707",
+            "comments": 196,
+            "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
             "id": 2
         },
         {
             "source": "HackerNews",
             "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-            "insight": "HN 热议：107 分 · 58 评论",
+            "insight": "HN 热议：170 分 · 78 评论",
             "sentiment": "neutral",
-            "comments": 58,
+            "comments": 78,
             "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
             "id": 3
         },
         {
             "source": "HackerNews",
-            "title": "Ono-Sendai Model 7",
-            "insight": "HN 热议：22 分 · 10 评论",
+            "title": "The Tragedy of WebRTC",
+            "insight": "HN 热议：127 分 · 47 评论",
             "sentiment": "neutral",
-            "comments": 10,
-            "url": "https://runbeyondreality.com/",
+            "comments": 47,
+            "url": "https://pion.ly/blog/the-tragedy-of-webrtc/",
             "id": 4
         },
         {
             "source": "HackerNews",
-            "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-            "insight": "HN 热议：295 分 · 89 评论",
-            "sentiment": "positive",
-            "comments": 89,
-            "url": "https://github.com/erfanzar/inferrex",
+            "title": "Did OpenAI just ban Codex from composing music through code?",
+            "insight": "HN 热议：97 分 · 41 评论",
+            "sentiment": "neutral",
+            "comments": 41,
+            "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2026-12-24T00:58:25Z",
+    "updated": "2026-12-24T09:34:24Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",
