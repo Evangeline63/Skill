@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2026-12-24T17:58:52Z",
+    "updated": "2026-12-24T22:28:32Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2026-12-24T17:58:52Z",
+    "updated": "2026-12-24T22:28:32Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -266,15 +266,15 @@ window.__DATA__ = {
     ]
 },
   "github_trending": {
-    "updated": "2026-12-24T17:58:52Z",
+    "updated": "2026-12-24T22:28:32Z",
     "repos": [
         {
             "rank": 1,
             "name": "Significant-Gravitas/AutoGPT",
             "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho",
             "language": "Python",
-            "stars": 188713,
-            "stars_today": 188713,
+            "stars": 188714,
+            "stars_today": 188714,
             "url": "https://github.com/Significant-Gravitas/AutoGPT"
         },
         {
@@ -282,8 +282,8 @@ window.__DATA__ = {
             "name": "f/prompts.chat",
             "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
             "language": "MDX",
-            "stars": 180939,
-            "stars_today": 180939,
+            "stars": 181064,
+            "stars_today": 181064,
             "url": "https://github.com/f/prompts.chat"
         },
         {
@@ -291,8 +291,8 @@ window.__DATA__ = {
             "name": "thedotmack/claude-mem",
             "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
             "language": "TypeScript",
-            "stars": 124027,
-            "stars_today": 124027,
+            "stars": 124043,
+            "stars_today": 124043,
             "url": "https://github.com/thedotmack/claude-mem"
         },
         {
@@ -300,8 +300,8 @@ window.__DATA__ = {
             "name": "hacksider/Deep-Live-Cam",
             "description": "real time face swap and one-click video deepfake with only a single image",
             "language": "Python",
-            "stars": 101757,
-            "stars_today": 101757,
+            "stars": 101859,
+            "stars_today": 101859,
             "url": "https://github.com/hacksider/Deep-Live-Cam"
         },
         {
@@ -309,8 +309,8 @@ window.__DATA__ = {
             "name": "OpenHands/OpenHands",
             "description": "🙌 OpenHands: AI-Driven Development",
             "language": "TypeScript",
-            "stars": 96277,
-            "stars_today": 96277,
+            "stars": 96290,
+            "stars_today": 96290,
             "url": "https://github.com/OpenHands/OpenHands"
         },
         {
@@ -318,14 +318,14 @@ window.__DATA__ = {
             "name": "mvanhorn/last30days-skill",
             "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Pol",
             "language": "Python",
-            "stars": 87315,
-            "stars_today": 87315,
+            "stars": 87345,
+            "stars_today": 87345,
             "url": "https://github.com/mvanhorn/last30days-skill"
         }
     ]
 },
   "products": {
-    "updated": "2026-12-24T17:58:52Z",
+    "updated": "2026-12-24T22:28:32Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2026-12-24T17:58:52Z",
+    "updated": "2026-12-24T22:28:32Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2026-12-24T17:58:52Z",
+    "updated": "2026-12-24T22:28:32Z",
     "signals": [
         {
             "source": "HackerNews",
-            "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-            "insight": "HN 热议：811 分 · 485 评论",
+            "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+            "insight": "HN 热议：330 分 · 121 评论",
             "sentiment": "positive",
-            "comments": 485,
-            "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+            "comments": 121,
+            "url": "https://github.com/openai/codex/issues/70477",
             "id": 1
         },
         {
             "source": "HackerNews",
-            "title": "OpenAI has banned composing music in Codex",
-            "insight": "HN 热议：316 分 · 183 评论",
+            "title": "Open-source AI backers are organizing for a Washington fight",
+            "insight": "HN 热议：692 分 · 268 评论",
             "sentiment": "positive",
-            "comments": 183,
-            "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+            "comments": 268,
+            "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
             "id": 2
         },
         {
             "source": "HackerNews",
-            "title": "White-tailed deer glow under UV light, generating photoluminescence",
-            "insight": "HN 热议：24 分 · 5 评论",
+            "title": "The IBM mainframe: How it runs and why it survives (2023)",
+            "insight": "HN 热议：83 分 · 25 评论",
             "sentiment": "neutral",
-            "comments": 5,
-            "url": "https://news.uga.edu/glowing-deer/",
+            "comments": 25,
+            "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
             "id": 3
         },
         {
             "source": "HackerNews",
-            "title": "Community Sans: an average of crowdsourced handwriting",
-            "insight": "HN 热议：72 分 · 11 评论",
-            "sentiment": "neutral",
-            "comments": 11,
-            "url": "https://communitysans.com/",
+            "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+            "insight": "HN 热议：1015 分 · 622 评论",
+            "sentiment": "positive",
+            "comments": 622,
+            "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
             "id": 4
         },
         {
             "source": "HackerNews",
-            "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
-            "insight": "HN 热议：166 分 · 108 评论",
+            "title": "White-tailed deer glow under UV light, generating photoluminescence",
+            "insight": "HN 热议：50 分 · 14 评论",
             "sentiment": "neutral",
-            "comments": 108,
-            "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+            "comments": 14,
+            "url": "https://news.uga.edu/glowing-deer/",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2026-12-24T17:58:52Z",
+    "updated": "2026-12-24T22:28:32Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",

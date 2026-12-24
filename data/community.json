@@ -1,49 +1,49 @@
 {
-  "updated": "2026-12-24T17:58:52Z",
+  "updated": "2026-12-24T22:28:32Z",
   "signals": [
     {
       "source": "HackerNews",
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "insight": "HN 热议：811 分 · 485 评论",
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "insight": "HN 热议：330 分 · 121 评论",
       "sentiment": "positive",
-      "comments": 485,
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "comments": 121,
+      "url": "https://github.com/openai/codex/issues/70477",
       "id": 1
     },
     {
       "source": "HackerNews",
-      "title": "OpenAI has banned composing music in Codex",
-      "insight": "HN 热议：316 分 · 183 评论",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "insight": "HN 热议：692 分 · 268 评论",
       "sentiment": "positive",
-      "comments": 183,
-      "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+      "comments": 268,
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
       "id": 2
     },
     {
       "source": "HackerNews",
-      "title": "White-tailed deer glow under UV light, generating photoluminescence",
-      "insight": "HN 热议：24 分 · 5 评论",
+      "title": "The IBM mainframe: How it runs and why it survives (2023)",
+      "insight": "HN 热议：83 分 · 25 评论",
       "sentiment": "neutral",
-      "comments": 5,
-      "url": "https://news.uga.edu/glowing-deer/",
+      "comments": 25,
+      "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
       "id": 3
     },
     {
       "source": "HackerNews",
-      "title": "Community Sans: an average of crowdsourced handwriting",
-      "insight": "HN 热议：72 分 · 11 评论",
-      "sentiment": "neutral",
-      "comments": 11,
-      "url": "https://communitysans.com/",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "insight": "HN 热议：1015 分 · 622 评论",
+      "sentiment": "positive",
+      "comments": 622,
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "id": 4
     },
     {
       "source": "HackerNews",
-      "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
-      "insight": "HN 热议：166 分 · 108 评论",
+      "title": "White-tailed deer glow under UV light, generating photoluminescence",
+      "insight": "HN 热议：50 分 · 14 评论",
       "sentiment": "neutral",
-      "comments": 108,
-      "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+      "comments": 14,
+      "url": "https://news.uga.edu/glowing-deer/",
       "id": 5
     }
   ]
