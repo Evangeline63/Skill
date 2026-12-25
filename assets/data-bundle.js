@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2026-12-24T22:28:32Z",
+    "updated": "2026-12-25T03:39:01Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2026-12-24T22:28:32Z",
+    "updated": "2026-12-25T03:39:01Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -266,15 +266,15 @@ window.__DATA__ = {
     ]
 },
   "github_trending": {
-    "updated": "2026-12-24T22:28:32Z",
+    "updated": "2026-12-25T03:39:01Z",
     "repos": [
         {
             "rank": 1,
             "name": "Significant-Gravitas/AutoGPT",
             "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho",
             "language": "Python",
-            "stars": 188714,
-            "stars_today": 188714,
+            "stars": 188715,
+            "stars_today": 188715,
             "url": "https://github.com/Significant-Gravitas/AutoGPT"
         },
         {
@@ -282,8 +282,8 @@ window.__DATA__ = {
             "name": "f/prompts.chat",
             "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
             "language": "MDX",
-            "stars": 181064,
-            "stars_today": 181064,
+            "stars": 181228,
+            "stars_today": 181228,
             "url": "https://github.com/f/prompts.chat"
         },
         {
@@ -291,8 +291,8 @@ window.__DATA__ = {
             "name": "thedotmack/claude-mem",
             "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
             "language": "TypeScript",
-            "stars": 124043,
-            "stars_today": 124043,
+            "stars": 124060,
+            "stars_today": 124060,
             "url": "https://github.com/thedotmack/claude-mem"
         },
         {
@@ -300,8 +300,8 @@ window.__DATA__ = {
             "name": "hacksider/Deep-Live-Cam",
             "description": "real time face swap and one-click video deepfake with only a single image",
             "language": "Python",
-            "stars": 101859,
-            "stars_today": 101859,
+            "stars": 102028,
+            "stars_today": 102028,
             "url": "https://github.com/hacksider/Deep-Live-Cam"
         },
         {
@@ -309,8 +309,8 @@ window.__DATA__ = {
             "name": "OpenHands/OpenHands",
             "description": "🙌 OpenHands: AI-Driven Development",
             "language": "TypeScript",
-            "stars": 96290,
-            "stars_today": 96290,
+            "stars": 96304,
+            "stars_today": 96304,
             "url": "https://github.com/OpenHands/OpenHands"
         },
         {
@@ -318,14 +318,14 @@ window.__DATA__ = {
             "name": "mvanhorn/last30days-skill",
             "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Pol",
             "language": "Python",
-            "stars": 87345,
-            "stars_today": 87345,
+            "stars": 87400,
+            "stars_today": 87400,
             "url": "https://github.com/mvanhorn/last30days-skill"
         }
     ]
 },
   "products": {
-    "updated": "2026-12-24T22:28:32Z",
+    "updated": "2026-12-25T03:39:01Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2026-12-24T22:28:32Z",
+    "updated": "2026-12-25T03:39:01Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2026-12-24T22:28:32Z",
+    "updated": "2026-12-25T03:39:01Z",
     "signals": [
         {
             "source": "HackerNews",
-            "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-            "insight": "HN 热议：330 分 · 121 评论",
+            "title": "Open-source AI backers are organizing for a Washington fight",
+            "insight": "HN 热议：1166 分 · 404 评论",
             "sentiment": "positive",
-            "comments": 121,
-            "url": "https://github.com/openai/codex/issues/70477",
+            "comments": 404,
+            "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
             "id": 1
         },
         {
             "source": "HackerNews",
-            "title": "Open-source AI backers are organizing for a Washington fight",
-            "insight": "HN 热议：692 分 · 268 评论",
-            "sentiment": "positive",
-            "comments": 268,
-            "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+            "title": "A full 0-click AirDrop chain from a TLS bug",
+            "insight": "HN 热议：179 分 · 56 评论",
+            "sentiment": "neutral",
+            "comments": 56,
+            "url": "https://calif.io/research/airdrop",
             "id": 2
         },
         {
             "source": "HackerNews",
             "title": "The IBM mainframe: How it runs and why it survives (2023)",
-            "insight": "HN 热议：83 分 · 25 评论",
+            "insight": "HN 热议：131 分 · 56 评论",
             "sentiment": "neutral",
-            "comments": 25,
+            "comments": 56,
             "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
             "id": 3
         },
         {
             "source": "HackerNews",
             "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-            "insight": "HN 热议：1015 分 · 622 评论",
+            "insight": "HN 热议：1115 分 · 681 评论",
             "sentiment": "positive",
-            "comments": 622,
+            "comments": 681,
             "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
             "id": 4
         },
         {
             "source": "HackerNews",
-            "title": "White-tailed deer glow under UV light, generating photoluminescence",
-            "insight": "HN 热议：50 分 · 14 评论",
+            "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+            "insight": "HN 热议：197 分 · 60 评论",
             "sentiment": "neutral",
-            "comments": 14,
-            "url": "https://news.uga.edu/glowing-deer/",
+            "comments": 60,
+            "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2026-12-24T22:28:32Z",
+    "updated": "2026-12-25T03:39:01Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",
