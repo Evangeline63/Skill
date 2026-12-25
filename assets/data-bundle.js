@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2026-12-25T03:39:01Z",
+    "updated": "2026-12-25T12:44:26Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2026-12-25T03:39:01Z",
+    "updated": "2026-12-25T12:44:26Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -325,7 +325,7 @@ window.__DATA__ = {
     ]
 },
   "products": {
-    "updated": "2026-12-25T03:39:01Z",
+    "updated": "2026-12-25T12:44:26Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2026-12-25T03:39:01Z",
+    "updated": "2026-12-25T12:44:26Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2026-12-25T03:39:01Z",
+    "updated": "2026-12-25T12:44:26Z",
     "signals": [
         {
             "source": "HackerNews",
             "title": "Open-source AI backers are organizing for a Washington fight",
-            "insight": "HN 热议：1166 分 · 404 评论",
+            "insight": "HN 热议：1672 分 · 598 评论",
             "sentiment": "positive",
-            "comments": 404,
+            "comments": 598,
             "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
             "id": 1
         },
         {
             "source": "HackerNews",
             "title": "A full 0-click AirDrop chain from a TLS bug",
-            "insight": "HN 热议：179 分 · 56 评论",
-            "sentiment": "neutral",
-            "comments": 56,
+            "insight": "HN 热议：357 分 · 106 评论",
+            "sentiment": "positive",
+            "comments": 106,
             "url": "https://calif.io/research/airdrop",
             "id": 2
         },
         {
             "source": "HackerNews",
             "title": "The IBM mainframe: How it runs and why it survives (2023)",
-            "insight": "HN 热议：131 分 · 56 评论",
+            "insight": "HN 热议：198 分 · 91 评论",
             "sentiment": "neutral",
-            "comments": 56,
+            "comments": 91,
             "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
             "id": 3
         },
         {
             "source": "HackerNews",
             "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-            "insight": "HN 热议：1115 分 · 681 评论",
+            "insight": "HN 热议：1230 分 · 735 评论",
             "sentiment": "positive",
-            "comments": 681,
+            "comments": 735,
             "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
             "id": 4
         },
         {
             "source": "HackerNews",
-            "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
-            "insight": "HN 热议：197 分 · 60 评论",
+            "title": "Local daily drivers – Qwen 4 35B-A3B and Muse Glimmer 1.5",
+            "insight": "HN 热议：44 分 · 12 评论",
             "sentiment": "neutral",
-            "comments": 60,
-            "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+            "comments": 12,
+            "url": "https://devnull.land/qwen4-glimmer-dec",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2026-12-25T03:39:01Z",
+    "updated": "2026-12-25T12:44:26Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",
