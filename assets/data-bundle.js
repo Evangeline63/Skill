@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2026-12-25T12:44:26Z",
+    "updated": "2026-12-25T20:17:38Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2026-12-25T12:44:26Z",
+    "updated": "2026-12-25T20:17:38Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -266,15 +266,15 @@ window.__DATA__ = {
     ]
 },
   "github_trending": {
-    "updated": "2026-12-25T03:39:01Z",
+    "updated": "2026-12-25T20:17:38Z",
     "repos": [
         {
             "rank": 1,
             "name": "Significant-Gravitas/AutoGPT",
             "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho",
             "language": "Python",
-            "stars": 188715,
-            "stars_today": 188715,
+            "stars": 188724,
+            "stars_today": 188724,
             "url": "https://github.com/Significant-Gravitas/AutoGPT"
         },
         {
@@ -282,8 +282,8 @@ window.__DATA__ = {
             "name": "f/prompts.chat",
             "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
             "language": "MDX",
-            "stars": 181228,
-            "stars_today": 181228,
+            "stars": 181508,
+            "stars_today": 181508,
             "url": "https://github.com/f/prompts.chat"
         },
         {
@@ -291,8 +291,8 @@ window.__DATA__ = {
             "name": "thedotmack/claude-mem",
             "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
             "language": "TypeScript",
-            "stars": 124060,
-            "stars_today": 124060,
+            "stars": 124131,
+            "stars_today": 124131,
             "url": "https://github.com/thedotmack/claude-mem"
         },
         {
@@ -300,8 +300,8 @@ window.__DATA__ = {
             "name": "hacksider/Deep-Live-Cam",
             "description": "real time face swap and one-click video deepfake with only a single image",
             "language": "Python",
-            "stars": 102028,
-            "stars_today": 102028,
+            "stars": 102302,
+            "stars_today": 102302,
             "url": "https://github.com/hacksider/Deep-Live-Cam"
         },
         {
@@ -309,8 +309,8 @@ window.__DATA__ = {
             "name": "OpenHands/OpenHands",
             "description": "🙌 OpenHands: AI-Driven Development",
             "language": "TypeScript",
-            "stars": 96304,
-            "stars_today": 96304,
+            "stars": 96371,
+            "stars_today": 96371,
             "url": "https://github.com/OpenHands/OpenHands"
         },
         {
@@ -318,14 +318,14 @@ window.__DATA__ = {
             "name": "mvanhorn/last30days-skill",
             "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Pol",
             "language": "Python",
-            "stars": 87400,
-            "stars_today": 87400,
+            "stars": 87571,
+            "stars_today": 87571,
             "url": "https://github.com/mvanhorn/last30days-skill"
         }
     ]
 },
   "products": {
-    "updated": "2026-12-25T12:44:26Z",
+    "updated": "2026-12-25T20:17:38Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2026-12-25T12:44:26Z",
+    "updated": "2026-12-25T20:17:38Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2026-12-25T12:44:26Z",
+    "updated": "2026-12-25T20:17:38Z",
     "signals": [
         {
             "source": "HackerNews",
-            "title": "Open-source AI backers are organizing for a Washington fight",
-            "insight": "HN 热议：1672 分 · 598 评论",
-            "sentiment": "positive",
-            "comments": 598,
-            "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+            "title": "Inference Cooperative is AI under users' control",
+            "insight": "HN 热议：190 分 · 72 评论",
+            "sentiment": "neutral",
+            "comments": 72,
+            "url": "https://docs.inference.coop/",
             "id": 1
         },
         {
             "source": "HackerNews",
-            "title": "A full 0-click AirDrop chain from a TLS bug",
-            "insight": "HN 热议：357 分 · 106 评论",
+            "title": "The Grug Brained Developer (2022)",
+            "insight": "HN 热议：485 分 · 169 评论",
             "sentiment": "positive",
-            "comments": 106,
-            "url": "https://calif.io/research/airdrop",
+            "comments": 169,
+            "url": "https://grugbrain.dev/",
             "id": 2
         },
         {
             "source": "HackerNews",
-            "title": "The IBM mainframe: How it runs and why it survives (2023)",
-            "insight": "HN 热议：198 分 · 91 评论",
+            "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+            "insight": "HN 热议：183 分 · 132 评论",
             "sentiment": "neutral",
-            "comments": 91,
-            "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
+            "comments": 132,
+            "url": "https://news.ycombinator.com/item?id=51050528",
             "id": 3
         },
         {
             "source": "HackerNews",
-            "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-            "insight": "HN 热议：1230 分 · 735 评论",
-            "sentiment": "positive",
-            "comments": 735,
-            "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+            "title": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
+            "insight": "HN 热议：13 分 · 1 评论",
+            "sentiment": "neutral",
+            "comments": 1,
+            "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
             "id": 4
         },
         {
             "source": "HackerNews",
-            "title": "Local daily drivers – Qwen 4 35B-A3B and Muse Glimmer 1.5",
-            "insight": "HN 热议：44 分 · 12 评论",
+            "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+            "insight": "HN 热议：20 分 · 2 评论",
             "sentiment": "neutral",
-            "comments": 12,
-            "url": "https://devnull.land/qwen4-glimmer-dec",
+            "comments": 2,
+            "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2026-12-25T12:44:26Z",
+    "updated": "2026-12-25T20:17:38Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",
