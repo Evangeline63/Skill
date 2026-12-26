@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2026-12-26T17:01:26Z",
+    "updated": "2026-12-26T21:08:52Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2026-12-26T17:01:26Z",
+    "updated": "2026-12-26T21:08:52Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -266,15 +266,15 @@ window.__DATA__ = {
     ]
 },
   "github_trending": {
-    "updated": "2026-12-26T17:01:26Z",
+    "updated": "2026-12-26T21:08:52Z",
     "repos": [
         {
             "rank": 1,
             "name": "Significant-Gravitas/AutoGPT",
             "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho",
             "language": "Python",
-            "stars": 188740,
-            "stars_today": 188740,
+            "stars": 188745,
+            "stars_today": 188745,
             "url": "https://github.com/Significant-Gravitas/AutoGPT"
         },
         {
@@ -282,8 +282,8 @@ window.__DATA__ = {
             "name": "f/prompts.chat",
             "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
             "language": "MDX",
-            "stars": 181595,
-            "stars_today": 181595,
+            "stars": 181608,
+            "stars_today": 181608,
             "url": "https://github.com/f/prompts.chat"
         },
         {
@@ -291,8 +291,8 @@ window.__DATA__ = {
             "name": "thedotmack/claude-mem",
             "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
             "language": "TypeScript",
-            "stars": 124216,
-            "stars_today": 124216,
+            "stars": 124234,
+            "stars_today": 124234,
             "url": "https://github.com/thedotmack/claude-mem"
         },
         {
@@ -300,8 +300,8 @@ window.__DATA__ = {
             "name": "hacksider/Deep-Live-Cam",
             "description": "real time face swap and one-click video deepfake with only a single image",
             "language": "Python",
-            "stars": 102404,
-            "stars_today": 102404,
+            "stars": 102428,
+            "stars_today": 102428,
             "url": "https://github.com/hacksider/Deep-Live-Cam"
         },
         {
@@ -309,8 +309,8 @@ window.__DATA__ = {
             "name": "OpenHands/OpenHands",
             "description": "🙌 OpenHands: AI-Driven Development",
             "language": "TypeScript",
-            "stars": 96421,
-            "stars_today": 96421,
+            "stars": 96426,
+            "stars_today": 96426,
             "url": "https://github.com/OpenHands/OpenHands"
         },
         {
@@ -318,14 +318,14 @@ window.__DATA__ = {
             "name": "mvanhorn/last30days-skill",
             "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Pol",
             "language": "Python",
-            "stars": 87787,
-            "stars_today": 87787,
+            "stars": 87824,
+            "stars_today": 87824,
             "url": "https://github.com/mvanhorn/last30days-skill"
         }
     ]
 },
   "products": {
-    "updated": "2026-12-26T17:01:26Z",
+    "updated": "2026-12-26T21:08:52Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2026-12-26T17:01:26Z",
+    "updated": "2026-12-26T21:08:52Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2026-12-26T17:01:26Z",
+    "updated": "2026-12-26T21:08:52Z",
     "signals": [
         {
             "source": "HackerNews",
             "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-            "insight": "HN 热议：85 分 · 25 评论",
-            "sentiment": "neutral",
-            "comments": 25,
+            "insight": "HN 热议：537 分 · 215 评论",
+            "sentiment": "positive",
+            "comments": 215,
             "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
             "id": 1
         },
         {
             "source": "HackerNews",
-            "title": "Lost our home in Georgia to eminent domain for a data center",
-            "insight": "HN 热议：247 分 · 226 评论",
-            "sentiment": "positive",
-            "comments": 226,
-            "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+            "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+            "insight": "HN 热议：94 分 · 25 评论",
+            "sentiment": "neutral",
+            "comments": 25,
+            "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
             "id": 2
         },
         {
             "source": "HackerNews",
-            "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
-            "insight": "HN 热议：149 分 · 70 评论",
+            "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+            "insight": "HN 热议：105 分 · 16 评论",
             "sentiment": "neutral",
-            "comments": 70,
-            "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+            "comments": 16,
+            "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
             "id": 3
         },
         {
             "source": "HackerNews",
-            "title": "The Grug Brained Developer (2022)",
-            "insight": "HN 热议：720 分 · 222 评论",
-            "sentiment": "positive",
-            "comments": 222,
-            "url": "https://grugbrain.dev/",
+            "title": "CosyAI: Cooperative Self-Hosting",
+            "insight": "HN 热议：61 分 · 18 评论",
+            "sentiment": "neutral",
+            "comments": 18,
+            "url": "https://cosyai.org/cooperative-self-hosting/",
             "id": 4
         },
         {
             "source": "HackerNews",
-            "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-            "insight": "HN 热议：203 分 · 31 评论",
-            "sentiment": "positive",
-            "comments": 31,
-            "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+            "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+            "insight": "HN 热议：149 分 · 170 评论",
+            "sentiment": "neutral",
+            "comments": 170,
+            "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2026-12-26T17:01:26Z",
+    "updated": "2026-12-26T21:08:52Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",
