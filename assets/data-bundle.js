@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2026-12-26T00:42:31Z",
+    "updated": "2026-12-26T09:11:04Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2026-12-26T00:42:31Z",
+    "updated": "2026-12-26T09:11:04Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -266,15 +266,15 @@ window.__DATA__ = {
     ]
 },
   "github_trending": {
-    "updated": "2026-12-26T00:42:31Z",
+    "updated": "2026-12-26T09:11:04Z",
     "repos": [
         {
             "rank": 1,
             "name": "Significant-Gravitas/AutoGPT",
             "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho",
             "language": "Python",
-            "stars": 188727,
-            "stars_today": 188727,
+            "stars": 188731,
+            "stars_today": 188731,
             "url": "https://github.com/Significant-Gravitas/AutoGPT"
         },
         {
@@ -282,8 +282,8 @@ window.__DATA__ = {
             "name": "f/prompts.chat",
             "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
             "language": "MDX",
-            "stars": 181525,
-            "stars_today": 181525,
+            "stars": 181555,
+            "stars_today": 181555,
             "url": "https://github.com/f/prompts.chat"
         },
         {
@@ -291,8 +291,8 @@ window.__DATA__ = {
             "name": "thedotmack/claude-mem",
             "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
             "language": "TypeScript",
-            "stars": 124151,
-            "stars_today": 124151,
+            "stars": 124179,
+            "stars_today": 124179,
             "url": "https://github.com/thedotmack/claude-mem"
         },
         {
@@ -300,8 +300,8 @@ window.__DATA__ = {
             "name": "hacksider/Deep-Live-Cam",
             "description": "real time face swap and one-click video deepfake with only a single image",
             "language": "Python",
-            "stars": 102308,
-            "stars_today": 102308,
+            "stars": 102326,
+            "stars_today": 102326,
             "url": "https://github.com/hacksider/Deep-Live-Cam"
         },
         {
@@ -309,8 +309,8 @@ window.__DATA__ = {
             "name": "OpenHands/OpenHands",
             "description": "🙌 OpenHands: AI-Driven Development",
             "language": "TypeScript",
-            "stars": 96383,
-            "stars_today": 96383,
+            "stars": 96400,
+            "stars_today": 96400,
             "url": "https://github.com/OpenHands/OpenHands"
         },
         {
@@ -318,14 +318,14 @@ window.__DATA__ = {
             "name": "mvanhorn/last30days-skill",
             "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Pol",
             "language": "Python",
-            "stars": 87604,
-            "stars_today": 87604,
+            "stars": 87701,
+            "stars_today": 87701,
             "url": "https://github.com/mvanhorn/last30days-skill"
         }
     ]
 },
   "products": {
-    "updated": "2026-12-26T00:42:31Z",
+    "updated": "2026-12-26T09:11:04Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2026-12-26T00:42:31Z",
+    "updated": "2026-12-26T09:11:04Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2026-12-26T00:42:31Z",
+    "updated": "2026-12-26T09:11:04Z",
     "signals": [
         {
             "source": "HackerNews",
-            "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-            "insight": "HN 热议：104 分 · 3 评论",
+            "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+            "insight": "HN 热议：21 分 · 6 评论",
             "sentiment": "neutral",
-            "comments": 3,
-            "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+            "comments": 6,
+            "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
             "id": 1
         },
         {
             "source": "HackerNews",
-            "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-            "insight": "HN 热议：97 分 · 44 评论",
+            "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+            "insight": "HN 热议：176 分 · 21 评论",
             "sentiment": "neutral",
-            "comments": 44,
-            "url": "https://github.com/daedlock/hyperbox",
+            "comments": 21,
+            "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
             "id": 2
         },
         {
             "source": "HackerNews",
             "title": "The Grug Brained Developer (2022)",
-            "insight": "HN 热议：565 分 · 184 评论",
+            "insight": "HN 热议：653 分 · 204 评论",
             "sentiment": "positive",
-            "comments": 184,
+            "comments": 204,
             "url": "https://grugbrain.dev/",
             "id": 3
         },
         {
             "source": "HackerNews",
-            "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-            "insight": "HN 热议：245 分 · 165 评论",
-            "sentiment": "positive",
-            "comments": 165,
-            "url": "https://news.ycombinator.com/item?id=51050528",
+            "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+            "insight": "HN 热议：172 分 · 93 评论",
+            "sentiment": "neutral",
+            "comments": 93,
+            "url": "https://github.com/daedlock/hyperbox",
             "id": 4
         },
         {
             "source": "HackerNews",
-            "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-            "insight": "HN 热议：174 分 · 111 评论",
+            "title": "Evil Attractor States in LLMs",
+            "insight": "HN 热议：188 分 · 118 评论",
             "sentiment": "neutral",
-            "comments": 111,
-            "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+            "comments": 118,
+            "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2026-12-26T00:42:31Z",
+    "updated": "2026-12-26T09:11:04Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",
