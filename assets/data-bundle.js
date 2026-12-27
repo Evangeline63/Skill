@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2026-12-27T12:14:22Z",
+    "updated": "2026-12-27T19:15:43Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2026-12-27T12:14:22Z",
+    "updated": "2026-12-27T19:15:43Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -266,15 +266,15 @@ window.__DATA__ = {
     ]
 },
   "github_trending": {
-    "updated": "2026-12-27T12:14:22Z",
+    "updated": "2026-12-27T19:15:43Z",
     "repos": [
         {
             "rank": 1,
             "name": "Significant-Gravitas/AutoGPT",
             "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho",
             "language": "Python",
-            "stars": 188758,
-            "stars_today": 188758,
+            "stars": 188768,
+            "stars_today": 188768,
             "url": "https://github.com/Significant-Gravitas/AutoGPT"
         },
         {
@@ -282,8 +282,8 @@ window.__DATA__ = {
             "name": "f/prompts.chat",
             "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
             "language": "MDX",
-            "stars": 181650,
-            "stars_today": 181650,
+            "stars": 181665,
+            "stars_today": 181665,
             "url": "https://github.com/f/prompts.chat"
         },
         {
@@ -291,41 +291,41 @@ window.__DATA__ = {
             "name": "thedotmack/claude-mem",
             "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
             "language": "TypeScript",
-            "stars": 124280,
-            "stars_today": 124280,
+            "stars": 124314,
+            "stars_today": 124314,
             "url": "https://github.com/thedotmack/claude-mem"
         },
         {
             "rank": 4,
-            "name": "hacksider/Deep-Live-Cam",
-            "description": "real time face swap and one-click video deepfake with only a single image",
-            "language": "Python",
-            "stars": 102554,
-            "stars_today": 102554,
-            "url": "https://github.com/hacksider/Deep-Live-Cam"
+            "name": "rasbt/LLMs-from-scratch",
+            "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
+            "language": "Jupyter Notebook",
+            "stars": 110591,
+            "stars_today": 110591,
+            "url": "https://github.com/rasbt/LLMs-from-scratch"
         },
         {
             "rank": 5,
-            "name": "OpenHands/OpenHands",
-            "description": "🙌 OpenHands: AI-Driven Development",
-            "language": "TypeScript",
-            "stars": 96470,
-            "stars_today": 96470,
-            "url": "https://github.com/OpenHands/OpenHands"
+            "name": "hacksider/Deep-Live-Cam",
+            "description": "real time face swap and one-click video deepfake with only a single image",
+            "language": "Python",
+            "stars": 102624,
+            "stars_today": 102624,
+            "url": "https://github.com/hacksider/Deep-Live-Cam"
         },
         {
             "rank": 6,
-            "name": "mvanhorn/last30days-skill",
-            "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Pol",
-            "language": "Python",
-            "stars": 87981,
-            "stars_today": 87981,
-            "url": "https://github.com/mvanhorn/last30days-skill"
+            "name": "OpenHands/OpenHands",
+            "description": "🙌 OpenHands: AI-Driven Development",
+            "language": "TypeScript",
+            "stars": 96500,
+            "stars_today": 96500,
+            "url": "https://github.com/OpenHands/OpenHands"
         }
     ]
 },
   "products": {
-    "updated": "2026-12-27T12:14:22Z",
+    "updated": "2026-12-27T19:15:43Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2026-12-27T12:14:22Z",
+    "updated": "2026-12-27T19:15:43Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2026-12-27T12:14:22Z",
+    "updated": "2026-12-27T19:15:43Z",
     "signals": [
         {
             "source": "HackerNews",
-            "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-            "insight": "HN 热议：1069 分 · 414 评论",
+            "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+            "insight": "HN 热议：236 分 · 166 评论",
             "sentiment": "positive",
-            "comments": 414,
-            "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+            "comments": 166,
+            "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
             "id": 1
         },
         {
             "source": "HackerNews",
-            "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-            "insight": "HN 热议：139 分 · 87 评论",
+            "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
+            "insight": "HN 热议：75 分 · 26 评论",
             "sentiment": "neutral",
-            "comments": 87,
-            "url": "https://www.nippon.com/en/articles/-/58275",
+            "comments": 26,
+            "url": "https://github.com/LewisOrton/tailremote",
             "id": 2
         },
         {
             "source": "HackerNews",
-            "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-            "insight": "HN 热议：64 分 · 27 评论",
+            "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+            "insight": "HN 热议：133 分 · 151 评论",
             "sentiment": "neutral",
-            "comments": 27,
-            "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+            "comments": 151,
+            "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
             "id": 3
         },
         {
             "source": "HackerNews",
-            "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
-            "insight": "HN 热议：235 分 · 71 评论",
+            "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+            "insight": "HN 热议：415 分 · 225 评论",
             "sentiment": "positive",
-            "comments": 71,
-            "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+            "comments": 225,
+            "url": "https://www.nippon.com/en/articles/-/58275",
             "id": 4
         },
         {
             "source": "HackerNews",
-            "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-            "insight": "HN 热议：203 分 · 85 评论",
-            "sentiment": "positive",
-            "comments": 85,
-            "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+            "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+            "insight": "HN 热议：125 分 · 62 评论",
+            "sentiment": "neutral",
+            "comments": 62,
+            "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2026-12-27T12:14:22Z",
+    "updated": "2026-12-27T19:15:43Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",
