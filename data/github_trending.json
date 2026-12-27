@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-27T03:04:37Z",
+  "updated": "2026-12-27T12:14:22Z",
   "repos": [
     {
       "rank": 1,
       "name": "Significant-Gravitas/AutoGPT",
       "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho",
       "language": "Python",
-      "stars": 188746,
-      "stars_today": 188746,
+      "stars": 188758,
+      "stars_today": 188758,
       "url": "https://github.com/Significant-Gravitas/AutoGPT"
     },
     {
@@ -15,8 +15,8 @@
       "name": "f/prompts.chat",
       "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
       "language": "MDX",
-      "stars": 181621,
-      "stars_today": 181621,
+      "stars": 181650,
+      "stars_today": 181650,
       "url": "https://github.com/f/prompts.chat"
     },
     {
@@ -24,36 +24,36 @@
       "name": "thedotmack/claude-mem",
       "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
       "language": "TypeScript",
-      "stars": 124251,
-      "stars_today": 124251,
+      "stars": 124280,
+      "stars_today": 124280,
       "url": "https://github.com/thedotmack/claude-mem"
     },
     {
       "rank": 4,
-      "name": "OpenHands/OpenHands",
-      "description": "🙌 OpenHands: AI-Driven Development",
-      "language": "TypeScript",
-      "stars": 96444,
-      "stars_today": 96444,
-      "url": "https://github.com/OpenHands/OpenHands"
+      "name": "hacksider/Deep-Live-Cam",
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "language": "Python",
+      "stars": 102554,
+      "stars_today": 102554,
+      "url": "https://github.com/hacksider/Deep-Live-Cam"
     },
     {
       "rank": 5,
-      "name": "mvanhorn/last30days-skill",
-      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Pol",
-      "language": "Python",
-      "stars": 87882,
-      "stars_today": 87882,
-      "url": "https://github.com/mvanhorn/last30days-skill"
+      "name": "OpenHands/OpenHands",
+      "description": "🙌 OpenHands: AI-Driven Development",
+      "language": "TypeScript",
+      "stars": 96470,
+      "stars_today": 96470,
+      "url": "https://github.com/OpenHands/OpenHands"
     },
     {
       "rank": 6,
-      "name": "usestrix/strix",
-      "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
+      "name": "mvanhorn/last30days-skill",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Pol",
       "language": "Python",
-      "stars": 82411,
-      "stars_today": 82411,
-      "url": "https://github.com/usestrix/strix"
+      "stars": 87981,
+      "stars_today": 87981,
+      "url": "https://github.com/mvanhorn/last30days-skill"
     }
   ]
 }

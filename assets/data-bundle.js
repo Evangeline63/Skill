@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2026-12-27T03:04:37Z",
+    "updated": "2026-12-27T12:14:22Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2026-12-27T03:04:37Z",
+    "updated": "2026-12-27T12:14:22Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -266,15 +266,15 @@ window.__DATA__ = {
     ]
 },
   "github_trending": {
-    "updated": "2026-12-27T03:04:37Z",
+    "updated": "2026-12-27T12:14:22Z",
     "repos": [
         {
             "rank": 1,
             "name": "Significant-Gravitas/AutoGPT",
             "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho",
             "language": "Python",
-            "stars": 188746,
-            "stars_today": 188746,
+            "stars": 188758,
+            "stars_today": 188758,
             "url": "https://github.com/Significant-Gravitas/AutoGPT"
         },
         {
@@ -282,8 +282,8 @@ window.__DATA__ = {
             "name": "f/prompts.chat",
             "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
             "language": "MDX",
-            "stars": 181621,
-            "stars_today": 181621,
+            "stars": 181650,
+            "stars_today": 181650,
             "url": "https://github.com/f/prompts.chat"
         },
         {
@@ -291,41 +291,41 @@ window.__DATA__ = {
             "name": "thedotmack/claude-mem",
             "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
             "language": "TypeScript",
-            "stars": 124251,
-            "stars_today": 124251,
+            "stars": 124280,
+            "stars_today": 124280,
             "url": "https://github.com/thedotmack/claude-mem"
         },
         {
             "rank": 4,
-            "name": "OpenHands/OpenHands",
-            "description": "🙌 OpenHands: AI-Driven Development",
-            "language": "TypeScript",
-            "stars": 96444,
-            "stars_today": 96444,
-            "url": "https://github.com/OpenHands/OpenHands"
+            "name": "hacksider/Deep-Live-Cam",
+            "description": "real time face swap and one-click video deepfake with only a single image",
+            "language": "Python",
+            "stars": 102554,
+            "stars_today": 102554,
+            "url": "https://github.com/hacksider/Deep-Live-Cam"
         },
         {
             "rank": 5,
-            "name": "mvanhorn/last30days-skill",
-            "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Pol",
-            "language": "Python",
-            "stars": 87882,
-            "stars_today": 87882,
-            "url": "https://github.com/mvanhorn/last30days-skill"
+            "name": "OpenHands/OpenHands",
+            "description": "🙌 OpenHands: AI-Driven Development",
+            "language": "TypeScript",
+            "stars": 96470,
+            "stars_today": 96470,
+            "url": "https://github.com/OpenHands/OpenHands"
         },
         {
             "rank": 6,
-            "name": "usestrix/strix",
-            "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
+            "name": "mvanhorn/last30days-skill",
+            "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Pol",
             "language": "Python",
-            "stars": 82411,
-            "stars_today": 82411,
-            "url": "https://github.com/usestrix/strix"
+            "stars": 87981,
+            "stars_today": 87981,
+            "url": "https://github.com/mvanhorn/last30days-skill"
         }
     ]
 },
   "products": {
-    "updated": "2026-12-27T03:04:37Z",
+    "updated": "2026-12-27T12:14:22Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2026-12-27T03:04:37Z",
+    "updated": "2026-12-27T12:14:22Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2026-12-27T03:04:37Z",
+    "updated": "2026-12-27T12:14:22Z",
     "signals": [
         {
             "source": "HackerNews",
             "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-            "insight": "HN 热议：822 分 · 345 评论",
+            "insight": "HN 热议：1069 分 · 414 评论",
             "sentiment": "positive",
-            "comments": 345,
+            "comments": 414,
             "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
             "id": 1
         },
         {
             "source": "HackerNews",
-            "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
-            "insight": "HN 热议：183 分 · 47 评论",
+            "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+            "insight": "HN 热议：139 分 · 87 评论",
             "sentiment": "neutral",
-            "comments": 47,
-            "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+            "comments": 87,
+            "url": "https://www.nippon.com/en/articles/-/58275",
             "id": 2
         },
         {
             "source": "HackerNews",
-            "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-            "insight": "HN 热议：153 分 · 74 评论",
+            "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+            "insight": "HN 热议：64 分 · 27 评论",
             "sentiment": "neutral",
-            "comments": 74,
-            "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+            "comments": 27,
+            "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
             "id": 3
         },
         {
             "source": "HackerNews",
-            "title": "Ask HN: How Would AI Smell?",
-            "insight": "HN 热议：4 分 · 2 评论",
-            "sentiment": "neutral",
-            "comments": 2,
-            "url": "https://news.ycombinator.com/item?id=51069669",
+            "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+            "insight": "HN 热议：235 分 · 71 评论",
+            "sentiment": "positive",
+            "comments": 71,
+            "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
             "id": 4
         },
         {
             "source": "HackerNews",
-            "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-            "insight": "HN 热议：194 分 · 202 评论",
-            "sentiment": "neutral",
-            "comments": 202,
-            "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+            "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+            "insight": "HN 热议：203 分 · 85 评论",
+            "sentiment": "positive",
+            "comments": 85,
+            "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2026-12-27T03:04:37Z",
+    "updated": "2026-12-27T12:14:22Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",
