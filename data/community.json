@@ -1,48 +1,48 @@
 {
-  "updated": "2026-12-26T21:08:52Z",
+  "updated": "2026-12-27T03:04:37Z",
   "signals": [
     {
       "source": "HackerNews",
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "insight": "HN 热议：537 分 · 215 评论",
+      "insight": "HN 热议：822 分 · 345 评论",
       "sentiment": "positive",
-      "comments": 215,
+      "comments": 345,
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "id": 1
     },
     {
       "source": "HackerNews",
-      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-      "insight": "HN 热议：94 分 · 25 评论",
+      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "insight": "HN 热议：183 分 · 47 评论",
       "sentiment": "neutral",
-      "comments": 25,
-      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "comments": 47,
+      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
       "id": 2
     },
     {
       "source": "HackerNews",
-      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
-      "insight": "HN 热议：105 分 · 16 评论",
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "insight": "HN 热议：153 分 · 74 评论",
       "sentiment": "neutral",
-      "comments": 16,
-      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+      "comments": 74,
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
       "id": 3
     },
     {
       "source": "HackerNews",
-      "title": "CosyAI: Cooperative Self-Hosting",
-      "insight": "HN 热议：61 分 · 18 评论",
+      "title": "Ask HN: How Would AI Smell?",
+      "insight": "HN 热议：4 分 · 2 评论",
       "sentiment": "neutral",
-      "comments": 18,
-      "url": "https://cosyai.org/cooperative-self-hosting/",
+      "comments": 2,
+      "url": "https://news.ycombinator.com/item?id=51069669",
       "id": 4
     },
     {
       "source": "HackerNews",
       "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-      "insight": "HN 热议：149 分 · 170 评论",
+      "insight": "HN 热议：194 分 · 202 评论",
       "sentiment": "neutral",
-      "comments": 170,
+      "comments": 202,
       "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
       "id": 5
     }
