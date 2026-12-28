@@ -1,49 +1,49 @@
 {
-  "updated": "2026-12-28T00:21:49Z",
+  "updated": "2026-12-28T10:30:28Z",
   "signals": [
     {
       "source": "HackerNews",
-      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "insight": "HN 热议：342 分 · 269 评论",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "insight": "HN 热议：1486 分 · 429 评论",
       "sentiment": "positive",
-      "comments": 269,
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "comments": 429,
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
       "id": 1
     },
     {
       "source": "HackerNews",
-      "title": "AI debt insurance cost surges to record level",
-      "insight": "HN 热议：158 分 · 84 评论",
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "insight": "HN 热议：135 分 · 83 评论",
       "sentiment": "neutral",
-      "comments": 84,
-      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "comments": 83,
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
       "id": 2
     },
     {
       "source": "HackerNews",
-      "title": "US AI Compute to More Than Quintuple by 2028",
-      "insight": "HN 热议：58 分 · 52 评论",
+      "title": "The Fault Lines Under the AI Boom",
+      "insight": "HN 热议：3 分 · 0 评论",
       "sentiment": "neutral",
-      "comments": 52,
-      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+      "comments": 0,
+      "url": "https://www.innerkore.com/blog/ai-boom-fault-lines/",
       "id": 3
     },
     {
       "source": "HackerNews",
-      "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
-      "insight": "HN 热议：121 分 · 38 评论",
+      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+      "insight": "HN 热议：87 分 · 24 评论",
       "sentiment": "neutral",
-      "comments": 38,
-      "url": "https://github.com/LewisOrton/tailremote",
+      "comments": 24,
+      "url": "https://echo.ls/smb1-ace/",
       "id": 4
     },
     {
       "source": "HackerNews",
-      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "insight": "HN 热议：497 分 · 248 评论",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "insight": "HN 热议：406 分 · 318 评论",
       "sentiment": "positive",
-      "comments": 248,
-      "url": "https://www.nippon.com/en/articles/-/58275",
+      "comments": 318,
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
       "id": 5
     }
   ]
