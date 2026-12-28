@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2026-12-28T10:30:28Z",
+    "updated": "2026-12-28T21:44:50Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2026-12-28T10:30:28Z",
+    "updated": "2026-12-28T21:44:50Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -266,15 +266,15 @@ window.__DATA__ = {
     ]
 },
   "github_trending": {
-    "updated": "2026-12-28T10:30:28Z",
+    "updated": "2026-12-28T21:44:50Z",
     "repos": [
         {
             "rank": 1,
             "name": "Significant-Gravitas/AutoGPT",
             "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho",
             "language": "Python",
-            "stars": 188791,
-            "stars_today": 188791,
+            "stars": 188798,
+            "stars_today": 188798,
             "url": "https://github.com/Significant-Gravitas/AutoGPT"
         },
         {
@@ -282,8 +282,8 @@ window.__DATA__ = {
             "name": "f/prompts.chat",
             "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
             "language": "MDX",
-            "stars": 181699,
-            "stars_today": 181699,
+            "stars": 181726,
+            "stars_today": 181726,
             "url": "https://github.com/f/prompts.chat"
         },
         {
@@ -291,8 +291,8 @@ window.__DATA__ = {
             "name": "thedotmack/claude-mem",
             "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
             "language": "TypeScript",
-            "stars": 124386,
-            "stars_today": 124386,
+            "stars": 124443,
+            "stars_today": 124443,
             "url": "https://github.com/thedotmack/claude-mem"
         },
         {
@@ -300,8 +300,8 @@ window.__DATA__ = {
             "name": "rasbt/LLMs-from-scratch",
             "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
             "language": "Jupyter Notebook",
-            "stars": 110636,
-            "stars_today": 110636,
+            "stars": 110672,
+            "stars_today": 110672,
             "url": "https://github.com/rasbt/LLMs-from-scratch"
         },
         {
@@ -309,8 +309,8 @@ window.__DATA__ = {
             "name": "hacksider/Deep-Live-Cam",
             "description": "real time face swap and one-click video deepfake with only a single image",
             "language": "Python",
-            "stars": 102794,
-            "stars_today": 102794,
+            "stars": 102913,
+            "stars_today": 102913,
             "url": "https://github.com/hacksider/Deep-Live-Cam"
         },
         {
@@ -318,14 +318,14 @@ window.__DATA__ = {
             "name": "OpenHands/OpenHands",
             "description": "🙌 OpenHands: AI-Driven Development",
             "language": "TypeScript",
-            "stars": 96559,
-            "stars_today": 96559,
+            "stars": 96606,
+            "stars_today": 96606,
             "url": "https://github.com/OpenHands/OpenHands"
         }
     ]
 },
   "products": {
-    "updated": "2026-12-28T10:30:28Z",
+    "updated": "2026-12-28T21:44:50Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2026-12-28T10:30:28Z",
+    "updated": "2026-12-28T21:44:50Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2026-12-28T10:30:28Z",
+    "updated": "2026-12-28T21:44:50Z",
     "signals": [
         {
             "source": "HackerNews",
-            "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-            "insight": "HN 热议：1486 分 · 429 评论",
+            "title": "Time to DeClaude",
+            "insight": "HN 热议：295 分 · 46 评论",
             "sentiment": "positive",
-            "comments": 429,
-            "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+            "comments": 46,
+            "url": "https://de-claude.net/",
             "id": 1
         },
         {
             "source": "HackerNews",
-            "title": "AI in 2050: Three obsessions and a utopia",
-            "insight": "HN 热议：135 分 · 83 评论",
-            "sentiment": "neutral",
-            "comments": 83,
-            "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+            "title": "Linux man-pages are no longer maintained due to lack of funding",
+            "insight": "HN 热议：274 分 · 128 评论",
+            "sentiment": "positive",
+            "comments": 128,
+            "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
             "id": 2
         },
         {
             "source": "HackerNews",
-            "title": "The Fault Lines Under the AI Boom",
-            "insight": "HN 热议：3 分 · 0 评论",
+            "title": "Check if Claude's trojan ran on your device",
+            "insight": "HN 热议：189 分 · 53 评论",
             "sentiment": "neutral",
-            "comments": 0,
-            "url": "https://www.innerkore.com/blog/ai-boom-fault-lines/",
+            "comments": 53,
+            "url": "https://github.com/LayoutXML/Umber-Finch-check",
             "id": 3
         },
         {
             "source": "HackerNews",
-            "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
-            "insight": "HN 热议：87 分 · 24 评论",
+            "title": "What will enter the public domain in 2027?",
+            "insight": "HN 热议：144 分 · 36 评论",
             "sentiment": "neutral",
-            "comments": 24,
-            "url": "https://echo.ls/smb1-ace/",
+            "comments": 36,
+            "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
             "id": 4
         },
         {
             "source": "HackerNews",
-            "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-            "insight": "HN 热议：406 分 · 318 评论",
-            "sentiment": "positive",
-            "comments": 318,
-            "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+            "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
+            "insight": "HN 热议：40 分 · 4 评论",
+            "sentiment": "neutral",
+            "comments": 4,
+            "url": "https://lamaterial.com/p/x2-six-flags-investigation",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2026-12-28T10:30:28Z",
+    "updated": "2026-12-28T21:44:50Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",

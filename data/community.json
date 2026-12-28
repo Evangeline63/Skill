@@ -1,49 +1,49 @@
 {
-  "updated": "2026-12-28T10:30:28Z",
+  "updated": "2026-12-28T21:44:50Z",
   "signals": [
     {
       "source": "HackerNews",
-      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "insight": "HN 热议：1486 分 · 429 评论",
+      "title": "Time to DeClaude",
+      "insight": "HN 热议：295 分 · 46 评论",
       "sentiment": "positive",
-      "comments": 429,
-      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "comments": 46,
+      "url": "https://de-claude.net/",
       "id": 1
     },
     {
       "source": "HackerNews",
-      "title": "AI in 2050: Three obsessions and a utopia",
-      "insight": "HN 热议：135 分 · 83 评论",
-      "sentiment": "neutral",
-      "comments": 83,
-      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "insight": "HN 热议：274 分 · 128 评论",
+      "sentiment": "positive",
+      "comments": 128,
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
       "id": 2
     },
     {
       "source": "HackerNews",
-      "title": "The Fault Lines Under the AI Boom",
-      "insight": "HN 热议：3 分 · 0 评论",
+      "title": "Check if Claude's trojan ran on your device",
+      "insight": "HN 热议：189 分 · 53 评论",
       "sentiment": "neutral",
-      "comments": 0,
-      "url": "https://www.innerkore.com/blog/ai-boom-fault-lines/",
+      "comments": 53,
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
       "id": 3
     },
     {
       "source": "HackerNews",
-      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
-      "insight": "HN 热议：87 分 · 24 评论",
+      "title": "What will enter the public domain in 2027?",
+      "insight": "HN 热议：144 分 · 36 评论",
       "sentiment": "neutral",
-      "comments": 24,
-      "url": "https://echo.ls/smb1-ace/",
+      "comments": 36,
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
       "id": 4
     },
     {
       "source": "HackerNews",
-      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "insight": "HN 热议：406 分 · 318 评论",
-      "sentiment": "positive",
-      "comments": 318,
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
+      "insight": "HN 热议：40 分 · 4 评论",
+      "sentiment": "neutral",
+      "comments": 4,
+      "url": "https://lamaterial.com/p/x2-six-flags-investigation",
       "id": 5
     }
   ]
