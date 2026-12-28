@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2026-12-27T19:15:43Z",
+    "updated": "2026-12-28T00:21:49Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2026-12-27T19:15:43Z",
+    "updated": "2026-12-28T00:21:49Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -266,15 +266,15 @@ window.__DATA__ = {
     ]
 },
   "github_trending": {
-    "updated": "2026-12-27T19:15:43Z",
+    "updated": "2026-12-28T00:21:49Z",
     "repos": [
         {
             "rank": 1,
             "name": "Significant-Gravitas/AutoGPT",
             "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho",
             "language": "Python",
-            "stars": 188768,
-            "stars_today": 188768,
+            "stars": 188775,
+            "stars_today": 188775,
             "url": "https://github.com/Significant-Gravitas/AutoGPT"
         },
         {
@@ -282,8 +282,8 @@ window.__DATA__ = {
             "name": "f/prompts.chat",
             "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
             "language": "MDX",
-            "stars": 181665,
-            "stars_today": 181665,
+            "stars": 181668,
+            "stars_today": 181668,
             "url": "https://github.com/f/prompts.chat"
         },
         {
@@ -291,8 +291,8 @@ window.__DATA__ = {
             "name": "thedotmack/claude-mem",
             "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
             "language": "TypeScript",
-            "stars": 124314,
-            "stars_today": 124314,
+            "stars": 124339,
+            "stars_today": 124339,
             "url": "https://github.com/thedotmack/claude-mem"
         },
         {
@@ -300,8 +300,8 @@ window.__DATA__ = {
             "name": "rasbt/LLMs-from-scratch",
             "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
             "language": "Jupyter Notebook",
-            "stars": 110591,
-            "stars_today": 110591,
+            "stars": 110600,
+            "stars_today": 110600,
             "url": "https://github.com/rasbt/LLMs-from-scratch"
         },
         {
@@ -309,8 +309,8 @@ window.__DATA__ = {
             "name": "hacksider/Deep-Live-Cam",
             "description": "real time face swap and one-click video deepfake with only a single image",
             "language": "Python",
-            "stars": 102624,
-            "stars_today": 102624,
+            "stars": 102650,
+            "stars_today": 102650,
             "url": "https://github.com/hacksider/Deep-Live-Cam"
         },
         {
@@ -318,14 +318,14 @@ window.__DATA__ = {
             "name": "OpenHands/OpenHands",
             "description": "🙌 OpenHands: AI-Driven Development",
             "language": "TypeScript",
-            "stars": 96500,
-            "stars_today": 96500,
+            "stars": 96521,
+            "stars_today": 96521,
             "url": "https://github.com/OpenHands/OpenHands"
         }
     ]
 },
   "products": {
-    "updated": "2026-12-27T19:15:43Z",
+    "updated": "2026-12-28T00:21:49Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2026-12-27T19:15:43Z",
+    "updated": "2026-12-28T00:21:49Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2026-12-27T19:15:43Z",
+    "updated": "2026-12-28T00:21:49Z",
     "signals": [
         {
             "source": "HackerNews",
             "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-            "insight": "HN 热议：236 分 · 166 评论",
+            "insight": "HN 热议：342 分 · 269 评论",
             "sentiment": "positive",
-            "comments": 166,
+            "comments": 269,
             "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
             "id": 1
         },
         {
             "source": "HackerNews",
-            "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
-            "insight": "HN 热议：75 分 · 26 评论",
+            "title": "AI debt insurance cost surges to record level",
+            "insight": "HN 热议：158 分 · 84 评论",
             "sentiment": "neutral",
-            "comments": 26,
-            "url": "https://github.com/LewisOrton/tailremote",
+            "comments": 84,
+            "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
             "id": 2
         },
         {
             "source": "HackerNews",
-            "title": "Dedicated Cryptanalysis Safeguards for Gemini",
-            "insight": "HN 热议：133 分 · 151 评论",
+            "title": "US AI Compute to More Than Quintuple by 2028",
+            "insight": "HN 热议：58 分 · 52 评论",
             "sentiment": "neutral",
-            "comments": 151,
-            "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+            "comments": 52,
+            "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
             "id": 3
         },
         {
             "source": "HackerNews",
-            "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-            "insight": "HN 热议：415 分 · 225 评论",
-            "sentiment": "positive",
-            "comments": 225,
-            "url": "https://www.nippon.com/en/articles/-/58275",
+            "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
+            "insight": "HN 热议：121 分 · 38 评论",
+            "sentiment": "neutral",
+            "comments": 38,
+            "url": "https://github.com/LewisOrton/tailremote",
             "id": 4
         },
         {
             "source": "HackerNews",
-            "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-            "insight": "HN 热议：125 分 · 62 评论",
-            "sentiment": "neutral",
-            "comments": 62,
-            "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+            "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+            "insight": "HN 热议：497 分 · 248 评论",
+            "sentiment": "positive",
+            "comments": 248,
+            "url": "https://www.nippon.com/en/articles/-/58275",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2026-12-27T19:15:43Z",
+    "updated": "2026-12-28T00:21:49Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",
