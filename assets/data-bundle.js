@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2026-12-28T21:44:50Z",
+    "updated": "2026-12-29T05:05:26Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2026-12-28T21:44:50Z",
+    "updated": "2026-12-29T05:05:26Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -266,15 +266,15 @@ window.__DATA__ = {
     ]
 },
   "github_trending": {
-    "updated": "2026-12-28T21:44:50Z",
+    "updated": "2026-12-29T05:05:26Z",
     "repos": [
         {
             "rank": 1,
             "name": "Significant-Gravitas/AutoGPT",
             "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho",
             "language": "Python",
-            "stars": 188798,
-            "stars_today": 188798,
+            "stars": 188805,
+            "stars_today": 188805,
             "url": "https://github.com/Significant-Gravitas/AutoGPT"
         },
         {
@@ -282,8 +282,8 @@ window.__DATA__ = {
             "name": "f/prompts.chat",
             "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
             "language": "MDX",
-            "stars": 181726,
-            "stars_today": 181726,
+            "stars": 181742,
+            "stars_today": 181742,
             "url": "https://github.com/f/prompts.chat"
         },
         {
@@ -291,8 +291,8 @@ window.__DATA__ = {
             "name": "thedotmack/claude-mem",
             "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
             "language": "TypeScript",
-            "stars": 124443,
-            "stars_today": 124443,
+            "stars": 124461,
+            "stars_today": 124461,
             "url": "https://github.com/thedotmack/claude-mem"
         },
         {
@@ -300,8 +300,8 @@ window.__DATA__ = {
             "name": "rasbt/LLMs-from-scratch",
             "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
             "language": "Jupyter Notebook",
-            "stars": 110672,
-            "stars_today": 110672,
+            "stars": 110690,
+            "stars_today": 110690,
             "url": "https://github.com/rasbt/LLMs-from-scratch"
         },
         {
@@ -309,8 +309,8 @@ window.__DATA__ = {
             "name": "hacksider/Deep-Live-Cam",
             "description": "real time face swap and one-click video deepfake with only a single image",
             "language": "Python",
-            "stars": 102913,
-            "stars_today": 102913,
+            "stars": 103022,
+            "stars_today": 103022,
             "url": "https://github.com/hacksider/Deep-Live-Cam"
         },
         {
@@ -318,14 +318,14 @@ window.__DATA__ = {
             "name": "OpenHands/OpenHands",
             "description": "🙌 OpenHands: AI-Driven Development",
             "language": "TypeScript",
-            "stars": 96606,
-            "stars_today": 96606,
+            "stars": 96624,
+            "stars_today": 96624,
             "url": "https://github.com/OpenHands/OpenHands"
         }
     ]
 },
   "products": {
-    "updated": "2026-12-28T21:44:50Z",
+    "updated": "2026-12-29T05:05:26Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2026-12-28T21:44:50Z",
+    "updated": "2026-12-29T05:05:26Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2026-12-28T21:44:50Z",
+    "updated": "2026-12-29T05:05:26Z",
     "signals": [
         {
             "source": "HackerNews",
-            "title": "Time to DeClaude",
-            "insight": "HN 热议：295 分 · 46 评论",
-            "sentiment": "positive",
-            "comments": 46,
-            "url": "https://de-claude.net/",
+            "title": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+            "insight": "HN 热议：23 分 · 7 评论",
+            "sentiment": "neutral",
+            "comments": 7,
+            "url": "https://emeraldbook.org/news/dec-2526-2/",
             "id": 1
         },
         {
             "source": "HackerNews",
-            "title": "Linux man-pages are no longer maintained due to lack of funding",
-            "insight": "HN 热议：274 分 · 128 评论",
+            "title": "Removing a fraud prevention test from Claude",
+            "insight": "HN 热议：205 分 · 155 评论",
             "sentiment": "positive",
-            "comments": 128,
-            "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+            "comments": 155,
+            "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
             "id": 2
         },
         {
             "source": "HackerNews",
-            "title": "Check if Claude's trojan ran on your device",
-            "insight": "HN 热议：189 分 · 53 评论",
-            "sentiment": "neutral",
-            "comments": 53,
-            "url": "https://github.com/LayoutXML/Umber-Finch-check",
+            "title": "What will enter the public domain in 2027?",
+            "insight": "HN 热议：374 分 · 116 评论",
+            "sentiment": "positive",
+            "comments": 116,
+            "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
             "id": 3
         },
         {
             "source": "HackerNews",
-            "title": "What will enter the public domain in 2027?",
-            "insight": "HN 热议：144 分 · 36 评论",
-            "sentiment": "neutral",
-            "comments": 36,
-            "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+            "title": "Time to DeClaude",
+            "insight": "HN 热议：1445 分 · 324 评论",
+            "sentiment": "positive",
+            "comments": 324,
+            "url": "https://de-claude.net/",
             "id": 4
         },
         {
             "source": "HackerNews",
-            "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
-            "insight": "HN 热议：40 分 · 4 评论",
-            "sentiment": "neutral",
-            "comments": 4,
-            "url": "https://lamaterial.com/p/x2-six-flags-investigation",
+            "title": "Check if Claude Desktop's hidden device check ran on your computer",
+            "insight": "HN 热议：812 分 · 290 评论",
+            "sentiment": "positive",
+            "comments": 290,
+            "url": "https://github.com/LayoutXML/Umber-Finch-check",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2026-12-28T21:44:50Z",
+    "updated": "2026-12-29T05:05:26Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",
