@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2026-12-29T05:05:26Z",
+    "updated": "2026-12-29T14:05:28Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2026-12-29T05:05:26Z",
+    "updated": "2026-12-29T14:05:28Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -266,15 +266,15 @@ window.__DATA__ = {
     ]
 },
   "github_trending": {
-    "updated": "2026-12-29T05:05:26Z",
+    "updated": "2026-12-29T14:05:28Z",
     "repos": [
         {
             "rank": 1,
             "name": "Significant-Gravitas/AutoGPT",
             "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho",
             "language": "Python",
-            "stars": 188805,
-            "stars_today": 188805,
+            "stars": 188818,
+            "stars_today": 188818,
             "url": "https://github.com/Significant-Gravitas/AutoGPT"
         },
         {
@@ -282,8 +282,8 @@ window.__DATA__ = {
             "name": "f/prompts.chat",
             "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
             "language": "MDX",
-            "stars": 181742,
-            "stars_today": 181742,
+            "stars": 181771,
+            "stars_today": 181771,
             "url": "https://github.com/f/prompts.chat"
         },
         {
@@ -291,8 +291,8 @@ window.__DATA__ = {
             "name": "thedotmack/claude-mem",
             "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
             "language": "TypeScript",
-            "stars": 124461,
-            "stars_today": 124461,
+            "stars": 124504,
+            "stars_today": 124504,
             "url": "https://github.com/thedotmack/claude-mem"
         },
         {
@@ -300,8 +300,8 @@ window.__DATA__ = {
             "name": "rasbt/LLMs-from-scratch",
             "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
             "language": "Jupyter Notebook",
-            "stars": 110690,
-            "stars_today": 110690,
+            "stars": 110722,
+            "stars_today": 110722,
             "url": "https://github.com/rasbt/LLMs-from-scratch"
         },
         {
@@ -309,8 +309,8 @@ window.__DATA__ = {
             "name": "hacksider/Deep-Live-Cam",
             "description": "real time face swap and one-click video deepfake with only a single image",
             "language": "Python",
-            "stars": 103022,
-            "stars_today": 103022,
+            "stars": 103152,
+            "stars_today": 103152,
             "url": "https://github.com/hacksider/Deep-Live-Cam"
         },
         {
@@ -318,14 +318,14 @@ window.__DATA__ = {
             "name": "OpenHands/OpenHands",
             "description": "🙌 OpenHands: AI-Driven Development",
             "language": "TypeScript",
-            "stars": 96624,
-            "stars_today": 96624,
+            "stars": 96652,
+            "stars_today": 96652,
             "url": "https://github.com/OpenHands/OpenHands"
         }
     ]
 },
   "products": {
-    "updated": "2026-12-29T05:05:26Z",
+    "updated": "2026-12-29T14:05:28Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2026-12-29T05:05:26Z",
+    "updated": "2026-12-29T14:05:28Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2026-12-29T05:05:26Z",
+    "updated": "2026-12-29T14:05:28Z",
     "signals": [
         {
             "source": "HackerNews",
-            "title": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
-            "insight": "HN 热议：23 分 · 7 评论",
-            "sentiment": "neutral",
-            "comments": 7,
-            "url": "https://emeraldbook.org/news/dec-2526-2/",
+            "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+            "insight": "HN 热议：276 分 · 160 评论",
+            "sentiment": "positive",
+            "comments": 160,
+            "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
             "id": 1
         },
         {
             "source": "HackerNews",
             "title": "Removing a fraud prevention test from Claude",
-            "insight": "HN 热议：205 分 · 155 评论",
+            "insight": "HN 热议：877 分 · 627 评论",
             "sentiment": "positive",
-            "comments": 155,
+            "comments": 627,
             "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
             "id": 2
         },
         {
             "source": "HackerNews",
-            "title": "What will enter the public domain in 2027?",
-            "insight": "HN 热议：374 分 · 116 评论",
+            "title": "Anthropic removes Claude feature that silently scanned your devices",
+            "insight": "HN 热议：214 分 · 82 评论",
             "sentiment": "positive",
-            "comments": 116,
-            "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+            "comments": 82,
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
             "id": 3
         },
         {
             "source": "HackerNews",
-            "title": "Time to DeClaude",
-            "insight": "HN 热议：1445 分 · 324 评论",
+            "title": "What will enter the public domain in 2027?",
+            "insight": "HN 热议：525 分 · 190 评论",
             "sentiment": "positive",
-            "comments": 324,
-            "url": "https://de-claude.net/",
+            "comments": 190,
+            "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
             "id": 4
         },
         {
             "source": "HackerNews",
-            "title": "Check if Claude Desktop's hidden device check ran on your computer",
-            "insight": "HN 热议：812 分 · 290 评论",
+            "title": "Time to DeClaude",
+            "insight": "HN 热议：1871 分 · 461 评论",
             "sentiment": "positive",
-            "comments": 290,
-            "url": "https://github.com/LayoutXML/Umber-Finch-check",
+            "comments": 461,
+            "url": "https://de-claude.net/",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2026-12-29T05:05:26Z",
+    "updated": "2026-12-29T14:05:28Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",
