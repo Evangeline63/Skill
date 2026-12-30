@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2026-12-30T03:55:12Z",
+    "updated": "2026-12-30T13:16:35Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2026-12-30T03:55:12Z",
+    "updated": "2026-12-30T13:16:35Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -266,15 +266,15 @@ window.__DATA__ = {
     ]
 },
   "github_trending": {
-    "updated": "2026-12-29T21:38:12Z",
+    "updated": "2026-12-30T13:16:35Z",
     "repos": [
         {
             "rank": 1,
             "name": "Significant-Gravitas/AutoGPT",
             "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho",
             "language": "Python",
-            "stars": 188823,
-            "stars_today": 188823,
+            "stars": 188826,
+            "stars_today": 188826,
             "url": "https://github.com/Significant-Gravitas/AutoGPT"
         },
         {
@@ -282,8 +282,8 @@ window.__DATA__ = {
             "name": "f/prompts.chat",
             "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
             "language": "MDX",
-            "stars": 181789,
-            "stars_today": 181789,
+            "stars": 181836,
+            "stars_today": 181836,
             "url": "https://github.com/f/prompts.chat"
         },
         {
@@ -291,8 +291,8 @@ window.__DATA__ = {
             "name": "thedotmack/claude-mem",
             "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
             "language": "TypeScript",
-            "stars": 124547,
-            "stars_today": 124547,
+            "stars": 124617,
+            "stars_today": 124617,
             "url": "https://github.com/thedotmack/claude-mem"
         },
         {
@@ -300,8 +300,8 @@ window.__DATA__ = {
             "name": "rasbt/LLMs-from-scratch",
             "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
             "language": "Jupyter Notebook",
-            "stars": 110742,
-            "stars_today": 110742,
+            "stars": 110777,
+            "stars_today": 110777,
             "url": "https://github.com/rasbt/LLMs-from-scratch"
         },
         {
@@ -309,8 +309,8 @@ window.__DATA__ = {
             "name": "hacksider/Deep-Live-Cam",
             "description": "real time face swap and one-click video deepfake with only a single image",
             "language": "Python",
-            "stars": 103218,
-            "stars_today": 103218,
+            "stars": 103449,
+            "stars_today": 103449,
             "url": "https://github.com/hacksider/Deep-Live-Cam"
         },
         {
@@ -318,14 +318,14 @@ window.__DATA__ = {
             "name": "OpenHands/OpenHands",
             "description": "🙌 OpenHands: AI-Driven Development",
             "language": "TypeScript",
-            "stars": 96666,
-            "stars_today": 96666,
+            "stars": 96709,
+            "stars_today": 96709,
             "url": "https://github.com/OpenHands/OpenHands"
         }
     ]
 },
   "products": {
-    "updated": "2026-12-30T03:55:12Z",
+    "updated": "2026-12-30T13:16:35Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2026-12-30T03:55:12Z",
+    "updated": "2026-12-30T13:16:35Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2026-12-30T03:55:12Z",
+    "updated": "2026-12-30T13:16:35Z",
     "signals": [
         {
             "source": "HackerNews",
-            "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-            "insight": "HN 热议：473 分 · 123 评论",
-            "sentiment": "positive",
-            "comments": 123,
-            "url": "https://github.com/simeronAI/marlin",
+            "title": "Beating Neural Nets with Code",
+            "insight": "HN 热议：161 分 · 63 评论",
+            "sentiment": "neutral",
+            "comments": 63,
+            "url": "https://trinkle23897.github.io/beating-neural-nets/",
             "id": 1
         },
         {
             "source": "HackerNews",
-            "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-            "insight": "HN 热议：27 分 · 26 评论",
-            "sentiment": "neutral",
-            "comments": 26,
-            "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+            "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+            "insight": "HN 热议：742 分 · 298 评论",
+            "sentiment": "positive",
+            "comments": 298,
+            "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
             "id": 2
         },
         {
             "source": "HackerNews",
-            "title": "ChatGPT is not your friend",
-            "insight": "HN 热议：112 分 · 126 评论",
-            "sentiment": "neutral",
-            "comments": 126,
-            "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+            "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+            "insight": "HN 热议：551 分 · 138 评论",
+            "sentiment": "positive",
+            "comments": 138,
+            "url": "https://github.com/simeronAI/marlin",
             "id": 3
         },
         {
             "source": "HackerNews",
             "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
-            "insight": "HN 热议：82 分 · 9 评论",
+            "insight": "HN 热议：146 分 · 38 评论",
             "sentiment": "neutral",
-            "comments": 9,
+            "comments": 38,
             "url": "https://github.com/colombo-77/trapman",
             "id": 4
         },
         {
             "source": "HackerNews",
-            "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
-            "insight": "HN 热议：96 分 · 41 评论",
+            "title": "An image diffusion model inside a font",
+            "insight": "HN 热议：51 分 · 6 评论",
             "sentiment": "neutral",
-            "comments": 41,
-            "url": "https://melb.now/",
+            "comments": 6,
+            "url": "https://glyphs.maxbridgland.com/",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2026-12-30T03:55:12Z",
+    "updated": "2026-12-30T13:16:35Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",

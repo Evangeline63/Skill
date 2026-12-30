@@ -1,49 +1,49 @@
 {
-  "updated": "2026-12-30T03:55:12Z",
+  "updated": "2026-12-30T13:16:35Z",
   "signals": [
     {
       "source": "HackerNews",
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "insight": "HN 热议：473 分 · 123 评论",
-      "sentiment": "positive",
-      "comments": 123,
-      "url": "https://github.com/simeronAI/marlin",
+      "title": "Beating Neural Nets with Code",
+      "insight": "HN 热议：161 分 · 63 评论",
+      "sentiment": "neutral",
+      "comments": 63,
+      "url": "https://trinkle23897.github.io/beating-neural-nets/",
       "id": 1
     },
     {
       "source": "HackerNews",
-      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-      "insight": "HN 热议：27 分 · 26 评论",
-      "sentiment": "neutral",
-      "comments": 26,
-      "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "insight": "HN 热议：742 分 · 298 评论",
+      "sentiment": "positive",
+      "comments": 298,
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
       "id": 2
     },
     {
       "source": "HackerNews",
-      "title": "ChatGPT is not your friend",
-      "insight": "HN 热议：112 分 · 126 评论",
-      "sentiment": "neutral",
-      "comments": 126,
-      "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "insight": "HN 热议：551 分 · 138 评论",
+      "sentiment": "positive",
+      "comments": 138,
+      "url": "https://github.com/simeronAI/marlin",
       "id": 3
     },
     {
       "source": "HackerNews",
       "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
-      "insight": "HN 热议：82 分 · 9 评论",
+      "insight": "HN 热议：146 分 · 38 评论",
       "sentiment": "neutral",
-      "comments": 9,
+      "comments": 38,
       "url": "https://github.com/colombo-77/trapman",
       "id": 4
     },
     {
       "source": "HackerNews",
-      "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
-      "insight": "HN 热议：96 分 · 41 评论",
+      "title": "An image diffusion model inside a font",
+      "insight": "HN 热议：51 分 · 6 评论",
       "sentiment": "neutral",
-      "comments": 41,
-      "url": "https://melb.now/",
+      "comments": 6,
+      "url": "https://glyphs.maxbridgland.com/",
       "id": 5
     }
   ]
