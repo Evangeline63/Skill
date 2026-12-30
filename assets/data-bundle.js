@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2026-12-30T13:16:35Z",
+    "updated": "2026-12-30T20:56:54Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2026-12-30T13:16:35Z",
+    "updated": "2026-12-30T20:56:54Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -266,15 +266,15 @@ window.__DATA__ = {
     ]
 },
   "github_trending": {
-    "updated": "2026-12-30T13:16:35Z",
+    "updated": "2026-12-30T20:56:54Z",
     "repos": [
         {
             "rank": 1,
             "name": "Significant-Gravitas/AutoGPT",
             "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho",
             "language": "Python",
-            "stars": 188826,
-            "stars_today": 188826,
+            "stars": 188833,
+            "stars_today": 188833,
             "url": "https://github.com/Significant-Gravitas/AutoGPT"
         },
         {
@@ -282,8 +282,8 @@ window.__DATA__ = {
             "name": "f/prompts.chat",
             "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
             "language": "MDX",
-            "stars": 181836,
-            "stars_today": 181836,
+            "stars": 181853,
+            "stars_today": 181853,
             "url": "https://github.com/f/prompts.chat"
         },
         {
@@ -291,8 +291,8 @@ window.__DATA__ = {
             "name": "thedotmack/claude-mem",
             "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
             "language": "TypeScript",
-            "stars": 124617,
-            "stars_today": 124617,
+            "stars": 124653,
+            "stars_today": 124653,
             "url": "https://github.com/thedotmack/claude-mem"
         },
         {
@@ -300,8 +300,8 @@ window.__DATA__ = {
             "name": "rasbt/LLMs-from-scratch",
             "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
             "language": "Jupyter Notebook",
-            "stars": 110777,
-            "stars_today": 110777,
+            "stars": 110794,
+            "stars_today": 110794,
             "url": "https://github.com/rasbt/LLMs-from-scratch"
         },
         {
@@ -309,8 +309,8 @@ window.__DATA__ = {
             "name": "hacksider/Deep-Live-Cam",
             "description": "real time face swap and one-click video deepfake with only a single image",
             "language": "Python",
-            "stars": 103449,
-            "stars_today": 103449,
+            "stars": 103526,
+            "stars_today": 103526,
             "url": "https://github.com/hacksider/Deep-Live-Cam"
         },
         {
@@ -318,14 +318,14 @@ window.__DATA__ = {
             "name": "OpenHands/OpenHands",
             "description": "🙌 OpenHands: AI-Driven Development",
             "language": "TypeScript",
-            "stars": 96709,
-            "stars_today": 96709,
+            "stars": 96724,
+            "stars_today": 96724,
             "url": "https://github.com/OpenHands/OpenHands"
         }
     ]
 },
   "products": {
-    "updated": "2026-12-30T13:16:35Z",
+    "updated": "2026-12-30T20:56:54Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2026-12-30T13:16:35Z",
+    "updated": "2026-12-30T20:56:54Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2026-12-30T13:16:35Z",
+    "updated": "2026-12-30T20:56:54Z",
     "signals": [
         {
             "source": "HackerNews",
-            "title": "Beating Neural Nets with Code",
-            "insight": "HN 热议：161 分 · 63 评论",
-            "sentiment": "neutral",
-            "comments": 63,
-            "url": "https://trinkle23897.github.io/beating-neural-nets/",
+            "title": "Ladybird is now available for Windows",
+            "insight": "HN 热议：629 分 · 294 评论",
+            "sentiment": "positive",
+            "comments": 294,
+            "url": "https://ladybird.org/posts/windows-alpha/",
             "id": 1
         },
         {
             "source": "HackerNews",
-            "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-            "insight": "HN 热议：742 分 · 298 评论",
+            "title": "How LLMs work, an intuitive and visual guide",
+            "insight": "HN 热议：433 分 · 86 评论",
             "sentiment": "positive",
-            "comments": 298,
-            "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+            "comments": 86,
+            "url": "https://www.jonathanlhuang.com/llms/",
             "id": 2
         },
         {
             "source": "HackerNews",
-            "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-            "insight": "HN 热议：551 分 · 138 评论",
+            "title": "Shrooms.md – recreational drugs for your agent",
+            "insight": "HN 热议：226 分 · 70 评论",
             "sentiment": "positive",
-            "comments": 138,
-            "url": "https://github.com/simeronAI/marlin",
+            "comments": 70,
+            "url": "https://github.com/xraymemory/shrooms.md",
             "id": 3
         },
         {
             "source": "HackerNews",
-            "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
-            "insight": "HN 热议：146 分 · 38 评论",
-            "sentiment": "neutral",
-            "comments": 38,
-            "url": "https://github.com/colombo-77/trapman",
+            "title": "SpaceX covertly used Anthropic AI to train Grok",
+            "insight": "HN 热议：284 分 · 182 评论",
+            "sentiment": "positive",
+            "comments": 182,
+            "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
             "id": 4
         },
         {
             "source": "HackerNews",
-            "title": "An image diffusion model inside a font",
-            "insight": "HN 热议：51 分 · 6 评论",
+            "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
+            "insight": "HN 热议：19 分 · 6 评论",
             "sentiment": "neutral",
             "comments": 6,
-            "url": "https://glyphs.maxbridgland.com/",
+            "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2026-12-30T13:16:35Z",
+    "updated": "2026-12-30T20:56:54Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",

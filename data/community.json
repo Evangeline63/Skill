@@ -1,49 +1,49 @@
 {
-  "updated": "2026-12-30T13:16:35Z",
+  "updated": "2026-12-30T20:56:54Z",
   "signals": [
     {
       "source": "HackerNews",
-      "title": "Beating Neural Nets with Code",
-      "insight": "HN 热议：161 分 · 63 评论",
-      "sentiment": "neutral",
-      "comments": 63,
-      "url": "https://trinkle23897.github.io/beating-neural-nets/",
+      "title": "Ladybird is now available for Windows",
+      "insight": "HN 热议：629 分 · 294 评论",
+      "sentiment": "positive",
+      "comments": 294,
+      "url": "https://ladybird.org/posts/windows-alpha/",
       "id": 1
     },
     {
       "source": "HackerNews",
-      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-      "insight": "HN 热议：742 分 · 298 评论",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "insight": "HN 热议：433 分 · 86 评论",
       "sentiment": "positive",
-      "comments": 298,
-      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "comments": 86,
+      "url": "https://www.jonathanlhuang.com/llms/",
       "id": 2
     },
     {
       "source": "HackerNews",
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "insight": "HN 热议：551 分 · 138 评论",
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "insight": "HN 热议：226 分 · 70 评论",
       "sentiment": "positive",
-      "comments": 138,
-      "url": "https://github.com/simeronAI/marlin",
+      "comments": 70,
+      "url": "https://github.com/xraymemory/shrooms.md",
       "id": 3
     },
     {
       "source": "HackerNews",
-      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
-      "insight": "HN 热议：146 分 · 38 评论",
-      "sentiment": "neutral",
-      "comments": 38,
-      "url": "https://github.com/colombo-77/trapman",
+      "title": "SpaceX covertly used Anthropic AI to train Grok",
+      "insight": "HN 热议：284 分 · 182 评论",
+      "sentiment": "positive",
+      "comments": 182,
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
       "id": 4
     },
     {
       "source": "HackerNews",
-      "title": "An image diffusion model inside a font",
-      "insight": "HN 热议：51 分 · 6 评论",
+      "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
+      "insight": "HN 热议：19 分 · 6 评论",
       "sentiment": "neutral",
       "comments": 6,
-      "url": "https://glyphs.maxbridgland.com/",
+      "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
       "id": 5
     }
   ]
