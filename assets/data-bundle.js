@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2026-12-30T20:56:54Z",
+    "updated": "2026-12-31T01:27:01Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2026-12-30T20:56:54Z",
+    "updated": "2026-12-31T01:27:01Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -266,7 +266,7 @@ window.__DATA__ = {
     ]
 },
   "github_trending": {
-    "updated": "2026-12-30T20:56:54Z",
+    "updated": "2026-12-31T01:27:01Z",
     "repos": [
         {
             "rank": 1,
@@ -282,8 +282,8 @@ window.__DATA__ = {
             "name": "f/prompts.chat",
             "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
             "language": "MDX",
-            "stars": 181853,
-            "stars_today": 181853,
+            "stars": 181859,
+            "stars_today": 181859,
             "url": "https://github.com/f/prompts.chat"
         },
         {
@@ -291,8 +291,8 @@ window.__DATA__ = {
             "name": "thedotmack/claude-mem",
             "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
             "language": "TypeScript",
-            "stars": 124653,
-            "stars_today": 124653,
+            "stars": 124686,
+            "stars_today": 124686,
             "url": "https://github.com/thedotmack/claude-mem"
         },
         {
@@ -300,8 +300,8 @@ window.__DATA__ = {
             "name": "rasbt/LLMs-from-scratch",
             "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
             "language": "Jupyter Notebook",
-            "stars": 110794,
-            "stars_today": 110794,
+            "stars": 110800,
+            "stars_today": 110800,
             "url": "https://github.com/rasbt/LLMs-from-scratch"
         },
         {
@@ -309,8 +309,8 @@ window.__DATA__ = {
             "name": "hacksider/Deep-Live-Cam",
             "description": "real time face swap and one-click video deepfake with only a single image",
             "language": "Python",
-            "stars": 103526,
-            "stars_today": 103526,
+            "stars": 103563,
+            "stars_today": 103563,
             "url": "https://github.com/hacksider/Deep-Live-Cam"
         },
         {
@@ -318,14 +318,14 @@ window.__DATA__ = {
             "name": "OpenHands/OpenHands",
             "description": "🙌 OpenHands: AI-Driven Development",
             "language": "TypeScript",
-            "stars": 96724,
-            "stars_today": 96724,
+            "stars": 96731,
+            "stars_today": 96731,
             "url": "https://github.com/OpenHands/OpenHands"
         }
     ]
 },
   "products": {
-    "updated": "2026-12-30T20:56:54Z",
+    "updated": "2026-12-31T01:27:01Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2026-12-30T20:56:54Z",
+    "updated": "2026-12-31T01:27:01Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2026-12-30T20:56:54Z",
+    "updated": "2026-12-31T01:27:01Z",
     "signals": [
         {
             "source": "HackerNews",
             "title": "Ladybird is now available for Windows",
-            "insight": "HN 热议：629 分 · 294 评论",
+            "insight": "HN 热议：900 分 · 449 评论",
             "sentiment": "positive",
-            "comments": 294,
+            "comments": 449,
             "url": "https://ladybird.org/posts/windows-alpha/",
             "id": 1
         },
         {
             "source": "HackerNews",
             "title": "How LLMs work, an intuitive and visual guide",
-            "insight": "HN 热议：433 分 · 86 评论",
+            "insight": "HN 热议：725 分 · 162 评论",
             "sentiment": "positive",
-            "comments": 86,
+            "comments": 162,
             "url": "https://www.jonathanlhuang.com/llms/",
             "id": 2
         },
         {
             "source": "HackerNews",
-            "title": "Shrooms.md – recreational drugs for your agent",
-            "insight": "HN 热议：226 分 · 70 评论",
-            "sentiment": "positive",
-            "comments": 70,
-            "url": "https://github.com/xraymemory/shrooms.md",
+            "title": "Cryptography's Main-Character-Syndrome Problem",
+            "insight": "HN 热议：130 分 · 64 评论",
+            "sentiment": "neutral",
+            "comments": 64,
+            "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
             "id": 3
         },
         {
             "source": "HackerNews",
-            "title": "SpaceX covertly used Anthropic AI to train Grok",
-            "insight": "HN 热议：284 分 · 182 评论",
-            "sentiment": "positive",
-            "comments": 182,
-            "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+            "title": "The Most Important Question of the Post-AI Era",
+            "insight": "HN 热议：34 分 · 22 评论",
+            "sentiment": "neutral",
+            "comments": 22,
+            "url": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
             "id": 4
         },
         {
             "source": "HackerNews",
-            "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
-            "insight": "HN 热议：19 分 · 6 评论",
-            "sentiment": "neutral",
-            "comments": 6,
-            "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+            "title": "Shrooms.md – recreational drugs for your agent",
+            "insight": "HN 热议：390 分 · 128 评论",
+            "sentiment": "positive",
+            "comments": 128,
+            "url": "https://github.com/xraymemory/shrooms.md",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2026-12-30T20:56:54Z",
+    "updated": "2026-12-31T01:27:01Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",
