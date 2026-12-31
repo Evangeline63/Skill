@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2026-12-31T09:55:39Z",
+    "updated": "2026-12-31T19:09:25Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2026-12-31T09:55:39Z",
+    "updated": "2026-12-31T19:09:25Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -266,15 +266,15 @@ window.__DATA__ = {
     ]
 },
   "github_trending": {
-    "updated": "2026-12-31T09:55:39Z",
+    "updated": "2026-12-31T19:09:25Z",
     "repos": [
         {
             "rank": 1,
             "name": "Significant-Gravitas/AutoGPT",
             "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho",
             "language": "Python",
-            "stars": 188846,
-            "stars_today": 188846,
+            "stars": 188852,
+            "stars_today": 188852,
             "url": "https://github.com/Significant-Gravitas/AutoGPT"
         },
         {
@@ -282,8 +282,8 @@ window.__DATA__ = {
             "name": "f/prompts.chat",
             "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
             "language": "MDX",
-            "stars": 181873,
-            "stars_today": 181873,
+            "stars": 181888,
+            "stars_today": 181888,
             "url": "https://github.com/f/prompts.chat"
         },
         {
@@ -291,8 +291,8 @@ window.__DATA__ = {
             "name": "thedotmack/claude-mem",
             "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
             "language": "TypeScript",
-            "stars": 124729,
-            "stars_today": 124729,
+            "stars": 124782,
+            "stars_today": 124782,
             "url": "https://github.com/thedotmack/claude-mem"
         },
         {
@@ -300,8 +300,8 @@ window.__DATA__ = {
             "name": "rasbt/LLMs-from-scratch",
             "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
             "language": "Jupyter Notebook",
-            "stars": 110816,
-            "stars_today": 110816,
+            "stars": 110842,
+            "stars_today": 110842,
             "url": "https://github.com/rasbt/LLMs-from-scratch"
         },
         {
@@ -309,8 +309,8 @@ window.__DATA__ = {
             "name": "hacksider/Deep-Live-Cam",
             "description": "real time face swap and one-click video deepfake with only a single image",
             "language": "Python",
-            "stars": 103654,
-            "stars_today": 103654,
+            "stars": 103672,
+            "stars_today": 103672,
             "url": "https://github.com/hacksider/Deep-Live-Cam"
         },
         {
@@ -318,14 +318,14 @@ window.__DATA__ = {
             "name": "OpenHands/OpenHands",
             "description": "🙌 OpenHands: AI-Driven Development",
             "language": "TypeScript",
-            "stars": 96754,
-            "stars_today": 96754,
+            "stars": 96782,
+            "stars_today": 96782,
             "url": "https://github.com/OpenHands/OpenHands"
         }
     ]
 },
   "products": {
-    "updated": "2026-12-31T09:55:39Z",
+    "updated": "2026-12-31T19:09:25Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2026-12-31T09:55:39Z",
+    "updated": "2026-12-31T19:09:25Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2026-12-31T09:55:39Z",
+    "updated": "2026-12-31T19:09:25Z",
     "signals": [
         {
             "source": "HackerNews",
-            "title": "Claude Sift Beacon Evidence",
-            "insight": "HN 热议：71 分 · 16 评论",
-            "sentiment": "neutral",
-            "comments": 16,
-            "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+            "title": "ChatGPT Desktop uploads local code with training and analytics off",
+            "insight": "HN 热议：963 分 · 355 评论",
+            "sentiment": "positive",
+            "comments": 355,
+            "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
             "id": 1
         },
         {
             "source": "HackerNews",
-            "title": "Ladybird is now available for Windows",
-            "insight": "HN 热议：1146 分 · 531 评论",
+            "title": "Claude Sift Beacon Evidence",
+            "insight": "HN 热议：1263 分 · 420 评论",
             "sentiment": "positive",
-            "comments": 531,
-            "url": "https://ladybird.org/posts/windows-alpha/",
+            "comments": 420,
+            "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
             "id": 2
         },
         {
             "source": "HackerNews",
-            "title": "California outlaws free AI tools that won't tag your pictures",
-            "insight": "HN 热议：71 分 · 20 评论",
+            "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+            "insight": "HN 热议：82 分 · 56 评论",
             "sentiment": "neutral",
-            "comments": 20,
-            "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+            "comments": 56,
+            "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
             "id": 3
         },
         {
             "source": "HackerNews",
-            "title": "Shrooms.md – recreational drugs for your agent",
-            "insight": "HN 热议：571 分 · 167 评论",
-            "sentiment": "positive",
-            "comments": 167,
-            "url": "https://github.com/xraymemory/shrooms.md",
+            "title": "Every new Democrat in the House has campaign money from people at Anthropic",
+            "insight": "HN 热议：4 分 · 1 评论",
+            "sentiment": "neutral",
+            "comments": 1,
+            "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
             "id": 4
         },
         {
             "source": "HackerNews",
-            "title": "How LLMs work, an intuitive and visual guide",
-            "insight": "HN 热议：1019 分 · 220 评论",
-            "sentiment": "positive",
-            "comments": 220,
-            "url": "https://www.jonathanlhuang.com/llms/",
+            "title": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
+            "insight": "HN 热议：113 分 · 11 评论",
+            "sentiment": "neutral",
+            "comments": 11,
+            "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2026-12-31T09:55:39Z",
+    "updated": "2026-12-31T19:09:25Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",
