@@ -1,49 +1,49 @@
 {
-  "updated": "2026-12-31T01:27:01Z",
+  "updated": "2026-12-31T09:55:39Z",
   "signals": [
     {
       "source": "HackerNews",
-      "title": "Ladybird is now available for Windows",
-      "insight": "HN 热议：900 分 · 449 评论",
-      "sentiment": "positive",
-      "comments": 449,
-      "url": "https://ladybird.org/posts/windows-alpha/",
+      "title": "Claude Sift Beacon Evidence",
+      "insight": "HN 热议：71 分 · 16 评论",
+      "sentiment": "neutral",
+      "comments": 16,
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
       "id": 1
     },
     {
       "source": "HackerNews",
-      "title": "How LLMs work, an intuitive and visual guide",
-      "insight": "HN 热议：725 分 · 162 评论",
+      "title": "Ladybird is now available for Windows",
+      "insight": "HN 热议：1146 分 · 531 评论",
       "sentiment": "positive",
-      "comments": 162,
-      "url": "https://www.jonathanlhuang.com/llms/",
+      "comments": 531,
+      "url": "https://ladybird.org/posts/windows-alpha/",
       "id": 2
     },
     {
       "source": "HackerNews",
-      "title": "Cryptography's Main-Character-Syndrome Problem",
-      "insight": "HN 热议：130 分 · 64 评论",
+      "title": "California outlaws free AI tools that won't tag your pictures",
+      "insight": "HN 热议：71 分 · 20 评论",
       "sentiment": "neutral",
-      "comments": 64,
-      "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+      "comments": 20,
+      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
       "id": 3
     },
     {
       "source": "HackerNews",
-      "title": "The Most Important Question of the Post-AI Era",
-      "insight": "HN 热议：34 分 · 22 评论",
-      "sentiment": "neutral",
-      "comments": 22,
-      "url": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "insight": "HN 热议：571 分 · 167 评论",
+      "sentiment": "positive",
+      "comments": 167,
+      "url": "https://github.com/xraymemory/shrooms.md",
       "id": 4
     },
     {
       "source": "HackerNews",
-      "title": "Shrooms.md – recreational drugs for your agent",
-      "insight": "HN 热议：390 分 · 128 评论",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "insight": "HN 热议：1019 分 · 220 评论",
       "sentiment": "positive",
-      "comments": 128,
-      "url": "https://github.com/xraymemory/shrooms.md",
+      "comments": 220,
+      "url": "https://www.jonathanlhuang.com/llms/",
       "id": 5
     }
   ]
