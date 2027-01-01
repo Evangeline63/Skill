@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2027-01-01T10:24:19Z",
+    "updated": "2027-01-01T19:09:27Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2027-01-01T10:24:19Z",
+    "updated": "2027-01-01T19:09:27Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -266,15 +266,15 @@ window.__DATA__ = {
     ]
 },
   "github_trending": {
-    "updated": "2027-01-01T10:24:19Z",
+    "updated": "2027-01-01T19:09:27Z",
     "repos": [
         {
             "rank": 1,
             "name": "Significant-Gravitas/AutoGPT",
             "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho",
             "language": "Python",
-            "stars": 188865,
-            "stars_today": 188865,
+            "stars": 188876,
+            "stars_today": 188876,
             "url": "https://github.com/Significant-Gravitas/AutoGPT"
         },
         {
@@ -282,8 +282,8 @@ window.__DATA__ = {
             "name": "f/prompts.chat",
             "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
             "language": "MDX",
-            "stars": 181905,
-            "stars_today": 181905,
+            "stars": 181925,
+            "stars_today": 181925,
             "url": "https://github.com/f/prompts.chat"
         },
         {
@@ -291,8 +291,8 @@ window.__DATA__ = {
             "name": "thedotmack/claude-mem",
             "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
             "language": "TypeScript",
-            "stars": 124828,
-            "stars_today": 124828,
+            "stars": 124872,
+            "stars_today": 124872,
             "url": "https://github.com/thedotmack/claude-mem"
         },
         {
@@ -300,8 +300,8 @@ window.__DATA__ = {
             "name": "rasbt/LLMs-from-scratch",
             "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
             "language": "Jupyter Notebook",
-            "stars": 110871,
-            "stars_today": 110871,
+            "stars": 110904,
+            "stars_today": 110904,
             "url": "https://github.com/rasbt/LLMs-from-scratch"
         },
         {
@@ -309,8 +309,8 @@ window.__DATA__ = {
             "name": "hacksider/Deep-Live-Cam",
             "description": "real time face swap and one-click video deepfake with only a single image",
             "language": "Python",
-            "stars": 103683,
-            "stars_today": 103683,
+            "stars": 103692,
+            "stars_today": 103692,
             "url": "https://github.com/hacksider/Deep-Live-Cam"
         },
         {
@@ -318,14 +318,14 @@ window.__DATA__ = {
             "name": "OpenHands/OpenHands",
             "description": "🙌 OpenHands: AI-Driven Development",
             "language": "TypeScript",
-            "stars": 96807,
-            "stars_today": 96807,
+            "stars": 96834,
+            "stars_today": 96834,
             "url": "https://github.com/OpenHands/OpenHands"
         }
     ]
 },
   "products": {
-    "updated": "2027-01-01T10:24:19Z",
+    "updated": "2027-01-01T19:09:27Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2027-01-01T10:24:19Z",
+    "updated": "2027-01-01T19:09:27Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2027-01-01T10:24:19Z",
+    "updated": "2027-01-01T19:09:27Z",
     "signals": [
         {
             "source": "HackerNews",
-            "title": "Another jaguar spotted in Arizona, raising hope for species in US",
-            "insight": "HN 热议：72 分 · 25 评论",
-            "sentiment": "neutral",
-            "comments": 25,
-            "url": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
+            "title": "localhost has automatic subdomains",
+            "insight": "HN 热议：652 分 · 144 评论",
+            "sentiment": "positive",
+            "comments": 144,
+            "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
             "id": 1
         },
         {
             "source": "HackerNews",
-            "title": "Humans will walk on the moon again before HS2 is finished",
-            "insight": "HN 热议：105 分 · 130 评论",
+            "title": "Newer Claude seems more willing to implement user tracking",
+            "insight": "HN 热议：107 分 · 31 评论",
             "sentiment": "neutral",
-            "comments": 130,
-            "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+            "comments": 31,
+            "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
             "id": 2
         },
         {
             "source": "HackerNews",
-            "title": "Nice Plaintext Formats",
-            "insight": "HN 热议：133 分 · 64 评论",
+            "title": "Public Domain Day 2027 in Literature",
+            "insight": "HN 热议：116 分 · 24 评论",
             "sentiment": "neutral",
-            "comments": 64,
-            "url": "https://aartaka.me/plaintext-formats.html",
+            "comments": 24,
+            "url": "https://standardebooks.org/blog/public-domain-day-2027",
             "id": 3
         },
         {
             "source": "HackerNews",
-            "title": "Ask HN: Good alternatives to Claude?",
-            "insight": "HN 热议：360 分 · 208 评论",
-            "sentiment": "positive",
-            "comments": 208,
-            "url": "https://news.ycombinator.com/item?id=51139409",
+            "title": "Ask HN: What career will you switch to when AI replaces developers?",
+            "insight": "HN 热议：144 分 · 305 评论",
+            "sentiment": "neutral",
+            "comments": 305,
+            "url": "https://news.ycombinator.com/item?id=51146328",
             "id": 4
         },
         {
             "source": "HackerNews",
-            "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-            "insight": "HN 热议：196 分 · 138 评论",
-            "sentiment": "neutral",
-            "comments": 138,
-            "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+            "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+            "insight": "HN 热议：347 分 · 280 评论",
+            "sentiment": "positive",
+            "comments": 280,
+            "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2027-01-01T10:24:19Z",
+    "updated": "2027-01-01T19:09:27Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",
