@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2027-01-01T01:43:29Z",
+    "updated": "2027-01-01T10:24:19Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2027-01-01T01:43:29Z",
+    "updated": "2027-01-01T10:24:19Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -266,15 +266,15 @@ window.__DATA__ = {
     ]
 },
   "github_trending": {
-    "updated": "2027-01-01T01:43:29Z",
+    "updated": "2027-01-01T10:24:19Z",
     "repos": [
         {
             "rank": 1,
             "name": "Significant-Gravitas/AutoGPT",
             "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho",
             "language": "Python",
-            "stars": 188858,
-            "stars_today": 188858,
+            "stars": 188865,
+            "stars_today": 188865,
             "url": "https://github.com/Significant-Gravitas/AutoGPT"
         },
         {
@@ -282,8 +282,8 @@ window.__DATA__ = {
             "name": "f/prompts.chat",
             "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
             "language": "MDX",
-            "stars": 181897,
-            "stars_today": 181897,
+            "stars": 181905,
+            "stars_today": 181905,
             "url": "https://github.com/f/prompts.chat"
         },
         {
@@ -291,8 +291,8 @@ window.__DATA__ = {
             "name": "thedotmack/claude-mem",
             "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
             "language": "TypeScript",
-            "stars": 124794,
-            "stars_today": 124794,
+            "stars": 124828,
+            "stars_today": 124828,
             "url": "https://github.com/thedotmack/claude-mem"
         },
         {
@@ -300,8 +300,8 @@ window.__DATA__ = {
             "name": "rasbt/LLMs-from-scratch",
             "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
             "language": "Jupyter Notebook",
-            "stars": 110853,
-            "stars_today": 110853,
+            "stars": 110871,
+            "stars_today": 110871,
             "url": "https://github.com/rasbt/LLMs-from-scratch"
         },
         {
@@ -309,8 +309,8 @@ window.__DATA__ = {
             "name": "hacksider/Deep-Live-Cam",
             "description": "real time face swap and one-click video deepfake with only a single image",
             "language": "Python",
-            "stars": 103677,
-            "stars_today": 103677,
+            "stars": 103683,
+            "stars_today": 103683,
             "url": "https://github.com/hacksider/Deep-Live-Cam"
         },
         {
@@ -318,14 +318,14 @@ window.__DATA__ = {
             "name": "OpenHands/OpenHands",
             "description": "🙌 OpenHands: AI-Driven Development",
             "language": "TypeScript",
-            "stars": 96795,
-            "stars_today": 96795,
+            "stars": 96807,
+            "stars_today": 96807,
             "url": "https://github.com/OpenHands/OpenHands"
         }
     ]
 },
   "products": {
-    "updated": "2027-01-01T01:43:29Z",
+    "updated": "2027-01-01T10:24:19Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2027-01-01T01:43:29Z",
+    "updated": "2027-01-01T10:24:19Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2027-01-01T01:43:29Z",
+    "updated": "2027-01-01T10:24:19Z",
     "signals": [
         {
             "source": "HackerNews",
-            "title": "Claude Sift Beacon Evidence",
-            "insight": "HN 热议：650 分 · 533 评论",
-            "sentiment": "positive",
-            "comments": 533,
-            "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+            "title": "Another jaguar spotted in Arizona, raising hope for species in US",
+            "insight": "HN 热议：72 分 · 25 评论",
+            "sentiment": "neutral",
+            "comments": 25,
+            "url": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
             "id": 1
         },
         {
             "source": "HackerNews",
-            "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-            "insight": "HN 热议：125 分 · 91 评论",
+            "title": "Humans will walk on the moon again before HS2 is finished",
+            "insight": "HN 热议：105 分 · 130 评论",
             "sentiment": "neutral",
-            "comments": 91,
-            "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+            "comments": 130,
+            "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
             "id": 2
         },
         {
             "source": "HackerNews",
-            "title": "Ask HN: Good Alternatives to Claude?",
-            "insight": "HN 热议：125 分 · 76 评论",
+            "title": "Nice Plaintext Formats",
+            "insight": "HN 热议：133 分 · 64 评论",
             "sentiment": "neutral",
-            "comments": 76,
-            "url": "https://news.ycombinator.com/item?id=51139409",
+            "comments": 64,
+            "url": "https://aartaka.me/plaintext-formats.html",
             "id": 3
         },
         {
             "source": "HackerNews",
-            "title": "ChatGPT Desktop uploads local code with training and analytics off",
-            "insight": "HN 热议：1309 分 · 465 评论",
+            "title": "Ask HN: Good alternatives to Claude?",
+            "insight": "HN 热议：360 分 · 208 评论",
             "sentiment": "positive",
-            "comments": 465,
-            "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+            "comments": 208,
+            "url": "https://news.ycombinator.com/item?id=51139409",
             "id": 4
         },
         {
             "source": "HackerNews",
-            "title": "AI prevents racism by erasing races",
-            "insight": "HN 热议：6 分 · 0 评论",
+            "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+            "insight": "HN 热议：196 分 · 138 评论",
             "sentiment": "neutral",
-            "comments": 0,
-            "url": "https://benjaminhelfand.com/blog/ai-prevents-racism-by-erasing-races",
+            "comments": 138,
+            "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2027-01-01T01:43:29Z",
+    "updated": "2027-01-01T10:24:19Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",

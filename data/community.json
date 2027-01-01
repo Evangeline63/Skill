@@ -1,49 +1,49 @@
 {
-  "updated": "2027-01-01T01:43:29Z",
+  "updated": "2027-01-01T10:24:19Z",
   "signals": [
     {
       "source": "HackerNews",
-      "title": "Claude Sift Beacon Evidence",
-      "insight": "HN 热议：650 分 · 533 评论",
-      "sentiment": "positive",
-      "comments": 533,
-      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "title": "Another jaguar spotted in Arizona, raising hope for species in US",
+      "insight": "HN 热议：72 分 · 25 评论",
+      "sentiment": "neutral",
+      "comments": 25,
+      "url": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
       "id": 1
     },
     {
       "source": "HackerNews",
-      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "insight": "HN 热议：125 分 · 91 评论",
+      "title": "Humans will walk on the moon again before HS2 is finished",
+      "insight": "HN 热议：105 分 · 130 评论",
       "sentiment": "neutral",
-      "comments": 91,
-      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "comments": 130,
+      "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
       "id": 2
     },
     {
       "source": "HackerNews",
-      "title": "Ask HN: Good Alternatives to Claude?",
-      "insight": "HN 热议：125 分 · 76 评论",
+      "title": "Nice Plaintext Formats",
+      "insight": "HN 热议：133 分 · 64 评论",
       "sentiment": "neutral",
-      "comments": 76,
-      "url": "https://news.ycombinator.com/item?id=51139409",
+      "comments": 64,
+      "url": "https://aartaka.me/plaintext-formats.html",
       "id": 3
     },
     {
       "source": "HackerNews",
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "insight": "HN 热议：1309 分 · 465 评论",
+      "title": "Ask HN: Good alternatives to Claude?",
+      "insight": "HN 热议：360 分 · 208 评论",
       "sentiment": "positive",
-      "comments": 465,
-      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "comments": 208,
+      "url": "https://news.ycombinator.com/item?id=51139409",
       "id": 4
     },
     {
       "source": "HackerNews",
-      "title": "AI prevents racism by erasing races",
-      "insight": "HN 热议：6 分 · 0 评论",
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "insight": "HN 热议：196 分 · 138 评论",
       "sentiment": "neutral",
-      "comments": 0,
-      "url": "https://benjaminhelfand.com/blog/ai-prevents-racism-by-erasing-races",
+      "comments": 138,
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
       "id": 5
     }
   ]
