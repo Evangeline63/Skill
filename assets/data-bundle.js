@@ -1,6 +1,6 @@
 window.__DATA__ = {
   "signals": {
-    "updated": "2027-01-02T01:44:32Z",
+    "updated": "2027-01-02T09:42:08Z",
     "signals": [
         {
             "id": 1,
@@ -135,7 +135,7 @@ window.__DATA__ = {
     ]
 },
   "trends": {
-    "updated": "2027-01-02T01:44:32Z",
+    "updated": "2027-01-02T09:42:08Z",
     "tracks": [
         {
             "id": "ai_agent",
@@ -266,15 +266,15 @@ window.__DATA__ = {
     ]
 },
   "github_trending": {
-    "updated": "2027-01-02T01:44:32Z",
+    "updated": "2027-01-02T09:42:08Z",
     "repos": [
         {
             "rank": 1,
             "name": "Significant-Gravitas/AutoGPT",
             "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho",
             "language": "Python",
-            "stars": 188874,
-            "stars_today": 188874,
+            "stars": 188881,
+            "stars_today": 188881,
             "url": "https://github.com/Significant-Gravitas/AutoGPT"
         },
         {
@@ -282,8 +282,8 @@ window.__DATA__ = {
             "name": "f/prompts.chat",
             "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
             "language": "MDX",
-            "stars": 181943,
-            "stars_today": 181943,
+            "stars": 181960,
+            "stars_today": 181960,
             "url": "https://github.com/f/prompts.chat"
         },
         {
@@ -291,8 +291,8 @@ window.__DATA__ = {
             "name": "thedotmack/claude-mem",
             "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
             "language": "TypeScript",
-            "stars": 124897,
-            "stars_today": 124897,
+            "stars": 124931,
+            "stars_today": 124931,
             "url": "https://github.com/thedotmack/claude-mem"
         },
         {
@@ -300,8 +300,8 @@ window.__DATA__ = {
             "name": "rasbt/LLMs-from-scratch",
             "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
             "language": "Jupyter Notebook",
-            "stars": 110916,
-            "stars_today": 110916,
+            "stars": 110936,
+            "stars_today": 110936,
             "url": "https://github.com/rasbt/LLMs-from-scratch"
         },
         {
@@ -309,8 +309,8 @@ window.__DATA__ = {
             "name": "hacksider/Deep-Live-Cam",
             "description": "real time face swap and one-click video deepfake with only a single image",
             "language": "Python",
-            "stars": 103701,
-            "stars_today": 103701,
+            "stars": 103706,
+            "stars_today": 103706,
             "url": "https://github.com/hacksider/Deep-Live-Cam"
         },
         {
@@ -318,14 +318,14 @@ window.__DATA__ = {
             "name": "OpenHands/OpenHands",
             "description": "🙌 OpenHands: AI-Driven Development",
             "language": "TypeScript",
-            "stars": 96839,
-            "stars_today": 96839,
+            "stars": 96854,
+            "stars_today": 96854,
             "url": "https://github.com/OpenHands/OpenHands"
         }
     ]
 },
   "products": {
-    "updated": "2027-01-02T01:44:32Z",
+    "updated": "2027-01-02T09:42:08Z",
     "products": [
         {
             "id": 1,
@@ -426,7 +426,7 @@ window.__DATA__ = {
     ]
 },
   "funding": {
-    "updated": "2027-01-02T01:44:32Z",
+    "updated": "2027-01-02T09:42:08Z",
     "funding_rounds": [
         {
             "id": 1,
@@ -511,57 +511,57 @@ window.__DATA__ = {
     ]
 },
   "community": {
-    "updated": "2027-01-02T01:44:32Z",
+    "updated": "2027-01-02T09:42:08Z",
     "signals": [
         {
             "source": "HackerNews",
             "title": "Ask HN: What tools are you using to avoid AI lock in?",
-            "insight": "HN 热议：259 分 · 242 评论",
+            "insight": "HN 热议：536 分 · 475 评论",
             "sentiment": "positive",
-            "comments": 242,
+            "comments": 475,
             "url": "https://news.ycombinator.com/item?id=51147014",
             "id": 1
         },
         {
             "source": "HackerNews",
-            "title": "Detecting speech without AI in just 18 KiB of C",
-            "insight": "HN 热议：138 分 · 28 评论",
-            "sentiment": "neutral",
-            "comments": 28,
-            "url": "https://arxiv.org/abs/2612.49265",
+            "title": "2026 in LLMs: The year of tools in a loop",
+            "insight": "HN 热议：254 分 · 120 评论",
+            "sentiment": "positive",
+            "comments": 120,
+            "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
             "id": 2
         },
         {
             "source": "HackerNews",
-            "title": "localhost has automatic subdomains",
-            "insight": "HN 热议：883 分 · 199 评论",
-            "sentiment": "positive",
-            "comments": 199,
-            "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+            "title": "Turn your Mermaid architecture into claymotion",
+            "insight": "HN 热议：123 分 · 11 评论",
+            "sentiment": "neutral",
+            "comments": 11,
+            "url": "https://suvirbhargav.github.io/claymaid/",
             "id": 3
         },
         {
             "source": "HackerNews",
-            "title": "The frustrations of Show HN in the AI age",
-            "insight": "HN 热议：292 分 · 182 评论",
+            "title": "Detecting speech without AI in just 18 KiB of C",
+            "insight": "HN 热议：235 分 · 34 评论",
             "sentiment": "positive",
-            "comments": 182,
-            "url": "https://timjansen.id/p/feed/post/21",
+            "comments": 34,
+            "url": "https://arxiv.org/abs/2612.49265",
             "id": 4
         },
         {
             "source": "HackerNews",
-            "title": "Ask HN: What career will you switch to when AI replaces developers?",
-            "insight": "HN 热议：410 分 · 859 评论",
+            "title": "The frustrations of Show HN in the AI age",
+            "insight": "HN 热议：385 分 · 228 评论",
             "sentiment": "positive",
-            "comments": 859,
-            "url": "https://news.ycombinator.com/item?id=51146328",
+            "comments": 228,
+            "url": "https://timjansen.id/p/feed/post/21",
             "id": 5
         }
     ]
 },
   "daily": {
-    "updated": "2027-01-02T01:44:32Z",
+    "updated": "2027-01-02T09:42:08Z",
     "date": "2026-05-01",
     "structural_changes": [
         "AI编程工具完成从'辅助'到'主导'的角色切换：Devin 2.0自主合并PR标志着工程交付闭环形成",
